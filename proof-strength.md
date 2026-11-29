@@ -6453,3 +6453,17 @@ Defect-rule dispositions for this refresh:
 Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head 651a2db492bbba3748f1f386d0249b8cfc55a380, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the two-hundred-fiftieth watch's annex, placement, ledger, readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-11-29, the two-hundred-fifty-second hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, so the final reads carry no errors. The two moved proof repos — the consolidated software repo and this repo itself — were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. One moved proof repo grew by fifty-six declarations with every pre-existing file byte-identical between its heads, and the other has no proof-bearing change between its heads — every proof-bearing file byte-identical — so both name sets stand unreduced. No regression is flagged.
+- No pin moved without this ledger moving: both moved proof repos have their rows restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software — fresh head 62bc1719a954bd30b06acd926cbeaf3709ef11c6, census pin eb8282a3 standing. Proven: 4,377 theorem declarations and fifty-six lemma declarations across 430 Lean files — grown by fifty-six declarations in thirteen new Lean files (the patched eigenvalue development, thirty-one lemmas; the patched Tate index formula development, one theorem and eleven lemmas; seven standalone check files, twelve declarations; and the instance-path probe, one lemma), none lost, every pre-existing file byte-identical between the heads, the 261 example declarations unchanged, and no sorry token or axiom declaration in any new file. The new folder's recorded axiom output at the fresh head prints the standard three axioms for the five upstream theorems and the two new headline helpers, and its recorded full build of the patched tree stands at exit zero, read firsthand and not re-run by this watch. Premises, absent set, and controls stand as its entered row records.
+- software-is-a-closed-loop — fresh head c343fe59cf3a92d42e61110a61237e0773546a72, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the two-hundred-fifty-first watch's annex, placement, ledger, readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
