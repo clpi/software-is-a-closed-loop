@@ -6888,3 +6888,19 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head f5a2b31e24494a1fc37da5ac14de8ace24efd8e8, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the two-hundred-eighty-fourth watch's annex, placement, ledger, readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-11-30, the two-hundred-eighty-sixth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, so the final reads carry no errors. The four moved proof repos — the idol repo, the consolidated repo, the redundant compute repo, and this repo itself — were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Three moved proof repos have no proof-bearing change between their heads, every proof-bearing file byte-identical, so their name sets stand unchanged; the fourth, the consolidated repo, gained ten theorems and lost no name, verified name by name over the two Lean files that changed or landed in this pass. No regression is flagged.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head ac361614482c13b121b667f79dd5f5815af4b15a, census pin 561cf395 standing. Proven: forty-five declarations, unchanged — the same name set at the last recorded head and at the fresh head; the seven commits between them are compiler, gate, and specimen work and carry no proof-bearing change. Premises, absent set, controls, and gate stand as the earlier rows record, with the full census of the release tools and solver developments still owed.
+- software — fresh head 3360d5aed23344169c84fe5ebc1679c8e0306bab, census pin eb8282a3 standing. Proven: 4,387 theorem declarations, fifty-six lemma declarations, and 261 example declarations across 431 Lean files — ten theorems gained in the redundancy thesis proof folder (six in the saturation development, four in the new modular development), no name lost, and no sorry or custom axiom in either file. Premise set and absent set stand as its annex records; its recorded check log at the fresh head ends in its axiom subset check passing inside the standard three, read firsthand and not re-run by this watch.
+- software-redundant-compute-expands — fresh head 126241e5234b1ad38a0428501ff7c3b43c99ccd0, census pin 1ea28648 standing. Proven: 785 declarations whole-tree and 479 in the proof folder, unchanged — the same name set at the last recorded head and at the fresh head; the thirteen commits between them are continuation frontier and reasoning example work and carry no proof-bearing change. Premises stand as its annex records: the yield premise, the mirror fidelity premise, and the generalization file's named recursion premise.
+- software-is-a-closed-loop — fresh head b5eed7f340909f36b109741b536b41bdc9883efe, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the two-hundred-eighty-fifth watch's annex, placement, ledger, readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
