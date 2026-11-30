@@ -6651,3 +6651,16 @@ Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head 8aac0b018338b20b5fcec94897923ca178fd5e34, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the two-hundred-sixty-fifth watch's annex, placement, ledger, readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
 - software-redundancy-is-equivalence — fresh head a4529276c2a4dd3d331448016a1cffce6ac72791, census pin de7adecc standing. Proven: three hundred thirty declarations in eleven Lean files, unchanged — every Lean file byte-identical between the heads, the same name set at both. The movement between the heads is one commit, a registry landing: the registry terms file added and the registry readme changed, none of it Lean. Premise set: the two premises of the premises file, on which no theorem depends; claim fourteen and the main specification's premises, standing as premises; and the gaps standing as premises or under their interim rules, as the wiring delta records. Controls in tree: the five standing controls, unchanged and proved over concrete data. Gate state: green at the census pin by the repo's recorded log — eighty-eight axiom prints, every printed axiom a subset of the standard three, and the axiom subset check passing; the registry landing carries no new gate log, and this watch ran no build of its own.
+
+## Watch refresh — 2026-11-29, the two-hundred-sixty-seventh hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, so the final reads carry no errors. The one moved proof repo — this repo itself — was read at its fresh head. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The moved proof repo has no proof-bearing change between its heads — every proof-bearing file byte-identical — so its name set stands unchanged. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software-is-a-closed-loop — fresh head 5c392f3c1402c82bb07abc1c274b57ac325bcf28, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the two-hundred-sixty-sixth watch's annex, placement, ledger, readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
