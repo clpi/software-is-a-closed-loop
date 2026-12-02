@@ -7393,3 +7393,18 @@ Defect-rule dispositions for this refresh:
 Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head 255d125d18d3989738b17648e86acba336c9e8f8, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-twenty-second watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-02, the three-hundred-twenty-fourth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, so the final reads carry no errors. The three moved proof repos — this repo itself, the main Idol repo, and the library repo — were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Each moved proof repo has no proof-bearing change between its heads, every proof-bearing file byte-identical, so its name set stands unchanged. No regression is flagged.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software-is-a-closed-loop — fresh head 541f5c0598e0ddb5b5b77c66840b2d7a6e331825, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-twenty-third watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+- idol — fresh head a552d4dbbd17f437725532c8507dae241bfb6b02, census pin 561cf395 standing, proof-bearing content only. Proven: unchanged — all five Lean files stand at the same blobs at both heads, counted by the watch method as forty-five declarations with the same name set, beside the same two checked examples, on the premises its earlier rows record. The movement between the heads is two commits landing the Esterel home: two Idol source files added, a gate kernel source and an Esterel library source, and the build file changed, none of them Lean. Gate: the release tools verdict stands in the high-impact addendum above at its named pin; the full census of the release tools and solver developments remains owed.
+- idol-lib — fresh head 71deec672800b41d5174a08f79f5ec920206eb63, census pin 578b8b3a standing. Proven: unchanged — all twenty-one Lean files stand at the same blobs at both heads, counted by the watch method as one hundred twenty-eight declarations with the same name set, beside the same six checked examples, on the premises its earlier rows record. The movement between the heads is six commits landing four day twenty-four ports: forty-nine files added, the four port folders and a dated port record, and one file changed, the repo ledger, none of them Lean. Gate: as its earlier rows record; a full re-census at the fresh head is owed.
