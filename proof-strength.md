@@ -7526,3 +7526,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 916549c07f26f1fbd30982c978d68ebfb2458a76, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-thirty-second watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-02, the three-hundred-thirty-fourth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, so the final reads carry no errors. The one moved proof repo — this repo itself — was read at its fresh head. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The moved proof repo has no proof-bearing change between its heads, every proof-bearing file byte-identical, so its name set stands unchanged. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head b735bb75c18df3014e8250e276d1be59f1cb83eb, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-thirty-third watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
