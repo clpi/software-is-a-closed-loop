@@ -7677,3 +7677,18 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 0b2273085b4ca3f1d2c49a8585b8be9adb9fdad7, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-forty-third watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-03, the three-hundred-forty-fifth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head on the first read and each was re-read individually and proved empty, matching its recorded empty state, so the final reads carry no errors. The two moved proof repos — the library repo and this repo itself — were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Each moved proof repo has no proof-bearing change between its heads, every proof-bearing file byte-identical, so its name set stands unchanged. No regression is flagged.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol-lib — fresh head d70c08e146baffb4fae396a0eeb4318bfa228c2a, census pin 578b8b3a standing. Proven: unchanged — all twenty-one Lean files stand at the same blobs at both heads, counted by the watch method as one hundred twenty-eight declarations with the same name set, beside the same six checked examples, on the premises its earlier rows record. The movement between the heads is six commits landing four day twenty-five ports: forty-nine files added, the four port folders and a dated selection record, and one file changed, the repo ledger, none of them Lean. Gate: as its earlier rows record; a full re-census at the fresh head is owed.
+- software-is-a-closed-loop — fresh head c913abc5dac42bae30f47b71898d0b1d4f5cd217, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-forty-fourth watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
