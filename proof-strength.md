@@ -7578,3 +7578,18 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 68d1f5376385c172d11086b17268d2d403fc7ab1, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-thirty-sixth watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-02, the three-hundred-thirty-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; one first read failed on a transport stream error and was re-read individually and matched its last recorded head, and the eighty empty repos returned no head, matching their recorded empty state, so the final reads carry no errors. The two moved proof repos — the composable repo and this repo itself — were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Each moved proof repo has no proof-bearing change between its heads, every proof-bearing file byte-identical, so its name set stands unchanged. No regression is flagged.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software-is-composable — fresh head 9dce9b8b68aaa323f47528f638074b92eadec44a, census pin a3058ba6 standing, full re-census at the fresh head owed. Proven: five hundred thirteen declarations across forty Lean files, unchanged — the same name set at the last recorded head and at the fresh head; the four commits between them add one replayable witness example for cross-component release coherence and change the check script to require that replay in the complete gate, with no Lean file changed. Premise set, absent set, and controls stand as its earlier rows record beside the new standing replay control the movement adds; gate evidence at the fresh head is the repo's own check script as changed, read firsthand and not re-run by this watch.
+- software-is-a-closed-loop — fresh head 79791c5dd45d92381c2eef77c14e1d05f4816125, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the three-hundred-thirty-seventh watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
