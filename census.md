@@ -1,5 +1,15 @@
 # The estate census — every repo placed in the loop
 
+<!-- compiler-current-adoption:start -->
+## Current targeted compiler adoption
+
+`software-compilers-lose-info` now has a full theorem census adopted at **`9fbb9dc87409a0a18e637273c0e728fea81f68de`**: **71 Lean files, 926 explicit theorem declarations, 0 lemmas, 0 UNREAD**. Its primary proof-family entry, listing-row pin, annex, ledger, synthesis, and both machine-readable compiler pins agree. The old `f531e31a` census and later "re-census owed" watch entries remain below as dated history, superseded for this repository by the [current annex](census/software-compilers-lose-info.md).
+
+The listing's original description, visibility, and last-push date remain historical data; updating this compiler head does not refresh those fields or other repositories. Hygiene: **PASS: sorry/admit=0; custom axioms=0; native_decide/implemented_by/extern/authored unsafe=0**. Gate: **PASS: ./check.sh; 71/71 files with warnings as errors; 145 controls; independent candidate and actual merge CI passed**. Receipts: [Author whole gate](https://github.com/clpi/software-compilers-lose-info/blob/9fbb9dc87409a0a18e637273c0e728fea81f68de/verification/policy-author/receipt.json) — PASS in the author working tree based on the stated base commit, 1165.574645 seconds; all 136 gated inputs match candidate 4d36367; receipt SHA-256 51681234af5bb283bf3d6a6b548bdf85277c593ad88115f942731c6136bfda9f at `fcf0ca2d6deb8cd0cc10cdac154c07a2b1e2775e`; [Independent immutable-candidate gate and archived raw evidence](https://github.com/clpi/software-compilers-lose-info/pull/6) — PASS, exit 0, 1393.092890 seconds, 136 gated inputs reconciled; receipt SHA-256 d229f1f6d990a680023e59b0e6d3d401db0a08c0e5c2c4a3480b76b2a5ba8c88 at `4d36367d545a0c4d96ffe12e11f84bd0a16a9f97`; [Independent complete-signature AST check](https://github.com/clpi/software-compilers-lose-info/pull/6) — PASS for all 926 signatures, 59.852488 seconds; execution SHA-256 bae8cfb85190710bad2f0fe038f173a2d574fcfd52a0b287590406fe37a0db76 at `4d36367d545a0c4d96ffe12e11f84bd0a16a9f97`; [Independent cold public wrapper](https://github.com/clpi/software-compilers-lose-info/pull/6) — PASS, 37 freshly compiled public modules, 267.606617 seconds; execution SHA-256 3a4e312a751ee20e8e1c9169d2c17fe245a2c4c6a720999431cce40f8a46e7b8 at `4d36367d545a0c4d96ffe12e11f84bd0a16a9f97`; [Candidate push CI](https://github.com/clpi/software-compilers-lose-info/actions/runs/47795456217) — PASS, completed success, 71 files and the full gate; actual checkout is the stated candidate pin at `4d36367d545a0c4d96ffe12e11f84bd0a16a9f97`; [Candidate pull-request CI](https://github.com/clpi/software-compilers-lose-info/actions/runs/47795611786) — PASS, completed success, 71 files and the full gate; actual checkout is the stated pull-request test-merge pin, not the later default-branch merge at `27c51e9eb4e1047fbbac206669d3b055369151db`; [Actual default-branch merge CI](https://github.com/clpi/software-compilers-lose-info/actions/runs/47800999612) — PASS, completed success; actual checkout 9fbb9dc87409a0a18e637273c0e728fea81f68de; all 71 files and full gate; raw log SHA-256 a826acb50f68af8d71e5cf546a67b9b26e6bc4d2f2aebb3b6deac7fc2ec0dc7d at `9fbb9dc87409a0a18e637273c0e728fea81f68de`; [Independent final merge reconciliation](https://github.com/clpi/software-compilers-lose-info/pull/6) — PASS: independently read remote default and signed merge, identical candidate tree, 136 gated inputs, 71 source hashes, 926 rows and full census; reconciliation SHA-256 79dfef87511e3adb3aeecb510a83def17e5c78b1b89d0ad1b33c9b6dd6cdafce at `9fbb9dc87409a0a18e637273c0e728fea81f68de`; [Exact raw verification evidence archive](https://github.com/clpi/software-compilers-lose-info/pull/6) — ARCHIVED and read back byte-for-byte: 27 exact UTF-8 evidence files; JSON receipts preserve arbitrary-size naturals as raw text; payload SHA-256 67c34e98f60ebc3c85225a9f1507e9ea4676d43df9f1b2ad607fe72d871376c7 at `9fbb9dc87409a0a18e637273c0e728fea81f68de`
+
+This targeted adoption is not a new estate enumeration. Other entries, pins, and all dated watch records are unchanged.
+<!-- compiler-current-adoption:end -->
+
 First census, 2026-11-18. Method: the estate was enumerated
 completely through the authenticated owner listing (558
 repos: 249 public, 309 private, 2 archived, 45 forks),
@@ -693,9 +703,19 @@ A forty-sixth enumeration: 573 repos, every head read individually, no read erro
 Added by the sweep (same placement depth — synthesis.md
 section 3.10 and the annex):
 
-- software-compilers-lose-info (private) — the topological
-  thesis: forgetting compilation loses provenance, proven;
-  derivation-carrying compilation loses nothing. Pin f531e31a.
+- software-compilers-lose-info (private) — current theorem-level census at
+  **9fbb9dc87409a0a18e637273c0e728fea81f68de**, **71 Lean files / 926 explicit theorems**
+  (0 lemmas; 0 UNREAD). Exact observation-relative loss/recovery,
+  constructive minimum representations and bounded repair, checked reusable
+  trajectory certificates, and exact robust policies over all deterministic
+  full visible-history controllers in declared finite adversarial models.
+  Actual returned executable action/observation instructions and external
+  certificates are bound to the public JSON-AST result. Same-state envelope
+  preparation preserves controller robust value in the typed API. Blanket
+  inevitable loss by every compiler is REFUTED; production-model coverage
+  and general byte/IO refinement remain open.
+  [Complete census](census/software-compilers-lose-info.md);
+  hygiene **PASS: sorry/admit=0; custom axioms=0; native_decide/implemented_by/extern/authored unsafe=0**; gate **PASS: ./check.sh; 71/71 files with warnings as errors; 145 controls; independent candidate and actual merge CI passed**.
 - software-is-more-traceable-than-you-think (private) — landed
   after the first census; at pin 4420fb1e the repo carries a
   readme and a fixture-scale example, its thesis recorded as
@@ -1689,7 +1709,7 @@ same data, machine-readable, is synthesis-pins.json.
 
 | idol-theses | public | The falsifiable theses of the Idol program, formalized in Lean at their strongest reachable forms, each with the observation that would refute it |  c443ebe1  | 2026-11-18 |  | proof family — sweep placements |
 | software-benchmarking-is-redundant-and-suboptimal | private |  |  a85286ac  | 2026-11-18 |  | proof family — sweep placements |
-| software-compilers-lose-info | private | The full proof of Idol's topological thesis: conventional compilation provably loses the derivation structure; derivation-carrying compilation loses nothing. |  69358971  | 2026-11-18 |  | proof family — sweep placements |
+| software-compilers-lose-info | private | The full proof of Idol's topological thesis: conventional compilation provably loses the derivation structure; derivation-carrying compilation loses nothing. | 9fbb9dc87409a0a18e637273c0e728fea81f68de | 2026-11-18 |  | proof family — current full theorem census (targeted adoption) |
 | software-fuzzing-is-suboptimal | private |  |  6ed7a596  | 2026-11-18 |  | proof family — sweep placements |
 | software-is-a-closed-loop | public | The closed loop of software qualification: a continuous synthesis of the clpi software proof repos, hosting the live paper, the structural implications, and the next steps. | b07314d3 | 2026-11-18 |  | proof family — sweep placements |
 | software-is-more-traceable-than-you-think | private | The historical witness hypergraph of software at symbol grain: exact time, order independent, with a Lean proof that it holds independent of operating system, software, and language. |  8f6a1280  | 2026-11-18 |  | proof family — sweep placements |
