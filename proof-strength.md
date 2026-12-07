@@ -8884,3 +8884,19 @@ Restated rows, at their fresh heads:
 
 - idol — fresh head 9b9b3efd452e0d8085d10dc6b871e4765b104f04, census pin 561cf395 standing, proof-bearing content only. Proven: unchanged — all eighty-eight proof-bearing files are byte-identical at both heads, still carrying their 78 declarations on the premises its row records. Gate: as its annex records; a full census of the release tools and solver developments remains owed.
 - software-is-a-closed-loop — fresh head fa35801a9c2fa972f6bfbaf6ff0ecb3211869668, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-twenty-sixth watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-06, the four-hundred-twenty-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 584 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, and the final reads carry no errors. The four moved proof repos were read at their fresh heads. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in every moved proof repo: the deterministic language model repo and the review repo grew, and the idol repo and this repo held their sets unchanged. No regression is flagged.
+- No pin moved without this ledger moving: every moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- deterministic-llms — fresh head cb0391e1fff738cb417905259a98aa605e81da47, census pin 6151727a standing. Proven: grown — 231 declarations against 194 at the last recorded head, the growth being one new search development of thirty-seven declarations beside the recorded gate and qualification records of the residual search landing, on the premises its row records. Gate: as its annex records; a full re-census at the fresh head remains owed.
+- software-doesnt-need-review — fresh head efc0a44324605c5ea8da1ea77f4d7a657d9ca298, census pin 40b1e885 standing. Proven: grown — 1,127 declarations against 972 at the last recorded head, the growth being seven new strategy statement files of one hundred fifty-five declarations beside the strategy assurance document and the recorded replay and verification records, on the premises its row records. Gate: as its annex records; a full re-census at the fresh head remains owed.
+- idol — fresh head a44fc1f815fd10d4b5b32a1c089fe5bd993dfb7e, census pin 561cf395 standing, proof-bearing content only. Proven: unchanged — every proof-bearing file is byte-identical at both heads, still carrying its 78 declarations on the premises its row records. Gate: as its annex records; a full census of the release tools and solver developments remains owed.
+- software-is-a-closed-loop — fresh head 9c97765771f002bf23d5090f25ec9a582da77cc0, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-twenty-seventh watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
