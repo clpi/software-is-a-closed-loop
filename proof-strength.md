@@ -9048,3 +9048,18 @@ Defect-rule dispositions for this refresh:
 Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head d51a744407a76eae5b6ea55e7a39c359e7a2fb96, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-thirty-sixth watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-07, the four-hundred-thirty-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, and the final reads carry no errors. The two moved proof repos were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Both moved proof repos held their sets unchanged, every name set checked at both heads. No regression is flagged.
+- No pin moved without this ledger moving: every moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head 4a312008e2ed701f05786b74db519ce27b8fa8a7, census pin 561cf395 standing, proof-bearing content only. Proven: unchanged — every proof-bearing file is byte-identical at both heads, still carrying its 78 declarations on the premises its row records; the movement is the kernel producers in fourteen non-proof files, eight added and six changed, over two commits. Gate: as its annex records; a full census of the release tools and solver developments remains owed.
+- software-is-a-closed-loop — fresh head 0eda4ddc2f54f36c8fb37e9b1b9110265a63e0ee, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-thirty-seventh watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
