@@ -2,14 +2,30 @@
   "schema": "verification-tool-local-execution-v1",
   "date_utc": "2026-12-08",
   "tested_blobs": {
-    "audit.py": "39281ae45c1663f5f11c58569910a82f4750f959",
-    "test_audit.py": "97458b4a2111654ad138c019727d329599d9c4af"
+    "audit.py": "9c0d39a2513bca41babdf5b3d8c0f98ff02f06bb",
+    "test_audit.py": "6517ec6f3688e53d4d7d0f1a995c935b073481cc"
   },
   "tested_sha256": {
-    "audit.py": "6f270d50d3c8bdb01e792d4df568cae98378b0dda585d5490f04610ea919e0a3",
-    "test_audit.py": "f9608eba3dc94bff650991dca2bc8adf9128345ea21d867087680320606b7556"
+    "audit.py": "c205685a74b9c33902fe02e4ad4208454dcf9131cd815e2a187b78e933a917d7",
+    "test_audit.py": "9e01fbb844fdc35df950c1f68c8a34ee753eb7f7c39f5ac066bba5707cbc6d39"
   },
   "runs": [
+    {
+      "command": "python3 -I test_audit.py",
+      "tests": 7,
+      "seconds": 3.131,
+      "exit": 0
+    },
+    {
+      "command": "python3 -I -O test_audit.py",
+      "tests": 7,
+      "seconds": 3.018,
+      "exit": 0
+    }
+  ],
+  "dependency_configurations_per_run": 4096,
+  "scope": "Synthetic Git checkouts and independent finite oracle; not a fresh source proof gate.",
+  "prior_runs": [
     {
       "command": "python3 -I test_audit.py",
       "tests": 6,
@@ -23,6 +39,8 @@
       "exit": 0
     }
   ],
-  "dependency_configurations_per_run": 4096,
-  "scope": "Synthetic Git checkouts and independent finite oracle; not a fresh source proof gate."
+  "prior_tested_blobs": {
+    "audit.py": "39281ae45c1663f5f11c58569910a82f4750f959",
+    "test_audit.py": "97458b4a2111654ad138c019727d329599d9c4af"
+  }
 }

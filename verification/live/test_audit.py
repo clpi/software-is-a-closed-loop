@@ -37,8 +37,9 @@ class AuditTests(unittest.TestCase):
                  'report': {'identity': 'r', 'requires': ['proof'], 'prefixes': ['docs']},
                  'independent': {'identity': 's', 'prefixes': ['other']},
                  'all': {'identity': 't'}}
-        def plan(new, modified=rules, context='ctx', verified=list(rules)):
-            return audit.plan(old, new, rules, modified, 'ctx', context, verified)
+        def plan(new, modified=None, context='ctx', verified=None):
+            return audit.plan(old, new, rules, rules if modified is None else modified, 'ctx', context,
+                              list(rules) if verified is None else verified)
         self.assertEqual(plan(old)['recheck'], [])
         self.assertEqual(plan({**old, 'src/a.lean': 'changed'})['recheck'], ['all', 'parse', 'proof', 'report'])
         self.assertEqual(plan({**old, 'docs/new.md': 'new'})['recheck'], ['all', 'report'])
@@ -130,6 +131,14 @@ class AuditTests(unittest.TestCase):
                 result = audit.frozen(family, root)
                 self.assertEqual(result['tracked_files'], 2)
                 self.assertFalse(result['proof_gate_executed'])
+                original_walk = audit.os.walk
+                def failed_walk(path, *args, **kwargs):
+                    if path == bundle:
+                        kwargs['onerror'](PermissionError('denied bundle traversal'))
+                    return original_walk(path, *args, **kwargs)
+                with patch.object(audit.os, 'walk', side_effect=failed_walk):
+                    with self.assertRaises(PermissionError):
+                        audit.frozen(family, root)
                 (root / 'hidden.lean').write_text('extra')
                 with self.assertRaises(audit.Rejected):
                     audit.frozen(family, root)
@@ -153,10 +162,29 @@ class AuditTests(unittest.TestCase):
             with self.assertRaises(audit.Rejected):
                 audit.drift(pins, altered)
 
+    def test_strict_drift_replay(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            pins = {'one': 'a' * 40}
+            obs = {'one': {'kind': 'default', 'commit': 'a' * 40, 'tree': 'b' * 40}}
+            (root / 'pins').write_text(json.dumps({'census_pins': pins}))
+            (root / 'obs').write_text(json.dumps(obs))
+            result = audit.drift(pins, obs)
+            expected = root / 'expected'
+            expected.write_text(json.dumps(result))
+            command = [__import__('sys').executable, '-I', str(Path(__file__).with_name('audit.py')), 'drift',
+                       str(root / 'pins'), str(root / 'obs'), '--expect', str(expected)]
+            self.assertEqual(subprocess.run(command, capture_output=True).returncode, 0)
+            result['qualification_granted'] = 0
+            expected.write_text(json.dumps(result))
+            self.assertNotEqual(subprocess.run(command, capture_output=True).returncode, 0)
+            expected.write_text('{"qualification_granted":true,"qualification_granted":false}')
+            self.assertNotEqual(subprocess.run(command, capture_output=True).returncode, 0)
+
     def test_duplicate_and_nonfinite_json(self):
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / 'x.json'
-            for body in ('{"a":1,"a":2}', '{"a":NaN}'):
+            for body in ('{"a":1,"a":2}', '{"a":NaN}', '{"a":1e999}'):
                 path.write_text(body)
                 with self.assertRaises(audit.Rejected):
                     audit.read(path)

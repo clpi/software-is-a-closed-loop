@@ -6,6 +6,7 @@ No result of this tool is a proof, a kernel run, or a claim of semantic equivale
 import argparse
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -35,8 +36,12 @@ def unique(pairs):
 def read(path):
     def invalid(value):
         raise Rejected(f'nonfinite JSON: {value}')
+    def finite_float(value):
+        number = float(value)
+        require(math.isfinite(number), f'nonfinite JSON: {value}')
+        return number
     return json.loads(Path(path).read_text(encoding='utf-8'),
-                      object_pairs_hook=unique, parse_constant=invalid)
+                      object_pairs_hook=unique, parse_constant=invalid, parse_float=finite_float)
 
 
 def oid(value, size=40):
@@ -247,7 +252,9 @@ def frozen(family, source):
     expected = manifest['files']
     require(isinstance(expected, dict) and all(validpath(k) for k in expected), 'invalid manifest paths')
     found = set()
-    for directory, dirs, files in os.walk(bundle, followlinks=False, onerror=lambda e: (_ for _ in ()).throw(e)):
+    def fail(error):
+        raise error
+    for directory, dirs, files in os.walk(bundle, followlinks=False, onerror=fail):
         for name in dirs + files:
             path = Path(directory) / name
             require(not path.is_symlink(), f'symlink in bundle: {path}')
@@ -294,6 +301,7 @@ def main():
     watch = cmds.add_parser('drift')
     watch.add_argument('pins', type=Path)
     watch.add_argument('observations', type=Path)
+    watch.add_argument('--expect', type=Path, help='strictly replay a recorded drift result')
     args = parser.parse_args()
     if args.command == 'snapshot':
         result = snapshot(args.root, args.pin, args.tree)
@@ -303,6 +311,10 @@ def main():
         result = frozen(args.family, args.source)
     else:
         result = drift(read(args.pins)['census_pins'], read(args.observations))
+        if args.expect is not None:
+            require(json.dumps(result, sort_keys=True, allow_nan=False) ==
+                    json.dumps(read(args.expect), sort_keys=True, allow_nan=False),
+                    'drift report differs from replay')
     print(json.dumps(result, indent=2, sort_keys=True, allow_nan=False))
 
 
