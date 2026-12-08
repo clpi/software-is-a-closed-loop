@@ -1,0 +1,285 @@
+{
+  "reviewer": "fresh nonauthor final_independent_review",
+  "pin": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+  "command": [
+    "python3",
+    "-I",
+    "/tmp/compiler-policy-independent-4d36367d545a-vbhsd_f2/checkout/tools/repair.py",
+    "/workspace/scratch/fdf08bb121e5/strengthening/wave6-independent-review/pin-4d36367d545a/cold-wrapper/batch-input.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 267.6066171549901,
+  "input_fixture_sha256": {
+    "examples/policies/aliased-observations.json": "2e0c180997eb5a90d2f6178a8077924d0629595c6b2262c91e51635b3dabfbb4",
+    "examples/policies/revealed-observations.json": "447eb6be6a6ed0333ee8ae6a7d7cbbd3df7e94842a2c4de512cf942c420f12da",
+    "examples/policies/external-redundant-certificate.json": "da32970a4efc98afbe01952e670467fcdb5cfcc598c01da28d2c8eb15fb1461f",
+    "examples/policies/coordinatewise-worst.json": "82d818dfe6eb7e8e93e417885cce957857c3d005c3a8151c202500fba87a3a64"
+  },
+  "batch_sha256": "14d9c5e121ab5e5fe3c48decfc4f954cc636c6e8fd538ae046b681eebe53888b",
+  "lean": "/workspace/scratch/fd71d82d18da/recovered-toolchains/independent/lean-4.19.0-linux/bin/lean",
+  "lean_sha256": "92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023",
+  "runner_sha256": "256e1f3352f86daa62a956b1419434f06a99f5531c9e3c1a55956ffc1ce4d44d",
+  "wrapper_sha256": "817ddc67b4c960b4c82c5546537b1b37ed56bc643fbb683fbb9cf30172d678a1",
+  "cold_build": "The unchanged tools/repair.py creates a fresh temporary directory and compiles every listed public dependency with warnings as errors.",
+  "public_module_count": 37,
+  "public_modules": [
+    "Basic.lean",
+    "Recovery.lean",
+    "Contextual.lean",
+    "Channel.lean",
+    "FiniteRepair.lean",
+    "Backtracking.lean",
+    "DeterministicRepair.lean",
+    "RepairDispatch.lean",
+    "FiniteContext.lean",
+    "ContextualRepair.lean",
+    "ContextualChannel.lean",
+    "BudgetRepair.lean",
+    "RepairFrontier.lean",
+    "ReversibleMap.lean",
+    "RepairTransaction.lean",
+    "ContextualLive.lean",
+    "ContextCli.lean",
+    "LiveCli.lean",
+    "JournalCli.lean",
+    "FinitePareto.lean",
+    "Trajectory.lean",
+    "CertificateJson.lean",
+    "StageJson.lean",
+    "TrajectoryCli.lean",
+    "EvolvingEnumeration.lean",
+    "EvolvingRepair.lean",
+    "EvolvingCli.lean",
+    "TrajectoryCertificate.lean",
+    "CertificateCli.lean",
+    "RobustPolicy.lean",
+    "ObservationModel.lean",
+    "ObservationPolicy.lean",
+    "ObservationController.lean",
+    "RobustPolicyJson.lean",
+    "ObservationJson.lean",
+    "RobustPolicyCli.lean",
+    "RepairCli.lean"
+  ],
+  "stdout_sha256": "3586912b9a6e21608dccd5b222bc4ab0cd63a77f47e59890e70c8d48f3de3808",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "fixture": "aliased-observations.json",
+      "expected_score": [
+        7
+      ],
+      "expected_policy": [
+        "left",
+        [
+          "right",
+          [
+            "left",
+            [
+              "done"
+            ]
+          ]
+        ]
+      ],
+      "expected_controller": [
+        "action",
+        0,
+        [
+          [
+            0,
+            [
+              "action",
+              1,
+              [
+                [
+                  0,
+                  [
+                    "done"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "checked_fields": [
+        "accepted",
+        "kind",
+        "operation",
+        "dimensions",
+        "frontier_size",
+        "cover_size",
+        "game",
+        "verified_frontier",
+        "frontier"
+      ]
+    },
+    {
+      "fixture": "revealed-observations.json",
+      "expected_score": [
+        0
+      ],
+      "expected_policy": [
+        "left",
+        [
+          "both",
+          [
+            "left",
+            [
+              "done"
+            ]
+          ],
+          [
+            "right",
+            [
+              "left",
+              [
+                "done"
+              ]
+            ]
+          ]
+        ]
+      ],
+      "expected_controller": [
+        "action",
+        0,
+        [
+          [
+            0,
+            [
+              "action",
+              0,
+              [
+                [
+                  0,
+                  [
+                    "done"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              "action",
+              1,
+              [
+                [
+                  0,
+                  [
+                    "done"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "checked_fields": [
+        "accepted",
+        "kind",
+        "operation",
+        "dimensions",
+        "frontier_size",
+        "cover_size",
+        "game",
+        "verified_frontier",
+        "frontier"
+      ]
+    },
+    {
+      "fixture": "external-redundant-certificate.json",
+      "expected_score": [
+        7
+      ],
+      "expected_policy": [
+        "left",
+        [
+          "right",
+          [
+            "left",
+            [
+              "done"
+            ]
+          ]
+        ]
+      ],
+      "expected_controller": [
+        "action",
+        0,
+        [
+          [
+            0,
+            [
+              "action",
+              1,
+              [
+                [
+                  0,
+                  [
+                    "done"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "checked_fields": [
+        "accepted",
+        "kind",
+        "operation",
+        "dimensions",
+        "frontier_size",
+        "cover_size",
+        "game",
+        "verified_frontier",
+        "frontier"
+      ]
+    },
+    {
+      "fixture": "coordinatewise-worst.json",
+      "expected_score": [
+        10,
+        10
+      ],
+      "expected_policy": [
+        "both",
+        [
+          "done"
+        ],
+        [
+          "done"
+        ]
+      ],
+      "expected_controller": [
+        "game",
+        [
+          "both",
+          [
+            "done"
+          ],
+          [
+            "done"
+          ]
+        ]
+      ],
+      "checked_fields": [
+        "accepted",
+        "kind",
+        "operation",
+        "dimensions",
+        "frontier_size",
+        "cover_size",
+        "game",
+        "verified_frontier",
+        "frontier"
+      ]
+    }
+  ],
+  "direct_arithmetic": "One hidden observation forces a common last action: risks 9 and 7, so choose action 1 with guarantee 7. Distinct labels permit action 0 after state-1 label and action 1 after state-2 label, both cost 0. The independent external cover is redundant but gives the same 7 frontier. Adversarial vectors (10,0)/(0,10) produce guarantee (10,10) without any joint attaining play.",
+  "comparison": "Recursive JSON type equality: booleans cannot equal natural-number coordinates or metadata.",
+  "clean_after": true
+}

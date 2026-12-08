@@ -1,0 +1,101 @@
+import Lean
+import Std
+
+open Lean
+
+def sourcePosition (position : Option String.Pos) : Json :=
+  toJson (position.map (·.byteIdx))
+
+def syntaxRange (stx : Syntax) : Json :=
+  Json.mkObj [
+    ("kind", toJson stx.getKind.toString),
+    ("start", sourcePosition stx.getPos?),
+    ("end", sourcePosition stx.getTailPos?)]
+
+partial def headerLets (stx : Syntax) : Array Json := Id.run do
+  let mut output := #[]
+  if stx.isOfKind `Lean.Parser.Term.let then
+    output := output.push (Json.mkObj [
+      ("node", syntaxRange stx),
+      ("children", .arr (stx.getArgs.map syntaxRange))])
+  for child in stx.getArgs do
+    output := output ++ headerLets child
+  return output
+
+partial def findDeclarations (stx : Syntax) : IO (Array Json) := do
+  if stx.isOfKind `Lean.Parser.Command.theorem then
+    unless stx.getArgs.size == 4 do
+      throw (IO.userError s!"unexpected theorem AST arity {stx.getArgs.size}")
+    let some begin := stx[0].getPos? | throw (IO.userError "missing theorem start")
+    let some typeEnd := stx[2].getTailPos? | throw (IO.userError "missing signature end")
+    let some valueStart := stx[3].getPos? | throw (IO.userError "missing value start")
+    unless typeEnd.byteIdx <= valueStart.byteIdx do
+      throw (IO.userError "signature overlaps declaration value")
+    return #[Json.mkObj [
+      ("name", toJson stx[1][0].getId.toString),
+      ("start", toJson begin.byteIdx),
+      ("signature_end", toJson typeEnd.byteIdx),
+      ("value_start", toJson valueStart.byteIdx),
+      ("value_kind", toJson stx[3].getKind.toString),
+      ("header_lets", .arr (headerLets stx[2]))]]
+  let mut output := #[]
+  for child in stx.getArgs do
+    output := output ++ (← findDeclarations child)
+  return output
+
+partial def signatureNodes (stx : Syntax) : Array (Name × Syntax) := Id.run do
+  if stx.isOfKind `Lean.Parser.Command.theorem then
+    return #[(stx[1][0].getId, stx[2])]
+  let mut output := #[]
+  for child in stx.getArgs do
+    output := output ++ signatureNodes child
+  return output
+
+partial def syntaxShape : Syntax → Json
+  | .missing => .str "missing"
+  | .atom _ text => .arr #[.str "atom", .str text]
+  | .ident _ _ name _ => .arr #[.str "identifier", .str name.toString]
+  | .node _ kind children =>
+      let relevant :=
+        if kind == `Lean.Parser.Term.let && children.size == 4 then
+          children.extract 0 2 ++ children.extract 3 4
+        else children
+      .arr #[.str kind.toString, .arr (relevant.map syntaxShape)]
+
+unsafe def main (arguments : List String) : IO UInt32 := do
+  initSearchPath "/workspace/scratch/d199a892543d/lean-4.19.0-linux"
+  enableInitializersExecution
+  let environment ← importModules (loadExts := true)
+    #[{ module := `Lean }, { module := `Std }] {}
+  let pairs := arguments.toArray
+  unless pairs.size % 2 == 0 do
+    throw (IO.userError "expected source/rendered-header file pairs")
+  for index in [:pairs.size / 2] do
+    let file := pairs[index * 2]!
+    let renderedFile := pairs[index * 2 + 1]!
+    let contents ← IO.FS.readFile file
+    let moduleSyntax ← Parser.testParseModule environment file contents
+    let declarations ← findDeclarations moduleSyntax.raw
+    let renderedContents ← IO.FS.readFile renderedFile
+    let renderedSyntax ← Parser.testParseModule environment renderedFile renderedContents
+    let sourceSignatures := signatureNodes moduleSyntax.raw
+    let renderedSignatures := signatureNodes renderedSyntax.raw
+    unless sourceSignatures.size == renderedSignatures.size do
+      throw (IO.userError s!"declaration count differs in {file}")
+    let mut comparisons := #[]
+    for declarationIndex in [:sourceSignatures.size] do
+      let (sourceName, sourceSignature) := sourceSignatures[declarationIndex]!
+      let (renderedName, renderedSignature) := renderedSignatures[declarationIndex]!
+      unless sourceName == renderedName do
+        throw (IO.userError s!"declaration order/name differs in {file}: {sourceName} / {renderedName}")
+      let sourceShape := (syntaxShape sourceSignature).compress
+      let renderedShape := (syntaxShape renderedSignature).compress
+      unless sourceShape == renderedShape do
+        throw (IO.userError s!"signature AST differs in {file}: {sourceName}")
+      comparisons := comparisons.push (toJson sourceName.toString)
+    IO.println (Json.mkObj [
+      ("file", toJson file),
+      ("bytes", toJson contents.utf8ByteSize),
+      ("declarations", .arr declarations),
+      ("matching_rendered_signature_ASTs", .arr comparisons)]).compress
+  return 0

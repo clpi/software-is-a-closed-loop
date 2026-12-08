@@ -1,0 +1,8 @@
+{
+  "failure": "Reviewer initially appended an extra newline after reconstructing the multiline Git signature field. The field already preserves its trailing newline as a final empty continuation.",
+  "local_signature_length": 801,
+  "remote_signature_length": 801,
+  "exact_join_matches_remote": true,
+  "local_tail": "'eH3PM3RGNzW0CSdSPGqIf8x6\\nU3i4nIpJ1osxV8q7QfXW\\n=GVK5\\n-----END PGP SIGNATURE-----\\n'",
+  "remote_tail": "'eH3PM3RGNzW0CSdSPGqIf8x6\\nU3i4nIpJ1osxV8q7QfXW\\n=GVK5\\n-----END PGP SIGNATURE-----\\n'"
+}

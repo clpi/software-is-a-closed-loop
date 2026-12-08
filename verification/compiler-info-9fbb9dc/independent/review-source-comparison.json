@@ -1,0 +1,105 @@
+{
+  "pin": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+  "tree": "fc6285500a2a2bce37edbf1ba06f5787c00b475b",
+  "reviewed_files": 16,
+  "status": "PASS",
+  "files": [
+    {
+      "path": "RobustPolicy.lean",
+      "reviewed_sha256": "d6b87a8719386ba60b2c5de3b541f81a7c389e65b662b7f30684d4a724a3f4d0",
+      "pinned_sha256": "d6b87a8719386ba60b2c5de3b541f81a7c389e65b662b7f30684d4a724a3f4d0",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationModel.lean",
+      "reviewed_sha256": "22b401513d2a7e7a8a3e22bd22845109cbfa5a73e4f258b9bfb7839442856468",
+      "pinned_sha256": "22b401513d2a7e7a8a3e22bd22845109cbfa5a73e4f258b9bfb7839442856468",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationPolicy.lean",
+      "reviewed_sha256": "1b7a3a3c749492d6631576a54bf08a7853fc88444085691349c3022146684126",
+      "pinned_sha256": "1b7a3a3c749492d6631576a54bf08a7853fc88444085691349c3022146684126",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationController.lean",
+      "reviewed_sha256": "f8f015da1207a5b0945d31d70339cf0619452828efef73fc5035de01d8f166ea",
+      "pinned_sha256": "f8f015da1207a5b0945d31d70339cf0619452828efef73fc5035de01d8f166ea",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationEnvelope.lean",
+      "reviewed_sha256": "66c23e940c154086bae728d5ef40aba1072c9648ddc8cc8b5dc75d8ff505e613",
+      "pinned_sha256": "66c23e940c154086bae728d5ef40aba1072c9648ddc8cc8b5dc75d8ff505e613",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationControls.lean",
+      "reviewed_sha256": "6fccee120656bd95315af3e219ef9de66ba9868a58b106245b1ddb5b027b688d",
+      "pinned_sha256": "6fccee120656bd95315af3e219ef9de66ba9868a58b106245b1ddb5b027b688d",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationEnvelopeControls.lean",
+      "reviewed_sha256": "d02ce00951eed14da6f6472560ce185d379d4b65f7b2fa2cbb72066111c444c8",
+      "pinned_sha256": "d02ce00951eed14da6f6472560ce185d379d4b65f7b2fa2cbb72066111c444c8",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "RobustPolicyJson.lean",
+      "reviewed_sha256": "9b7728a40618c7b84408c8fdfc21cb53e9757f9e04f4acc58e17188b4165b903",
+      "pinned_sha256": "9b7728a40618c7b84408c8fdfc21cb53e9757f9e04f4acc58e17188b4165b903",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "ObservationJson.lean",
+      "reviewed_sha256": "132a5d060a55bd323f66b198c4da8baaeb3647eb4138ef82b07a8e0643264ce9",
+      "pinned_sha256": "132a5d060a55bd323f66b198c4da8baaeb3647eb4138ef82b07a8e0643264ce9",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "RobustPolicyCli.lean",
+      "reviewed_sha256": "f2fb79d1305b90e75dc78eaf9c449f86aeff3c02c0cada915733f432572c69ac",
+      "pinned_sha256": "ddf463bd975197bc19fd3c5fd136ed9875fc203f0d208d77c6819bbc9e54288c",
+      "status": "REVIEWED COMMENT-ONLY WORD CHANGE; cli-comment-scan-reconciliation.json"
+    },
+    {
+      "path": "RepairCli.lean",
+      "reviewed_sha256": "e50903a3dc7c89a377e915e66538a468c24902b3a7f2ad7dbc86766595701829",
+      "pinned_sha256": "e50903a3dc7c89a377e915e66538a468c24902b3a7f2ad7dbc86766595701829",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "tools/repair.py",
+      "reviewed_sha256": "817ddc67b4c960b4c82c5546537b1b37ed56bc643fbb683fbb9cf30172d678a1",
+      "pinned_sha256": "817ddc67b4c960b4c82c5546537b1b37ed56bc643fbb683fbb9cf30172d678a1",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "tools/check_policy.py",
+      "reviewed_sha256": "c51589f9a519671b858804b4258c2ea6bbad3676e81b7052d624e11ef3808521",
+      "pinned_sha256": "c51589f9a519671b858804b4258c2ea6bbad3676e81b7052d624e11ef3808521",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "tools/policy-contract.json",
+      "reviewed_sha256": "2f3b511b12584516e4d74fc94447b25aac24f9ad7395b333c1ee89e86e4eab48",
+      "pinned_sha256": "2f3b511b12584516e4d74fc94447b25aac24f9ad7395b333c1ee89e86e4eab48",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": "tools/check.py",
+      "reviewed_sha256": "80162683e9dcbe16b4b9c345b8b61cfef3129db9cce88b5f30a70f964d9c6990",
+      "pinned_sha256": "80162683e9dcbe16b4b9c345b8b61cfef3129db9cce88b5f30a70f964d9c6990",
+      "status": "IDENTICAL"
+    },
+    {
+      "path": ".github/workflows/check.yml",
+      "reviewed_sha256": "ae387c44f89f49a9d6e4dece04a83ccae48f2d4f83763dca2d61edc6c62aa170",
+      "pinned_sha256": "ae387c44f89f49a9d6e4dece04a83ccae48f2d4f83763dca2d61edc6c62aa170",
+      "status": "IDENTICAL"
+    }
+  ],
+  "scope": "Independent counterexample/design review inputs reconciled with frozen candidate; full gate remains running."
+}

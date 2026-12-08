@@ -1,0 +1,30 @@
+tree fc6285500a2a2bce37edbf1ba06f5787c00b475b
+parent fcf0ca2d6deb8cd0cc10cdac154c07a2b1e2775e
+parent 4d36367d545a0c4d96ffe12e11f84bd0a16a9f97
+author Chris Pecunies <chris@pecunies.com> 1796639483 -0800
+committer GitHub <noreply@github.com> 1796639483 -0800
+gpgsig -----BEGIN PGP SIGNATURE-----
+ 
+ wsFcBAABCAAQBQJrFor7CRC1aQ7uu5UhlAAAYjUQABuJnR1lI/d/xS5fizRetqNp
+ a+bKjCxXkj+PvriTJAjqP3s3xTqjUCCMV5mgCPtcq6k+igf8X5Z2Cl2A7dgILIXT
+ KBx9LNA1YYkQGyLB7V3dJuOAyHHgJCM4j3QZz5ZPonjHzDrV6XZ7F7/fVeh7yN50
+ LCmFoVG2PDt/5fu9woONKeUk+QHUgMTWCWLYX8kulMA2x2gIK5cEp1AagBCv549U
+ ryicQ/DLrZoQytyZc2Qz9Chx/FLNvELwSYTRQXteXKvMOGh/yewCIBHFz3qFVFNz
+ MvMNo7y0UfflDxiEirL9hj/KjkrN7ZdRyAfaIqQJgD5nDRiYkJpwmOg1nvYRzt1o
+ IpmYqXxvljH+vhgD7wUahZU4l7wd86Psioxg9Mxg/c68g4L8fKjkAKtVS9ergHpV
+ KaJmXCc74TXwU+zi1DCC/bkjHi+oELYI+q6Jv0kHOr/jzBGbBsbGibi5IkCjfTXQ
+ wr9LmpxNBVrV51QcHYkez55PUAM9ZhlDyaiUpj6kP+mMiwwRfIFlcswqCYs5oEfm
+ LIQlGLcSxCJPRszI9ngjl1cyMlbk/sSGmHjrXBomMXs+jmi/c051Ozj4G39tVBg8
+ mOXzfA5LTuuKdhEJoYv8wh1AUpSVmYCLClTYS45reH3PM3RGNzW0CSdSPGqIf8x6
+ U3i4nIpJ1osxV8q7QfXW
+ =GVK5
+ -----END PGP SIGNATURE-----
+ 
+
+Merge PR #6: exact full-history robust policies and 926-theorem census
+
+Adopt candidate 4d36367d545a0c4d96ffe12e11f84bd0a16a9f97, tree fc6285500a2a2bce37edbf1ba06f5787c00b475b, from base fcf0ca2d6deb8cd0cc10cdac154c07a2b1e2775e.
+
+Independent fresh-clone whole gate: PASS, all 71 Lean files, 926 explicit declarations, 1876 theorem constants, 3522 safe constants, 145 rejected controls. All 136 inputs match the candidate. All 926 census signature ASTs match; cold 37-module public wrapper passes four independently specified fixtures. Candidate push and PR integration CI both pass. Full receipts are archived in PR #6.
+
+Claims remain scoped to declared observations/models. Generic correctness premises remain labeled; blanket inevitable compiler information loss is refuted by recoverable constructions.

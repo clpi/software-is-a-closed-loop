@@ -1,0 +1,89 @@
+{
+  "candidate_pin": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+  "census_statements": 926,
+  "current_default_pin": "9fbb9dc87409a0a18e637273c0e728fea81f68de",
+  "current_input_reconciliation_sha256": "b19dc13d237b9c9ee59ad05e4176e9da4589567f025b0eca4f53622642241034",
+  "fresh_remote_CI_metadata_and_raw_log_reconciliation": [
+    {
+      "actual_checkout": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+      "checked_Lean_files": 71,
+      "conclusion": "success",
+      "event": "push",
+      "job_id": 146547970604,
+      "raw_log_bytes": 79710,
+      "raw_log_sha256": "ec61bb70b8b02bb3e988a5527ab4fd4e538b957049b9f7a505ac5c85ab34848d",
+      "run_id": 47795456217,
+      "run_url": "https://github.com/clpi/software-compilers-lose-info/actions/runs/47795456217",
+      "status": "completed",
+      "workflow_head_sha": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97"
+    },
+    {
+      "actual_checkout": "27c51e9eb4e1047fbbac206669d3b055369151db",
+      "checked_Lean_files": 71,
+      "conclusion": "success",
+      "event": "pull_request",
+      "job_id": 146548504009,
+      "raw_log_bytes": 80493,
+      "raw_log_sha256": "d73845c4e9cdd614ec8adeaf5f17ea0807ef2031964f5f64db9c922389749ea6",
+      "run_id": 47795611786,
+      "run_url": "https://github.com/clpi/software-compilers-lose-info/actions/runs/47795611786",
+      "status": "completed",
+      "workflow_head_sha": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97"
+    },
+    {
+      "actual_checkout": "9fbb9dc87409a0a18e637273c0e728fea81f68de",
+      "checked_Lean_files": 71,
+      "conclusion": "success",
+      "event": "push",
+      "job_id": 146566739825,
+      "raw_log_bytes": 79439,
+      "raw_log_sha256": "a826acb50f68af8d71e5cf546a67b9b26e6bc4d2f2aebb3b6deac7fc2ec0dc7d",
+      "run_id": 47800999612,
+      "run_url": "https://github.com/clpi/software-compilers-lose-info/actions/runs/47800999612",
+      "status": "completed",
+      "workflow_head_sha": "9fbb9dc87409a0a18e637273c0e728fea81f68de"
+    }
+  ],
+  "fresh_remote_input_blob_identity_and_sha256_matches": 136,
+  "fresh_source_hygiene_scanner_files": 71,
+  "full_tree_entries": 1024,
+  "full_tree_object_hashes_recomputed": 33,
+  "historical_gate_allowed_standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "historical_gate_custom_axioms": 0,
+  "historical_gate_lanes": {
+    "certificate_validation": "PASS",
+    "compiler_replay": "PASS",
+    "contextual_compiler_replay": "PASS",
+    "live_validation": "PASS",
+    "policy_validation": "PASS",
+    "runtime_validation": "PASS",
+    "trajectory_validation": "PASS"
+  },
+  "historical_gate_rejected_controls": 145,
+  "historical_gate_safe_constants": 3522,
+  "historical_gate_source_escapes": 0,
+  "historical_gate_theorem_constants": 1876,
+  "historical_gate_warnings_as_errors": true,
+  "identical_candidate_and_merge_tree": "fc6285500a2a2bce37edbf1ba06f5787c00b475b",
+  "lean_files": 71,
+  "limits": [
+    "The proof claims remain relative to declared observation/model semantics.",
+    "JSON text parsing, printing, process IO and physical compiler integration retain the proof boundaries documented in the source census.",
+    "GitHub reports the signature valid; this verifier recomputes the raw commit hash but does not perform separate GPG key verification."
+  ],
+  "local_full_gate_rerun_this_session": false,
+  "observed_at_utc": "2026-12-08T03:27:27.582386+00:00",
+  "preserved_census_AST_execution_sha256": "bae8cfb85190710bad2f0fe038f173a2d574fcfd52a0b287590406fe37a0db76",
+  "preserved_cold_wrapper_cases_revalidated": 4,
+  "preserved_cold_wrapper_execution_sha256": "3a4e312a751ee20e8e1c9169d2c17fe245a2c4c6a720999431cce40f8a46e7b8",
+  "preserved_independent_candidate_gate_receipt_sha256": "d229f1f6d990a680023e59b0e6d3d401db0a08c0e5c2c4a3480b76b2a5ba8c88",
+  "preserved_merge_reconciliation_sha256": "79dfef87511e3adb3aeecb510a83def17e5c78b1b89d0ad1b33c9b6dd6cdafce",
+  "repository": "clpi/software-compilers-lose-info",
+  "schema": "compiler-source-evidence-recheck-v1",
+  "scope": "Fresh independent source/tree/hash and recorded-evidence validation, plus a fresh run of the frozen lexical source scanner. Historical candidate build, AST execution, cold wrapper and hosted build executions are preserved evidence and are not represented as newly rerun local proof compilation.",
+  "verdict": "PASS"
+}

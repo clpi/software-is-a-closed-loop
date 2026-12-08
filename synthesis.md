@@ -454,22 +454,44 @@ State: executed-arithmetic evidence — below kernel-checked
 proof in this ledger, placed at stage 4 as the retraction law
 in miniature.
 
-Stages 2, 4, and 5 — software-compilers-lose-info, census pin
-f531e31a. 33 theorems: a general loss lemma and a concrete
-distinguishing pair prove that no recovery map exists for a
-forgetting compiler (exact provenance is not a function of the
-conventional artifact); preservation proves recovery as a
-retraction on the qualified quotient, premise cones read from
-the carried artifact exactly, and merge reachability exactly
-the transitive closure of the union of the topologies;
-completeness proves same carried artifact exactly when same
-qualified quotient. Of the 14 audited headline results, 10 are
-axiom-free and 4 rest on propext and quotient soundness only.
-Carried openly: the behavior of a merge is not the join of the
-behaviors (derivation growth is proven one direction only);
-the general join-semilattice claim over all software states
-is a labeled premise, with only its hypergraph instance
-proven. State: PROVEN at the pin on the repo's recorded log.
+Stages 2, 4, and 5 — software-compilers-lose-info, completed census/source
+pin `9fbb9dc87409a0a18e637273c0e728fea81f68de` (targeted adoption 2026-12-07).
+The [full census](census/software-compilers-lose-info.md) contains 71 Lean files
+and 926 explicit theorems, including every source statement, classification
+and strength note. The old census pin `f531e31a4e647461a28228e4b9d64f40d1782908`
+and later dated extraction watches are superseded for this placement.
+
+At stage 2, recovery is characterized relative to a selected observation and
+retained artifact; same-artifact sources with different required observations
+establish loss. At stage 4, sufficient sidecars, contextual quotients and
+finite algorithms retain exactly the admitted distinctions, including all
+finite words of a supplied finite generator system. At stage 5, reversible
+checked repairs, changing-source schedules, complete multiobjective trajectory
+frontiers and independently verified external certificates turn these
+representations into explicit executable decisions.
+
+The robust-policy extension quantifies over every deterministic controller
+using the complete visible action/observation history of a declared finite
+adversarial model. Common enabled actions and every admitted hidden-world
+outcome are respected. Constructive translations preserve complete terminal
+lists; solver and checker derive the exact attainable robust Pareto score set.
+The actual returned Json AST policy identities and executable instructions are
+bound to that model. Typed same-state envelope compression preserves each
+fixed controller's feasibility and exact componentwise worst guarantee; it
+does not promise raw terminal-list identity or automatic recursive compression
+in the public JSON compiler.
+
+Generic correctness/equivalence, factorization, previous-validity and model
+correspondence obligations remain named PREMISE/qualification contracts where
+appropriate; the concrete public constructions discharge their specific
+helper invariants. Physical compiler coverage, byte parsing/printing, IO,
+undeclared futures, infinite horizons and machine-time optimality remain
+outside these theorems. Identity retention refutes blanket inevitable loss.
+State: **PROVEN AT THE DECLARED MODELS**, with independent candidate whole
+gate, exact merge reconciliation and [actual merge execution](verification/compiler-info-9fbb9dc/README.md).
+All 136 gate inputs reconcile; 145 standing controls reject. The historical
+920 extraction count omitted six inline attribute-prefixed theorems, which
+the 926-row Lean syntax comparison includes.
 
 Stages 3 and 4 — software-is-more-traceable-than-you-think,
 census pin 4420fb1e. At this pin the repo carries a readme and

@@ -1,0 +1,19 @@
+{
+  "pin": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+  "status": "PASS",
+  "author_receipt_sha256": "51681234af5bb283bf3d6a6b548bdf85277c593ad88115f942731c6136bfda9f",
+  "independent_receipt_sha256": "d229f1f6d990a680023e59b0e6d3d401db0a08c0e5c2c4a3480b76b2a5ba8c88",
+  "identical_input_count": 136,
+  "lean_files": 71,
+  "explicit_declarations": 926,
+  "theorem_constants": 1876,
+  "safe_constants": 3522,
+  "custom_axioms": 0,
+  "source_escapes": 0,
+  "warnings_as_errors": true,
+  "allowed_standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

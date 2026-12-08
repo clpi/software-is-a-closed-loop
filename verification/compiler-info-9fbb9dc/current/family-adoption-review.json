@@ -1,0 +1,100 @@
+{
+  "schema": "compiler-family-adoption-independent-review-v1",
+  "verdict": "PASS",
+  "checked_at_utc": "2026-12-08T03:28:53.565019+00:00",
+  "family_base": "5fa40b2d45584e8a84f51d2833bd1c1b4d0abbae",
+  "source_pin": "9fbb9dc87409a0a18e637273c0e728fea81f68de",
+  "source_tree": "fc6285500a2a2bce37edbf1ba06f5787c00b475b",
+  "primary_files": [
+    "README.md",
+    "census.md",
+    "census/software-compilers-lose-info.md",
+    "proof-strength.md",
+    "synthesis.md",
+    "synthesis-pins.json"
+  ],
+  "explicit_theorem_rows_preserved": 926,
+  "source_fingerprints_preserved": 71,
+  "source_census_sha256": "18d078723ba7e1e2536da8967c868b22565c040a691e321544a13fe9adfa17f5",
+  "all_six_primary_placements_name_source_pin": true,
+  "only_machine_readable_change": "census_pins.software-compilers-lose-info: f531e31a4e647461a28228e4b9d64f40d1782908 -> 9fbb9dc87409a0a18e637273c0e728fea81f68de",
+  "unrelated_pin_keys_and_values_unchanged": true,
+  "unrelated_pin_bytes_unchanged": true,
+  "unrelated_document_text_unchanged": true,
+  "dated_watch_history_unchanged": true,
+  "prior_annex_preserved_verbatim": true,
+  "prior_annex_sha256": "87b49bd0a50e9594a8bdcae0b992dbce07452e5958b32b405f2b0c325ea2d256",
+  "unresolved_source_self_references": 0,
+  "evidence_readme_exists": false,
+  "evidence_link_status": "PENDING: root is populating evidence; primary-file review is complete",
+  "section_comparisons": {
+    "proof-strength.md": {
+      "old_target_sha256": "3b23686b73ab7b116cb9622196ded8759822b60f35be04eabf39d11dfcdd974a",
+      "new_target_sha256": "40ea0665e0ed04f30d00e9ab8e64744732abf2383f3f2594b404264e08f8e67c",
+      "unchanged_prefix_sha256": "bff9c48672ab10a77717a77146f99bb84b8c8b1953c24a7b20189f737eb93585",
+      "unchanged_suffix_sha256": "e12a4e25bf9f17752d9ab52731457c49fe1a55709f67b12fa03c00cd1e08bcb4"
+    },
+    "synthesis.md": {
+      "old_target_sha256": "346caa77cfb27fc204fecfb6835a43c6d2154582dfddfaa1cff3b99229acadc7",
+      "new_target_sha256": "5ed6d15a95b6c1f2751ce9401c44f1280915997ab960418aa551aae917e1a2b8",
+      "unchanged_prefix_sha256": "06559ec805001c630520f2bee0a29642a50d1bfc65a9277f85a9cb908a569641",
+      "unchanged_suffix_sha256": "bf166361eaaacf4fca8eaf7c9a06e31b83c253ef0f375ffbd91b03d921e9657f"
+    }
+  },
+  "census_edits": [
+    {
+      "kind": "insert",
+      "old_lines": [
+        2,
+        1
+      ],
+      "new_lines": [
+        2,
+        7
+      ],
+      "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "added_sha256": "8c5dba1a4680341ef035dce71105662b6e13a177611abce5801c91be4cea7ecd"
+    },
+    {
+      "kind": "replace",
+      "old_lines": [
+        696,
+        698
+      ],
+      "new_lines": [
+        702,
+        708
+      ],
+      "removed_sha256": "80f9c03e586f5c31f72e5d814948a5ac89fade8f26e0422513e412808d4b11ee",
+      "added_sha256": "c8cd5ac02a833ea841f6f50724b70c99a849b6fcb5b1d5e8bdca372d459cabd8"
+    }
+  ],
+  "files": {
+    "README.md": {
+      "base_sha256": "9dd744beeb06db4c8d15ab9dfc23bfdc2d7bc740282a3aa3bba2e0a2c37a5e80",
+      "candidate_sha256": "c744112348ea5ccb065f6196d96795579bb6d921792a6ff08b33440b62da300d"
+    },
+    "census.md": {
+      "base_sha256": "2700c0ec6a6b8f81793e044917b95ec08636b87bbc2979b507106f63ab8c8dcc",
+      "candidate_sha256": "ca917ca4b28048ae9b604992a41e4ec162b6983674f0e75e4d36a9490b09226d"
+    },
+    "census/software-compilers-lose-info.md": {
+      "base_sha256": "87b49bd0a50e9594a8bdcae0b992dbce07452e5958b32b405f2b0c325ea2d256",
+      "candidate_sha256": "152f90141cc82670e019bbc21b7fa7f8c3070840b9b11e6341d40402aad33934"
+    },
+    "proof-strength.md": {
+      "base_sha256": "e07ac3a68086e28b92bd3805a8d5147a39346abacbfa222e3df52825b97e3252",
+      "candidate_sha256": "e3eb28fb427997302cb65dfc10f268ae73082220ebb086af40580e2c72199957"
+    },
+    "synthesis.md": {
+      "base_sha256": "6b7de7b10aaa5ad7aa57b671d5d829aafa43ec4d65c96b692891757915013545",
+      "candidate_sha256": "3ffee91b63d99fba54b8c3e2b538df8a9dee93ef33d14af9159ffb66f5ffc80b"
+    },
+    "synthesis-pins.json": {
+      "base_sha256": "781557c0345dfa766ba21b81b3a8222d62d5573b59a1cc69351a4bf15c3e6dcf",
+      "candidate_sha256": "ff51cd84b1f3167fd795c7fa39182603db7c6999139ffdeaf753e13fac0e4079"
+    }
+  },
+  "review_scope": "Six primary document placements, exact current source census/fingerprints, prior annex, unrelated text/pins, dated watch history, and source claim boundaries. Evidence directory and future remote publication are separate checks.",
+  "method_sha256": "5bd56eacdec6e31b15c8801c6b905d825058ac937e797b2c26366c0ee7097b35"
+}
