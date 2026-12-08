@@ -1,0 +1,456 @@
+[
+  {
+    "kind": "policy",
+    "operation": "solve",
+    "modes": [
+      "sum"
+    ],
+    "worlds": [
+      {
+        "state": 0,
+        "score": [
+          0
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "actions": [
+          0
+        ],
+        "outcomes": [
+          {
+            "from": 0,
+            "action": 0,
+            "observation": 0,
+            "to": 1,
+            "cost": [
+              0
+            ]
+          },
+          {
+            "from": 0,
+            "action": 0,
+            "observation": 0,
+            "to": 2,
+            "cost": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1
+        ],
+        "outcomes": [
+          {
+            "from": 1,
+            "action": 0,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              0
+            ]
+          },
+          {
+            "from": 2,
+            "action": 0,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              9
+            ]
+          },
+          {
+            "from": 1,
+            "action": 1,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              7
+            ]
+          },
+          {
+            "from": 2,
+            "action": 1,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "policy",
+    "operation": "solve",
+    "modes": [
+      "sum"
+    ],
+    "worlds": [
+      {
+        "state": 0,
+        "score": [
+          0
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "actions": [
+          0
+        ],
+        "outcomes": [
+          {
+            "from": 0,
+            "action": 0,
+            "observation": 0,
+            "to": 1,
+            "cost": [
+              0
+            ]
+          },
+          {
+            "from": 0,
+            "action": 0,
+            "observation": 1,
+            "to": 2,
+            "cost": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1
+        ],
+        "outcomes": [
+          {
+            "from": 1,
+            "action": 0,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              0
+            ]
+          },
+          {
+            "from": 2,
+            "action": 0,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              9
+            ]
+          },
+          {
+            "from": 1,
+            "action": 1,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              7
+            ]
+          },
+          {
+            "from": 2,
+            "action": 1,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "policy",
+    "operation": "verify",
+    "modes": [
+      "sum"
+    ],
+    "worlds": [
+      {
+        "state": 0,
+        "score": [
+          0
+        ]
+      }
+    ],
+    "stages": [
+      {
+        "actions": [
+          0
+        ],
+        "outcomes": [
+          {
+            "from": 0,
+            "action": 0,
+            "observation": 0,
+            "to": 1,
+            "cost": [
+              0
+            ]
+          },
+          {
+            "from": 0,
+            "action": 0,
+            "observation": 0,
+            "to": 2,
+            "cost": [
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "actions": [
+          0,
+          1
+        ],
+        "outcomes": [
+          {
+            "from": 1,
+            "action": 0,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              0
+            ]
+          },
+          {
+            "from": 2,
+            "action": 0,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              9
+            ]
+          },
+          {
+            "from": 1,
+            "action": 1,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              7
+            ]
+          },
+          {
+            "from": 2,
+            "action": 1,
+            "observation": 0,
+            "to": 3,
+            "cost": [
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "certificate": [
+      "node",
+      [
+        [
+          [
+            "left",
+            [
+              "right",
+              [
+                "left",
+                [
+                  "done"
+                ]
+              ]
+            ]
+          ],
+          [
+            7
+          ]
+        ],
+        [
+          [
+            "left",
+            [
+              "left",
+              [
+                "done"
+              ]
+            ]
+          ],
+          [
+            9
+          ]
+        ],
+        [
+          [
+            "left",
+            [
+              "right",
+              [
+                "left",
+                [
+                  "done"
+                ]
+              ]
+            ]
+          ],
+          [
+            7
+          ]
+        ]
+      ],
+      [
+        "node",
+        [
+          [
+            [
+              "right",
+              [
+                "left",
+                [
+                  "done"
+                ]
+              ]
+            ],
+            [
+              7
+            ]
+          ],
+          [
+            [
+              "left",
+              [
+                "done"
+              ]
+            ],
+            [
+              9
+            ]
+          ],
+          [
+            [
+              "right",
+              [
+                "left",
+                [
+                  "done"
+                ]
+              ]
+            ],
+            [
+              7
+            ]
+          ]
+        ],
+        [
+          "leaf",
+          [
+            [
+              [
+                "done"
+              ],
+              [
+                9
+              ]
+            ],
+            [
+              [
+                "done"
+              ],
+              [
+                9
+              ]
+            ]
+          ]
+        ],
+        [
+          "node",
+          [
+            [
+              [
+                "left",
+                [
+                  "done"
+                ]
+              ],
+              [
+                7
+              ]
+            ],
+            [
+              [
+                "left",
+                [
+                  "done"
+                ]
+              ],
+              [
+                7
+              ]
+            ]
+          ],
+          [
+            "leaf",
+            [
+              [
+                [
+                  "done"
+                ],
+                [
+                  7
+                ]
+              ],
+              [
+                [
+                  "done"
+                ],
+                [
+                  7
+                ]
+              ]
+            ]
+          ],
+          [
+            "leaf",
+            []
+          ]
+        ]
+      ],
+      [
+        "leaf",
+        []
+      ]
+    ]
+  },
+  {
+    "kind": "policy",
+    "operation": "solve",
+    "dimensions": 2,
+    "game": [
+      "observe",
+      [
+        "terminal",
+        [
+          10,
+          0
+        ]
+      ],
+      [
+        "terminal",
+        [
+          0,
+          10
+        ]
+      ]
+    ]
+  }
+]

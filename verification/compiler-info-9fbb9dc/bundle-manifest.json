@@ -1,0 +1,198 @@
+{
+  "schema": "compiler-census-adoption-bundle-v1",
+  "source_pin": "9fbb9dc87409a0a18e637273c0e728fea81f68de",
+  "source_census_sha256": "18d078723ba7e1e2536da8967c868b22565c040a691e321544a13fe9adfa17f5",
+  "scope": "Frozen evidence and targeted census adoption; not a new proof-gate run.",
+  "theorem_rows_sha256": "3ed192ae2a826f97afed909d90fbef795b6defaffd544b02e70d08c3e23bb98d",
+  "historical_census_sha256": "87b49bd0a50e9594a8bdcae0b992dbce07452e5958b32b405f2b0c325ea2d256",
+  "files": {
+    "README.md": {
+      "bytes": 8259,
+      "sha256": "e8bc769bd56b6038afc65758cf9b294b0e945a9582f293faec31eb24d1f4b707"
+    },
+    "archive-manifest.json": {
+      "bytes": 5597,
+      "sha256": "980f5de974b8f54a8c215872f5098db09bde0dfcd0c9ad6ea6288b911b5dcbca"
+    },
+    "current/author-receipt.json": {
+      "bytes": 116948,
+      "sha256": "51681234af5bb283bf3d6a6b548bdf85277c593ad88115f942731c6136bfda9f"
+    },
+    "current/census/IndependentCensus.lean.txt": {
+      "bytes": 4518,
+      "sha256": "2fb0233c08d3cb734e686cbfecd13b4008b8793a5a1a0131b4d1b2a57918dde5"
+    },
+    "current/census/audit.py": {
+      "bytes": 6791,
+      "sha256": "ba475d422e4f5f72e5ac589fe9d9e393bbd52f1393b159fe67ab3722f4d098b4"
+    },
+    "current/census/parser.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "current/census/parser.stdout.jsonl": {
+      "bytes": 184696,
+      "sha256": "1f5e40599c115a68cd3890a078ee53f6c1ba01d0b0e013f1bf00766a7cdeb13b"
+    },
+    "current/census/receipt.json": {
+      "bytes": 10387,
+      "sha256": "ed8807b5511e70a6fd53eb7b04980f724f3a6e6e09b9f8700ba0e8989006b673"
+    },
+    "current/census/review.md": {
+      "bytes": 8407,
+      "sha256": "863f8b09249aa9ee4ccdf1562cc926390a0e21135cc380344623b3605e43ba48"
+    },
+    "current/evidence-recheck.json": {
+      "bytes": 4333,
+      "sha256": "7ff733254bad92058f930bd60e2200c5707ea4900ef1de7a49d139da96ec5e60"
+    },
+    "current/family-adoption-review.json": {
+      "bytes": 4583,
+      "sha256": "c5f40d5a14de0dec2d9eb7d35b1f8cb51ba18e1cfc083169d07e0185c81f5849"
+    },
+    "current/family-adoption-review.md": {
+      "bytes": 4994,
+      "sha256": "1b8d1ad7969c83eb65f9e15b7e25ccb2eb916a07cdeb6cf229c81729700207cc"
+    },
+    "current/input-reconciliation.json": {
+      "bytes": 28256,
+      "sha256": "b19dc13d237b9c9ee59ad05e4176e9da4589567f025b0eca4f53622642241034"
+    },
+    "current/method/audit_family.py": {
+      "bytes": 7105,
+      "sha256": "5bd56eacdec6e31b15c8801c6b905d825058ac937e797b2c26366c0ee7097b35"
+    },
+    "current/method/verify_recovered_evidence.py": {
+      "bytes": 13840,
+      "sha256": "4e7e98cf37e7b97c05d795c5f9669b0c36b47d365b26f1d4dcc3bb46cc248539"
+    },
+    "current/source-tree.json": {
+      "bytes": 275539,
+      "sha256": "959b786e461f89745037eb0c318f57b2e0508d06b1fec63046c8c90fadc953f4"
+    },
+    "hosted/candidate-ci-receipt.json": {
+      "bytes": 4777,
+      "sha256": "13b8c2ac2c79df883013c207c7c5421562a55f3336891a05091a61c7c96cfd80"
+    },
+    "hosted/candidate-job-146547970604.log": {
+      "bytes": 79710,
+      "sha256": "ec61bb70b8b02bb3e988a5527ab4fd4e538b957049b9f7a505ac5c85ab34848d"
+    },
+    "hosted/merge-ci-receipt.json": {
+      "bytes": 2075,
+      "sha256": "084cd536f801b45cbd2e1012eb942b65ddab7dc13e21799b4d59d486dce56e77"
+    },
+    "hosted/merge-job-146566739825.log": {
+      "bytes": 79439,
+      "sha256": "a826acb50f68af8d71e5cf546a67b9b26e6bc4d2f2aebb3b6deac7fc2ec0dc7d"
+    },
+    "hosted/pr-job-146548504009.log": {
+      "bytes": 80493,
+      "sha256": "d73845c4e9cdd614ec8adeaf5f17ea0807ef2031964f5f64db9c922389749ea6"
+    },
+    "independent/author-input-comparison.json": {
+      "bytes": 577,
+      "sha256": "e9e0f96a38f66ffb77f7b652c1870bdd4e4c9450cbe0f6781c8614681adf8203"
+    },
+    "independent/candidate-review.md": {
+      "bytes": 6918,
+      "sha256": "1642ee4f5fcf19740bb1e58c35416d6d86daa94ad68f60f202f0483001005ee2"
+    },
+    "independent/census/execution.json": {
+      "bytes": 8492,
+      "sha256": "bae8cfb85190710bad2f0fe038f173a2d574fcfd52a0b287590406fe37a0db76"
+    },
+    "independent/census/parser.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "independent/cold-wrapper/batch-input.json": {
+      "bytes": 7458,
+      "sha256": "14d9c5e121ab5e5fe3c48decfc4f954cc636c6e8fd538ae046b681eebe53888b"
+    },
+    "independent/cold-wrapper/execution.json": {
+      "bytes": 6991,
+      "sha256": "3a4e312a751ee20e8e1c9169d2c17fe245a2c4c6a720999431cce40f8a46e7b8"
+    },
+    "independent/cold-wrapper/stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "independent/cold-wrapper/stdout.json": {
+      "bytes": 2891,
+      "sha256": "3586912b9a6e21608dccd5b222bc4ab0cd63a77f47e59890e70c8d48f3de3808"
+    },
+    "independent/execution.json": {
+      "bytes": 1462,
+      "sha256": "dccb726762479adc05b0706c1488a68b6f82c8f61423d4c30844de50aac9dbca"
+    },
+    "independent/family-draft-review.json": {
+      "bytes": 2964,
+      "sha256": "a123d962bc9f8dc3ccc5d81f6261b5d140817f683afb8d825e2ca943c2c162bf"
+    },
+    "independent/full-gate.log": {
+      "bytes": 4904,
+      "sha256": "fef12074d4a193040107d2978fbfb6eecd89fa8b803bed355de9c3a2c19b9fdb"
+    },
+    "independent/gate-receipt.json": {
+      "bytes": 116936,
+      "sha256": "d229f1f6d990a680023e59b0e6d3d401db0a08c0e5c2c4a3480b76b2a5ba8c88"
+    },
+    "independent/input-comparison.json": {
+      "bytes": 40222,
+      "sha256": "d4ce81b1a4b64379ebb1ba56f0b2282abf78d0c1d68343c9774cff7ac78288f1"
+    },
+    "independent/merge/gate-input-comparison.json": {
+      "bytes": 54502,
+      "sha256": "c9beb254f3d1aeac44c0dd9e4fb59f48dc43c6fc99e87d6d9c35e6d7b78bfb91"
+    },
+    "independent/merge/merge-commit.raw": {
+      "bytes": 1888,
+      "sha256": "ce2e31f7c54e40d15df78e2aac1b8d1a8e51d311024a8f2a26d5acff77c9d94d"
+    },
+    "independent/merge/reconcile_merge.py": {
+      "bytes": 7214,
+      "sha256": "00e64fd73256aac61fa8f7a558eea000c03880676b0f8e305681341ba34f1738"
+    },
+    "independent/merge/reconciliation.json": {
+      "bytes": 8814,
+      "sha256": "79dfef87511e3adb3aeecb510a83def17e5c78b1b89d0ad1b33c9b6dd6cdafce"
+    },
+    "independent/merge/remote-merge_commit.json": {
+      "bytes": 4155,
+      "sha256": "98690d7a0b72b5ffb5c4ebd742bfe34f0724a6801cdc7a146c9dc8375f9bd8f9"
+    },
+    "independent/merge/signature-reader-correction.json": {
+      "bytes": 525,
+      "sha256": "61933aad64916d5e93fc47af958f78d822d545b8fcc691d804a2e7e9b75ba937"
+    },
+    "independent/method/IndependentCensus.lean.txt": {
+      "bytes": 4551,
+      "sha256": "3b4c25048d3ad7805c4a90b5a38b3e5e53111c75206f63f0c1fe5b38a823c223"
+    },
+    "independent/method/run_census.py": {
+      "bytes": 6220,
+      "sha256": "f57f6bf29621b643a2a34991166c530d3989df277c69288d04cb057681fdc207"
+    },
+    "independent/method/run_gate.py": {
+      "bytes": 4448,
+      "sha256": "0735b353bc21c4f82234270574d26833a6df921c00f6e4d9e3839649b78c0ae2"
+    },
+    "independent/method/run_wrapper.py": {
+      "bytes": 7244,
+      "sha256": "256e1f3352f86daa62a956b1419434f06a99f5531c9e3c1a55956ffc1ce4d44d"
+    },
+    "independent/review-source-comparison.json": {
+      "bytes": 4588,
+      "sha256": "bf2d9a91a9e31601b39fd7f9c517d218d4f0e99ce3a9b0cb717efcca707dfe64"
+    },
+    "review/invocation-accounting.json": {
+      "bytes": 2891,
+      "sha256": "adc840dbdb0854efd791e92a842f7e82688d553c451c082fd07d0d322a249fc9"
+    },
+    "verify_bundle.py": {
+      "bytes": 5005,
+      "sha256": "10e0db2809670a3a4574cb0836cf949bad33c3e2316ed6e080bdc4e552173e43"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "reviewer": "fresh nonauthor final_independent_review",
+  "pin": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+  "tree": "fc6285500a2a2bce37edbf1ba06f5787c00b475b",
+  "parents": [
+    "fcf0ca2d6deb8cd0cc10cdac154c07a2b1e2775e"
+  ],
+  "checkout": "/tmp/compiler-policy-independent-4d36367d545a-vbhsd_f2/checkout",
+  "clone_command": [
+    "git",
+    "clone",
+    "--no-local",
+    "--no-checkout",
+    "/workspace/scratch/fdf08bb121e5/strengthening/wave6-source",
+    "/tmp/compiler-policy-independent-4d36367d545a-vbhsd_f2/checkout"
+  ],
+  "lean": "/workspace/scratch/fd71d82d18da/recovered-toolchains/independent/lean-4.19.0-linux/bin/lean",
+  "lean_sha256": "92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023",
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "command": [
+    "sh",
+    "check.sh"
+  ],
+  "started_utc": "2026-12-07T09:59:01.857385+00:00",
+  "clean_before": true,
+  "finished_utc": "2026-12-07T10:22:15.114972+00:00",
+  "elapsed_seconds": 1393.0928903829918,
+  "exit_code": 0,
+  "clean_after": true,
+  "receipt_sha256": "d229f1f6d990a680023e59b0e6d3d401db0a08c0e5c2c4a3480b76b2a5ba8c88",
+  "full_gate_sha256": "fef12074d4a193040107d2978fbfb6eecd89fa8b803bed355de9c3a2c19b9fdb",
+  "gated_inputs": 136,
+  "lean_files": 71,
+  "explicit_theorems_and_lemmas": 926,
+  "safe_constants": 3522,
+  "theorem_constants": 1876,
+  "rejected_controls": 145,
+  "input_reconciliation": "PASS"
+}

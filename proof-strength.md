@@ -351,22 +351,19 @@ New rows from the sweep:
   exact comparisons (five, byte-identical). Gate: none in
   tree.
 
-## software-compilers-lose-info — pin f531e31a
+## software-compilers-lose-info — pin 9fbb9dc87409a0a18e637273c0e728fea81f68de
 
-- Proven: 33 theorems (loss 12, preservation 10, basic 5,
-  completeness 2, implications 4), plus the hypergraph
-  instance of the join-semilattice premise shape and a
-  4-theorem example. Of 14 audited headline results: 10
-  axiom-free, 4 on propext and quotient soundness only. The
-  other 19 theorems are not in the audit print list; their
-  axiom state is unknown from recorded evidence.
-- On named premises: the general join-semilattice claim over
-  all software states is a labeled premise; no theorem
-  depends on it.
-- Absent (by the repo's own scoping): merge behavior as the
-  join of behaviors — derivation growth is proven one
-  direction only. Controls: a recorded rejected mutation in
-  the example. Gate: the recorded check log at the pin.
+Targeted full recensus adopted 2026-12-07, superseding census pin `f531e31a4e647461a28228e4b9d64f40d1782908`. [Complete annex](census/software-compilers-lose-info.md); [final verification evidence](verification/compiler-info-9fbb9dc/README.md).
+
+| Pin | Lean files | Explicit theorems | Lemmas / UNREAD | Hygiene | Gate | Name verdict |
+|---|---:|---:|---|---|---|---|
+| `9fbb9dc87409a0a18e637273c0e728fea81f68de` | 71 | 926 | 0 / 0 | PASS: zero authored admissions, custom axioms or implementation escapes; only standard `propext`, `Classical.choice`, `Quot.sound` are allowed. | PASS: recursive warnings-as-errors compilation; 1,876 theorem constants, 3,522 safe constants; 145 rejected controls; independent candidate gate plus actual merge hosted execution. | SCOPED LOSS/RECOVERY PROVED; BLANKET INEVITABLE LOSS REFUTED. |
+
+- **Proven:** exact observation-relative loss/recovery and sufficient-information constructions; least contextual semantic representations; minimum finite sidecars and exact finite contextual quotients; weighted, reversible and changing-source repairs; exact multiobjective release trajectories and independently checked external certificates; exact robust Pareto policies over every deterministic function of complete visible action/observation history in a supplied finite adversarial model; literal returned JSON AST witness/instruction correspondence; fixed-controller worst-guarantee preservation under typed same-state envelope compression.
+- **PREMISE:** generic `Correct`/`Equivalent`, supplied child correspondence, pointwise witnesses, foreign-compiler factorization, representation and prior-validity contracts where they do the work; arbitrary-software join remains explicit. Concrete public constructions/checkers discharge their stated helper correctness/coverage premises. The census labels every theorem's specific load-bearing assumptions rather than treating all premises as automatically proved.
+- **Qualification boundary:** supplied states, emissions, contexts, actions, labels, costs and horizons define the model. No theorem binds them to every actual Idol/GCC execution. AST codec/handler results do not prove textual parsing, printing, IO, external deployment, or source/model completeness. No universal machine-time optimum, polynomial bound, undeclared-future hindsight optimum, randomized expected optimum, infinite-horizon result, or recursive public JSON envelope integration is claimed.
+- **Controls and evidence:** all existing runtime/replay lanes remain mandatory. The policy lane records 3,734 successful requests, 27 rejected requests and 111 response forgeries, with zero mismatch counters. A substitution of a legal tied policy absent from the checked cover is a standing rejection. Independent physical-trace and envelope attacks are separately recorded. The independent candidate gate checked `4d36367d545a0c4d96ffe12e11f84bd0a16a9f97`; equal-tree/input reconciliation and actual merge CI establish this source pin. No candidate run is relabeled as a local merge run.
+- **Count correction and preservation:** 920 in the historical 434th watch omitted six inline `@[simp] theorem` declarations; all 926 full rows are adopted, including all 723 preceding rows unchanged. Fresh Lean syntax comparison matches all 926 signatures. Generated theorem constants are counted separately from named source declarations. Dated watch entries below retain their original evidence scope and are superseded by this row for this repository's current census.
 
 ## software-is-more-traceable-than-you-think — pin 8f6a1280 (sweep re-census 2026-11-18; prior census pin 4420fb1e, superseded — the proof landed between the two pins)
 

@@ -1,0 +1,3940 @@
+{
+  "inputs": {
+    ".github/workflows/check.yml": "ae387c44f89f49a9d6e4dece04a83ccae48f2d4f83763dca2d61edc6c62aa170",
+    "Axioms.lean": "dcb35d9f837b5df59f70176bf400825cb2c94bfe62614d948da9c6c919f77e9d",
+    "Backtracking.lean": "b120770836815fa0fea9d4cb718ca910c9ea2503ce26be340509289c339cefde",
+    "BacktrackingControls.lean": "5976bb87bcf884cdb6693b69f7e25d9b417af98a5d97509a03dbc8bcf6b93964",
+    "BacktrackingExhaustiveControls.lean": "cdb8ef246350837060dc86c52b44ccdd5d155debb5826714102c119fea3f2941",
+    "Basic.lean": "6ecf389fc9f12f7248034d51f59c9164743b9342eeec5ac31a081beb0ec7543c",
+    "BudgetRepair.lean": "26dea32f8259e8e772548b0ea445fa0d95fd0c395de031e77e00fd7449ed01d3",
+    "BudgetRepairControls.lean": "65090794440dbb16a4603a53b56afce0d105c0579a5933fa8f8a3bb159b9aca6",
+    "CertificateCli.lean": "bbb87bc73eb92474a20381d17a214498e83bc0743a7d77fedd786f4feefc5213",
+    "CertificateJson.lean": "77b82efc60fe563098da907361bc7945cb910244a1020dc760ce53b516cbc1ef",
+    "Channel.lean": "c36fa5b99d3a82d1aabf3713c72c8a96188d0d8c042d56cfe4d9b2d842a3d61c",
+    "ChannelControls.lean": "fbd544f46534e5356cb7633318bed6f71b935e74dac86551e238a52649afbfd9",
+    "CompilersLoseInfo.lean": "0e1f7cbc18f66d1d6c1055aba77980160dae509bc30d2b502549979ec5ca2cab",
+    "Completeness.lean": "bef65b73aa270507813ab2e52266db3cff7402b49f533ce9911535d746592e12",
+    "ContextCli.lean": "d27740fc4298d84535d3736dbab74c810e50e5fc5a0d5b01684468699974438b",
+    "Contextual.lean": "fdd59ddde9112db548acab524ddcbfc743e4448a55cb707104c16fa83b9c4906",
+    "ContextualChannel.lean": "d010d708cf4462d8f73780a466b7311e9555163563651d0890ee22c6ab17ce2c",
+    "ContextualControls.lean": "e32482b0aea9cbc1df23bc5a83482fa50c63fa0375def4c5f042ca3a8b4b846b",
+    "ContextualLive.lean": "b942506c5ca39ba3fd1ed989c27f014ec533d0284172fe69cd8c24e8c89054ab",
+    "ContextualLiveControls.lean": "de3f82aa6aa1d0f4094524ef8ebe02eff420b245b519d07862eaad85df8d83c6",
+    "ContextualRepair.lean": "ba998c9d4d7c488a6411229ca350c05e8e9e1226865599057d2644c0bfc93379",
+    "DeterministicControls.lean": "6df90938d846222e38d7224ab15d5739fd92fabc82ecbe88aed3f83730b6afed",
+    "DeterministicRepair.lean": "40942829eb192ad79ef1af1accb191a6af7ce00a193eb14032f032bbd9bd0d79",
+    "EvolvingCertificate.lean": "d79766b7525d8496152a7a305fa01942310b3094ed419d82a47969c2f4850181",
+    "EvolvingCertificateControls.lean": "39d36d0af88f005f62eb4ece9f776a6771a6d7342e15748a304da76e16c5fff3",
+    "EvolvingCli.lean": "0c024d68c18845d7a7d93f88fc4d1b4628f7f9ac3f84022307e68e6055308c92",
+    "EvolvingEnumeration.lean": "4354edd29277431869dd9dcdbe599f0268abd8f3a61b36d7483ee791273422ab",
+    "EvolvingRepair.lean": "8d539e992bd034a652a822e2b848f1f9a0a72542bfd6fea7d77eaebe26c1787c",
+    "EvolvingRepairControls.lean": "75af121cf42d3d7e53e84e6e74e6f09424c8a066b29a070ee9404625ce0c9631",
+    "FiniteContext.lean": "fd6ecd634982bea58ece7d3d5233d9c69e47f71a182c01f6f1196f427716489d",
+    "FiniteContextControls.lean": "0ebc4d96baf2f344aa88fa3d32aa8efcd94d6e3ce52dafd8e8bc7c39118d99b5",
+    "FinitePareto.lean": "8c310309a5850b1e7667628046d863ed73cc953b2c2d1ba20a9163d3b1691f3f",
+    "FiniteRepair.lean": "760e70ed66d565114609b31e96bcfa56b0ffcb86d6fea995ba58ae08d029e16b",
+    "Implications.lean": "af07a0530aba57aa1adc6d3f8c45c4e1e71f46adc9ae4c8cbf6cdfe71e5ecb43",
+    "JournalCli.lean": "e0baa7f333807aa01847fbaa507872ae844869e8d23ab98d1340c3b94cedcdb3",
+    "LiveCli.lean": "ed5101109129613edee3aa715b614db8b3011b34bf416d0b4fc5435f08ae4ac1",
+    "LiveControls.lean": "48857f6ba6f99f2af2af425ebb1a5cee9233028e1dfb1b208f74e1772e18d99e",
+    "Loss.lean": "b35146d1938eec5b1eaf126e633657bb3fdce78a6960dd8f86e06e07bb3b200e",
+    "ObservationController.lean": "f8f015da1207a5b0945d31d70339cf0619452828efef73fc5035de01d8f166ea",
+    "ObservationControls.lean": "6fccee120656bd95315af3e219ef9de66ba9868a58b106245b1ddb5b027b688d",
+    "ObservationEnvelope.lean": "66c23e940c154086bae728d5ef40aba1072c9648ddc8cc8b5dc75d8ff505e613",
+    "ObservationEnvelopeControls.lean": "d02ce00951eed14da6f6472560ce185d379d4b65f7b2fa2cbb72066111c444c8",
+    "ObservationJson.lean": "132a5d060a55bd323f66b198c4da8baaeb3647eb4138ef82b07a8e0643264ce9",
+    "ObservationModel.lean": "22b401513d2a7e7a8a3e22bd22845109cbfa5a73e4f258b9bfb7839442856468",
+    "ObservationPolicy.lean": "1b7a3a3c749492d6631576a54bf08a7853fc88444085691349c3022146684126",
+    "Preservation.lean": "3f3ff5189ad157a3205c4dfcba2cd7b720c71fce8590a03fb080c289b1eefa36",
+    "Recovery.lean": "e34f97aafcd4cafc86a185640d412310226a33c98b23df3702e3bafae6c7cffd",
+    "RecoveryControls.lean": "a9a101816ebead0f84583d1c9f84ae56a286c0da8a4670a75415abfc613ac1b0",
+    "RepairCli.lean": "e50903a3dc7c89a377e915e66538a468c24902b3a7f2ad7dbc86766595701829",
+    "RepairControls.lean": "f9c6ccbb31e6542cf01e9c1d62a1f4c9ad90c3a56903f50dbb9a5ec03d333b06",
+    "RepairDispatch.lean": "9996811c9dc3ab7d270cdb10c9ba47346dd6ad0b34a07dd496f3bc0d48090912",
+    "RepairFrontier.lean": "7c5fc7ecb2231c8f0ef9b83140f6b536dad1d6d49e431ac01fa99fea305fb692",
+    "RepairFrontierControls.lean": "7fffa5776e54efe7f95e97f06043b302592836dd9616726d598169cf1e0c57dd",
+    "RepairTransaction.lean": "582d213e49b80f114391829bb3b03eec2647f63d927e760a2a8a9594661d4cae",
+    "RepairTransactionControls.lean": "97650436e83047509935bad0fc9881e12bc3886d46981b4ecb81292411ea963d",
+    "ReversibleMap.lean": "0ffa726b640f02215c552f85b32ed18b324d0b2c0c90e9f6d499f74bea97e699",
+    "ReversibleMapControls.lean": "23d2f6120162fd9ddd27021d5936913e23b7afff30a05b6a51dcbb3218f1d1f2",
+    "RobustPolicy.lean": "d6b87a8719386ba60b2c5de3b541f81a7c389e65b662b7f30684d4a724a3f4d0",
+    "RobustPolicyCli.lean": "ddf463bd975197bc19fd3c5fd136ed9875fc203f0d208d77c6819bbc9e54288c",
+    "RobustPolicyJson.lean": "9b7728a40618c7b84408c8fdfc21cb53e9757f9e04f4acc58e17188b4165b903",
+    "StageJson.lean": "4c00ac1b79ef20014daa80661bf049af6d95a950ff027df29930b2adbeb17552",
+    "Trajectory.lean": "cd2f273fa27a0b0bfe9b708fadf436b8993b6299b72e1db0df617f6eef82787d",
+    "TrajectoryCertificate.lean": "798cd46e8ba9b2bc32034afebb13863015b3c9419d9163af970bfb2214840f9d",
+    "TrajectoryCertificateControls.lean": "58636b2ba478f85ec87860a5b1661d8bacf8ddf8f1971b02f23cde38c77373e8",
+    "TrajectoryCli.lean": "a7e232f313e001732e451c0a1ef8ea0385dd6cafc018c553946de097bc6d8a10",
+    "TrajectoryControls.lean": "b7b8e5bd35739183d664b79aa7959bcda43082821f4491aa9cc6f436977baeb0",
+    "check.sh": "bad4cdb59458242b3d1f280c1a7fde8f98b6f5c5efca6e7a06885e09b5e6c223",
+    "examples/FoldedQuote.lean": "5bb97b9f7b14b4c83f19ac12741dd655a58e33e563e4a5b56f35252f3b482ce8",
+    "examples/certificates/alternate-witness.json": "1e9303ecf2eca5db3142890f74484ce21f2ae02add86e48f9f1fc5cd485b2358",
+    "examples/certificates/dense-certificate.json": "5db08cb4e71c9d8797ffdb245429a6f8a0b55ff3d5302157ef2fa52ce8b9efe5",
+    "examples/certificates/emit.json": "399c4420bf19886ed70fbdc98ca2d9bdc7df1faed9c05f91531817e802a3910f",
+    "examples/certificates/external-resume.json": "065aed0a608ed02a2df704849cc6c97126706a677fe51418a5a5a5dabde130e6",
+    "examples/certificates/redundant-cover.json": "82a617d9726438f8cf1d57e7efb2898ef16813b4ba5357db3cee812c5ef8bff4",
+    "examples/channels/four-origins.json": "effa0744c92bdb3c2eb817c0760557eadc5c09d44e9464a489d1e97897da3070",
+    "examples/channels/identity.json": "db36342a69ec6179049cb00c677709f182e12239309ddd6791a3c3528073eb35",
+    "examples/channels/nondeterministic-future.json": "aa73a3ef30b7c47aaae007172b6157acce29f42c8fa3b37fda29d12a02af7455",
+    "examples/channels/triangle.json": "67abbdc861ae9b22a9ff1069332cb44f865fe8c9f9721a882b7fa9d04267d4a8",
+    "examples/compiler-collision/Measured.lean": "75ece20de66ebb2ecbc4e69d8be96885ba2e307e4270429d0fb4e9089821b336",
+    "examples/compiler-collision/quote00.c": "094e687a820ed9c24c38e71182b3400978a5de9d1624c2deb7240477468d6794",
+    "examples/compiler-collision/quote01.c": "91626df70e5d193c688c5c225d629643175e3b66f7b5072443d98eb47e2bcf44",
+    "examples/compiler-collision/quote10.c": "d69943a6b2a625f8f72f41ad9bfb714ce434ed742f74c525347fd6ffe109129e",
+    "examples/compiler-collision/quote11.c": "56f1ce921b9a318e50dd1eb8194ed69a0e40884e788ad9db78035535535a98ef",
+    "examples/compiler-collision/receipt.json": "3b221b5e56730cf0181cf805672691024989beef56d04c1921a6b4300743cc65",
+    "examples/compiler-collision/replay.py": "b72141935927bd597537c505491b23436d221907c0f4dcd0b135acd28a041033",
+    "examples/contextual-quote/Data.lean": "decf8ad3c1de575bb14642847db99f226f59ec1a53cb31647e92a8872fa73330",
+    "examples/contextual-quote/Model.lean": "65c5b6f8bf9d027c4cc98fa8f1d17dba7b64b87bfcad59974281ce14c3b60aa2",
+    "examples/contextual-quote/Recorded.lean": "a04216b7c82b0077740e5716cded86c8cad352780b4c6e7098599b95062aea58",
+    "examples/contextual-quote/audit-origin-tags.json": "edb42f8d4f3c96b5632a2591a6577a95b844cc48d696e5d93d2ac1c9479714d7",
+    "examples/contextual-quote/audit-zero-tags.json": "84227d1c051f8eb079758eefdc36dff29dc5158503891cd833a5d2cfad3fd2cc",
+    "examples/contextual-quote/model.json": "0694d246c9b46879b32619cbc61990665d7239d32dfa12705de8c98d1d649acc",
+    "examples/contextual-quote/quote.c": "e958f5dde76be94b7f34a88bc9da0b63be2dc1f1be8556b972a0f6f82dfa9a6f",
+    "examples/contextual-quote/receipt.json": "cf42c16f00ba874598dea1c534b76e3e8b2df80972bcf236a335d618c0efa37c",
+    "examples/contextual-quote/replay.py": "8f81f9b675547a0bc2592964286278900528e6f95c9fbbbde38dd158b98f6465",
+    "examples/live-repair/journal-repeat-forward.json": "7d07b560603bc4471028b4ee2861a31afb807bd792b33d2de332bebb36845a0c",
+    "examples/live-repair/journal-repeat-rollback.json": "c1a5d6ce75e43d0c3a85805477f1dac03665f37d2011946919351fd67670dcf9",
+    "examples/live-repair/journal-stale-rejected.json": "a2c89f9410883b15d5e0b7cbb4c915280a9a0d649a6b8739797f8fb50a466b34",
+    "examples/live-repair/observation-change-rollback.json": "a45a14ab13ed08736f800af9d8524562c41e1efdc6c92cecb4b14a2ec8011647",
+    "examples/live-repair/observation-change-same-graph.json": "8baa3462d422a5ce587bba8d5ecc83a5221fdd9dea13f0a9de85ae4b382ec094",
+    "examples/live-repair/quote-current-to-all-future.json": "2017e559fc71f64d098a10a4f8e26d161c9403de4b92b6691fa8a8b81df66080",
+    "examples/live-repair/quote-current-to-tariff.json": "676af219c9119a65c99effa777d15675c99f858a1f505de9d4be1a0aa22cc687",
+    "examples/live-repair/quote-full-to-current.json": "829ec04b94f3b6058aaac2bd8d772c6b7f2a6e52755f2d857e5ae2db73f1f1f1",
+    "examples/live-repair/stable-label-capacity.json": "42707002103de49cb0424e1e275b88605be2ac67ed50b07a5d2fb8c3cf9ae943",
+    "examples/live-repair/three-way-frontier.json": "667cced75e2694954791159181801ba1aabd5a52c2bf432cb9482bf0ccf00171",
+    "examples/live-repair/weighted-greedy-trap.json": "cc12a4065468846d0300c55002d32b1dfc160cb1c731babb3ec53cb6b0e9e5b4",
+    "examples/policies/adversarial-dead-end.json": "2b0fc6a213b7db4320e4e5e6feb72b90d38abce03a166d715c01207c007680b6",
+    "examples/policies/aliased-observations.json": "2e0c180997eb5a90d2f6178a8077924d0629595c6b2262c91e51635b3dabfbb4",
+    "examples/policies/commit-before-uncertainty.json": "923ced079994cab3b3771eaa63ed6234b49a838dbdfe601181f6b811ce7167ad",
+    "examples/policies/common-action.json": "fd92f1d6406a5660229e24863b27d3df0798eab7e0497a79dcf6ea86d70dabae",
+    "examples/policies/coordinatewise-worst.json": "82d818dfe6eb7e8e93e417885cce957857c3d005c3a8151c202500fba87a3a64",
+    "examples/policies/external-redundant-certificate.json": "da32970a4efc98afbe01952e670467fcdb5cfcc598c01da28d2c8eb15fb1461f",
+    "examples/policies/hidden-costs.json": "f22f7a252386eff7c78b2cbd25703a2b6077f8f52327da5dc3ba5bf200a44d51",
+    "examples/policies/perfect-recall.json": "9ce69d467d1590bf85f9a57998cd2d0aa49fadd1ac1543da0a86da1a0bcc1de9",
+    "examples/policies/revealed-observations.json": "447eb6be6a6ed0333ee8ae6a7d7cbbd3df7e94842a2c4de512cf942c420f12da",
+    "examples/range-ledger/LinearProvenance.lean": "c4d3a0fe47354b9e946e2a77b6f8b6ac0e1653d7e52fc5997dadf1e272221061",
+    "examples/trajectory/birth-death-reindex.json": "f67d1eab706de5d4148aaf1b963097496a3e7131dbf143237b50f74b63e8047b",
+    "examples/trajectory/cheap-prepositioning.json": "40e5c8e6b5ed75c241a2bb6205fe6e26ae84770edb01685c6d2a00d7de1e1e16",
+    "examples/trajectory/clone-and-delete.json": "e7c5a92a5ff09a24df38ecfe61850413405cda11cbcace9a0ced45b0fb209496",
+    "examples/trajectory/contextual-cloning.json": "2b4d1b1040d03655984b298fb34df5507759f637dec5d46053cf0eba4e70707c",
+    "examples/trajectory/dense-checkpoint.json": "59ffb8a8f1760555a3b6d8e0ebe616ba5f471db9bf18a1c5f295400c1fa44666",
+    "examples/trajectory/dominated-endpoint.json": "cda9b9b8f82499fa1e40b01c4c7d0c4c6d4e577f6a220bffcc468dc87252523f",
+    "examples/trajectory/measured-quote-bounded-window.json": "27d1060e974d047ac14ae145d275450a4de030783eae0287ac1c7ebd88c70605",
+    "examples/trajectory/mixed-objectives.json": "9fb30d0091837fcdafbc9f3e7bbc86f5e8f459d737ff92e6c0a0610c03f2633c",
+    "examples/trajectory/shared-prefix-branches.json": "5b1fdd03d2b655d6865330db86ab3782827791e3760d96914592efa79b5afeda",
+    "examples/trajectory/tied-endpoints.json": "253e5ff54b603cce2ae8eada0832de0fa7d3858b9db2f3ffced1015601427b5f",
+    "examples/trajectory/tied-repair-witnesses.json": "78be5b24a830046eb128c9f369b8caac063318dba1656f33d503d55b92958cf7",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "tools/certificate-contract.json": "7c591c0bb10d2353ea707ead9b83d737d03f2ec069f64991ea0e2671a3e29e0e",
+    "tools/check.py": "80162683e9dcbe16b4b9c345b8b61cfef3129db9cce88b5f30a70f964d9c6990",
+    "tools/check_certificate.py": "583de2379094cce457847dd5c02b3261d341faa0e76264ffab422234da9e20ef",
+    "tools/check_live.py": "b7a3adbfc95724ca75da77971e8e2bd3c353de9b8bb62082f5fe3be281916f49",
+    "tools/check_policy.py": "c51589f9a519671b858804b4258c2ea6bbad3676e81b7052d624e11ef3808521",
+    "tools/check_runtime.py": "cfb88a380a5a8d271f445a4aa8cd7b16b5b11658586c450c1c5091d514cb424b",
+    "tools/check_trajectory.py": "51ae8df14397d15e90155e379890d7828365b7092f9ac3d4380f261c12bb60a5",
+    "tools/policy-contract.json": "2f3b511b12584516e4d74fc94447b25aac24f9ad7395b333c1ee89e86e4eab48",
+    "tools/repair.py": "817ddc67b4c960b4c82c5546537b1b37ed56bc643fbb683fbb9cf30172d678a1",
+    "tools/trajectory-contract.json": "7ef744d2d4b9bf865f4823c3a7132595f86cc47090d612e1dbe2938434027c4d"
+  },
+  "files": [
+    {
+      "path": "Basic.lean",
+      "module": "Basic",
+      "constants": 88,
+      "theorem_constants": 18,
+      "proof_constants": 38,
+      "generated_runtime": 13,
+      "declared_theorems_and_lemmas": 5
+    },
+    {
+      "path": "Loss.lean",
+      "module": "Loss",
+      "constants": 32,
+      "theorem_constants": 17,
+      "proof_constants": 17,
+      "generated_runtime": 15,
+      "declared_theorems_and_lemmas": 12
+    },
+    {
+      "path": "Preservation.lean",
+      "module": "Preservation",
+      "constants": 24,
+      "theorem_constants": 10,
+      "proof_constants": 21,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 10
+    },
+    {
+      "path": "Completeness.lean",
+      "module": "Completeness",
+      "constants": 2,
+      "theorem_constants": 2,
+      "proof_constants": 2,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 2
+    },
+    {
+      "path": "Implications.lean",
+      "module": "Implications",
+      "constants": 4,
+      "theorem_constants": 4,
+      "proof_constants": 4,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 4
+    },
+    {
+      "path": "Recovery.lean",
+      "module": "Recovery",
+      "constants": 42,
+      "theorem_constants": 36,
+      "proof_constants": 36,
+      "generated_runtime": 6,
+      "declared_theorems_and_lemmas": 34
+    },
+    {
+      "path": "Channel.lean",
+      "module": "Channel",
+      "constants": 22,
+      "theorem_constants": 16,
+      "proof_constants": 16,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 15
+    },
+    {
+      "path": "FiniteRepair.lean",
+      "module": "FiniteRepair",
+      "constants": 69,
+      "theorem_constants": 44,
+      "proof_constants": 46,
+      "generated_runtime": 45,
+      "declared_theorems_and_lemmas": 22
+    },
+    {
+      "path": "Contextual.lean",
+      "module": "Contextual",
+      "constants": 105,
+      "theorem_constants": 60,
+      "proof_constants": 60,
+      "generated_runtime": 46,
+      "declared_theorems_and_lemmas": 40
+    },
+    {
+      "path": "Backtracking.lean",
+      "module": "Backtracking",
+      "constants": 56,
+      "theorem_constants": 35,
+      "proof_constants": 36,
+      "generated_runtime": 36,
+      "declared_theorems_and_lemmas": 14
+    },
+    {
+      "path": "DeterministicRepair.lean",
+      "module": "DeterministicRepair",
+      "constants": 85,
+      "theorem_constants": 55,
+      "proof_constants": 56,
+      "generated_runtime": 47,
+      "declared_theorems_and_lemmas": 24
+    },
+    {
+      "path": "RepairDispatch.lean",
+      "module": "RepairDispatch",
+      "constants": 48,
+      "theorem_constants": 25,
+      "proof_constants": 25,
+      "generated_runtime": 39,
+      "declared_theorems_and_lemmas": 7
+    },
+    {
+      "path": "FiniteContext.lean",
+      "module": "FiniteContext",
+      "constants": 162,
+      "theorem_constants": 106,
+      "proof_constants": 106,
+      "generated_runtime": 87,
+      "declared_theorems_and_lemmas": 64
+    },
+    {
+      "path": "ContextualRepair.lean",
+      "module": "ContextualRepair",
+      "constants": 35,
+      "theorem_constants": 16,
+      "proof_constants": 16,
+      "generated_runtime": 24,
+      "declared_theorems_and_lemmas": 9
+    },
+    {
+      "path": "ContextualChannel.lean",
+      "module": "ContextualChannel",
+      "constants": 49,
+      "theorem_constants": 23,
+      "proof_constants": 23,
+      "generated_runtime": 58,
+      "declared_theorems_and_lemmas": 12
+    },
+    {
+      "path": "BudgetRepair.lean",
+      "module": "BudgetRepair",
+      "constants": 107,
+      "theorem_constants": 61,
+      "proof_constants": 63,
+      "generated_runtime": 71,
+      "declared_theorems_and_lemmas": 20
+    },
+    {
+      "path": "RepairFrontier.lean",
+      "module": "RepairFrontier",
+      "constants": 82,
+      "theorem_constants": 38,
+      "proof_constants": 39,
+      "generated_runtime": 59,
+      "declared_theorems_and_lemmas": 17
+    },
+    {
+      "path": "ReversibleMap.lean",
+      "module": "ReversibleMap",
+      "constants": 95,
+      "theorem_constants": 46,
+      "proof_constants": 46,
+      "generated_runtime": 53,
+      "declared_theorems_and_lemmas": 19
+    },
+    {
+      "path": "RepairTransaction.lean",
+      "module": "RepairTransaction",
+      "constants": 89,
+      "theorem_constants": 44,
+      "proof_constants": 44,
+      "generated_runtime": 84,
+      "declared_theorems_and_lemmas": 19
+    },
+    {
+      "path": "ContextualLive.lean",
+      "module": "ContextualLive",
+      "constants": 19,
+      "theorem_constants": 13,
+      "proof_constants": 13,
+      "generated_runtime": 18,
+      "declared_theorems_and_lemmas": 13
+    },
+    {
+      "path": "FinitePareto.lean",
+      "module": "FinitePareto",
+      "constants": 17,
+      "theorem_constants": 11,
+      "proof_constants": 11,
+      "generated_runtime": 11,
+      "declared_theorems_and_lemmas": 7
+    },
+    {
+      "path": "Trajectory.lean",
+      "module": "Trajectory",
+      "constants": 112,
+      "theorem_constants": 50,
+      "proof_constants": 51,
+      "generated_runtime": 164,
+      "declared_theorems_and_lemmas": 32
+    },
+    {
+      "path": "EvolvingEnumeration.lean",
+      "module": "EvolvingEnumeration",
+      "constants": 14,
+      "theorem_constants": 9,
+      "proof_constants": 9,
+      "generated_runtime": 15,
+      "declared_theorems_and_lemmas": 3
+    },
+    {
+      "path": "EvolvingRepair.lean",
+      "module": "EvolvingRepair",
+      "constants": 220,
+      "theorem_constants": 99,
+      "proof_constants": 101,
+      "generated_runtime": 144,
+      "declared_theorems_and_lemmas": 36
+    },
+    {
+      "path": "TrajectoryCertificate.lean",
+      "module": "TrajectoryCertificate",
+      "constants": 53,
+      "theorem_constants": 37,
+      "proof_constants": 38,
+      "generated_runtime": 29,
+      "declared_theorems_and_lemmas": 19
+    },
+    {
+      "path": "EvolvingCertificate.lean",
+      "module": "EvolvingCertificate",
+      "constants": 9,
+      "theorem_constants": 7,
+      "proof_constants": 7,
+      "generated_runtime": 12,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "RobustPolicy.lean",
+      "module": "RobustPolicy",
+      "constants": 326,
+      "theorem_constants": 177,
+      "proof_constants": 195,
+      "generated_runtime": 197,
+      "declared_theorems_and_lemmas": 45
+    },
+    {
+      "path": "ObservationModel.lean",
+      "module": "ObservationModel",
+      "constants": 100,
+      "theorem_constants": 41,
+      "proof_constants": 41,
+      "generated_runtime": 96,
+      "declared_theorems_and_lemmas": 12
+    },
+    {
+      "path": "ObservationPolicy.lean",
+      "module": "ObservationPolicy",
+      "constants": 101,
+      "theorem_constants": 59,
+      "proof_constants": 61,
+      "generated_runtime": 71,
+      "declared_theorems_and_lemmas": 16
+    },
+    {
+      "path": "ObservationController.lean",
+      "module": "ObservationController",
+      "constants": 40,
+      "theorem_constants": 21,
+      "proof_constants": 25,
+      "generated_runtime": 15,
+      "declared_theorems_and_lemmas": 15
+    },
+    {
+      "path": "ObservationEnvelope.lean",
+      "module": "ObservationEnvelope",
+      "constants": 55,
+      "theorem_constants": 43,
+      "proof_constants": 43,
+      "generated_runtime": 36,
+      "declared_theorems_and_lemmas": 39
+    },
+    {
+      "path": "CompilersLoseInfo.lean",
+      "module": "CompilersLoseInfo",
+      "constants": 0,
+      "theorem_constants": 0,
+      "proof_constants": 0,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "Axioms.lean",
+      "module": "Axioms",
+      "constants": 0,
+      "theorem_constants": 0,
+      "proof_constants": 0,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "BacktrackingControls.lean",
+      "module": "BacktrackingControls",
+      "constants": 12,
+      "theorem_constants": 8,
+      "proof_constants": 8,
+      "generated_runtime": 8,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "BacktrackingExhaustiveControls.lean",
+      "module": "BacktrackingExhaustiveControls",
+      "constants": 5,
+      "theorem_constants": 2,
+      "proof_constants": 2,
+      "generated_runtime": 12,
+      "declared_theorems_and_lemmas": 1
+    },
+    {
+      "path": "BudgetRepairControls.lean",
+      "module": "BudgetRepairControls",
+      "constants": 26,
+      "theorem_constants": 16,
+      "proof_constants": 16,
+      "generated_runtime": 23,
+      "declared_theorems_and_lemmas": 15
+    },
+    {
+      "path": "CertificateJson.lean",
+      "module": "CertificateJson",
+      "constants": 73,
+      "theorem_constants": 49,
+      "proof_constants": 49,
+      "generated_runtime": 91,
+      "declared_theorems_and_lemmas": 16
+    },
+    {
+      "path": "ContextCli.lean",
+      "module": "ContextCli",
+      "constants": 13,
+      "theorem_constants": 2,
+      "proof_constants": 2,
+      "generated_runtime": 108,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "StageJson.lean",
+      "module": "StageJson",
+      "constants": 43,
+      "theorem_constants": 19,
+      "proof_constants": 19,
+      "generated_runtime": 22,
+      "declared_theorems_and_lemmas": 9
+    },
+    {
+      "path": "TrajectoryCli.lean",
+      "module": "TrajectoryCli",
+      "constants": 10,
+      "theorem_constants": 0,
+      "proof_constants": 0,
+      "generated_runtime": 77,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "CertificateCli.lean",
+      "module": "CertificateCli",
+      "constants": 141,
+      "theorem_constants": 56,
+      "proof_constants": 58,
+      "generated_runtime": 117,
+      "declared_theorems_and_lemmas": 23
+    },
+    {
+      "path": "ChannelControls.lean",
+      "module": "ChannelControls",
+      "constants": 6,
+      "theorem_constants": 5,
+      "proof_constants": 5,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 4
+    },
+    {
+      "path": "ContextualControls.lean",
+      "module": "ContextualControls",
+      "constants": 25,
+      "theorem_constants": 21,
+      "proof_constants": 21,
+      "generated_runtime": 8,
+      "declared_theorems_and_lemmas": 19
+    },
+    {
+      "path": "ContextualLiveControls.lean",
+      "module": "ContextualLiveControls",
+      "constants": 16,
+      "theorem_constants": 9,
+      "proof_constants": 9,
+      "generated_runtime": 37,
+      "declared_theorems_and_lemmas": 7
+    },
+    {
+      "path": "DeterministicControls.lean",
+      "module": "DeterministicControls",
+      "constants": 12,
+      "theorem_constants": 10,
+      "proof_constants": 10,
+      "generated_runtime": 18,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "EvolvingCertificateControls.lean",
+      "module": "EvolvingCertificateControls",
+      "constants": 13,
+      "theorem_constants": 6,
+      "proof_constants": 6,
+      "generated_runtime": 58,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "LiveCli.lean",
+      "module": "LiveCli",
+      "constants": 50,
+      "theorem_constants": 12,
+      "proof_constants": 12,
+      "generated_runtime": 198,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "EvolvingCli.lean",
+      "module": "EvolvingCli",
+      "constants": 56,
+      "theorem_constants": 10,
+      "proof_constants": 10,
+      "generated_runtime": 105,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "EvolvingRepairControls.lean",
+      "module": "EvolvingRepairControls",
+      "constants": 37,
+      "theorem_constants": 19,
+      "proof_constants": 19,
+      "generated_runtime": 214,
+      "declared_theorems_and_lemmas": 16
+    },
+    {
+      "path": "FiniteContextControls.lean",
+      "module": "FiniteContextControls",
+      "constants": 27,
+      "theorem_constants": 21,
+      "proof_constants": 21,
+      "generated_runtime": 66,
+      "declared_theorems_and_lemmas": 18
+    },
+    {
+      "path": "JournalCli.lean",
+      "module": "JournalCli",
+      "constants": 3,
+      "theorem_constants": 0,
+      "proof_constants": 0,
+      "generated_runtime": 37,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "LiveControls.lean",
+      "module": "LiveControls",
+      "constants": 12,
+      "theorem_constants": 8,
+      "proof_constants": 8,
+      "generated_runtime": 10,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "ObservationControls.lean",
+      "module": "ObservationControls",
+      "constants": 48,
+      "theorem_constants": 35,
+      "proof_constants": 35,
+      "generated_runtime": 113,
+      "declared_theorems_and_lemmas": 25
+    },
+    {
+      "path": "ObservationEnvelopeControls.lean",
+      "module": "ObservationEnvelopeControls",
+      "constants": 28,
+      "theorem_constants": 19,
+      "proof_constants": 19,
+      "generated_runtime": 69,
+      "declared_theorems_and_lemmas": 11
+    },
+    {
+      "path": "ObservationJson.lean",
+      "module": "ObservationJson",
+      "constants": 34,
+      "theorem_constants": 10,
+      "proof_constants": 10,
+      "generated_runtime": 25,
+      "declared_theorems_and_lemmas": 5
+    },
+    {
+      "path": "RecoveryControls.lean",
+      "module": "RecoveryControls",
+      "constants": 7,
+      "theorem_constants": 6,
+      "proof_constants": 7,
+      "generated_runtime": 0,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "RobustPolicyJson.lean",
+      "module": "RobustPolicyJson",
+      "constants": 106,
+      "theorem_constants": 73,
+      "proof_constants": 73,
+      "generated_runtime": 93,
+      "declared_theorems_and_lemmas": 10
+    },
+    {
+      "path": "RobustPolicyCli.lean",
+      "module": "RobustPolicyCli",
+      "constants": 155,
+      "theorem_constants": 62,
+      "proof_constants": 64,
+      "generated_runtime": 156,
+      "declared_theorems_and_lemmas": 23
+    },
+    {
+      "path": "RepairCli.lean",
+      "module": "RepairCli",
+      "constants": 32,
+      "theorem_constants": 16,
+      "proof_constants": 16,
+      "generated_runtime": 115,
+      "declared_theorems_and_lemmas": 2
+    },
+    {
+      "path": "RepairControls.lean",
+      "module": "RepairControls",
+      "constants": 15,
+      "theorem_constants": 11,
+      "proof_constants": 12,
+      "generated_runtime": 6,
+      "declared_theorems_and_lemmas": 7
+    },
+    {
+      "path": "RepairFrontierControls.lean",
+      "module": "RepairFrontierControls",
+      "constants": 21,
+      "theorem_constants": 13,
+      "proof_constants": 13,
+      "generated_runtime": 25,
+      "declared_theorems_and_lemmas": 12
+    },
+    {
+      "path": "RepairTransactionControls.lean",
+      "module": "RepairTransactionControls",
+      "constants": 12,
+      "theorem_constants": 8,
+      "proof_constants": 8,
+      "generated_runtime": 10,
+      "declared_theorems_and_lemmas": 6
+    },
+    {
+      "path": "ReversibleMapControls.lean",
+      "module": "ReversibleMapControls",
+      "constants": 18,
+      "theorem_constants": 12,
+      "proof_constants": 12,
+      "generated_runtime": 37,
+      "declared_theorems_and_lemmas": 11
+    },
+    {
+      "path": "TrajectoryCertificateControls.lean",
+      "module": "TrajectoryCertificateControls",
+      "constants": 38,
+      "theorem_constants": 27,
+      "proof_constants": 27,
+      "generated_runtime": 41,
+      "declared_theorems_and_lemmas": 23
+    },
+    {
+      "path": "TrajectoryControls.lean",
+      "module": "TrajectoryControls",
+      "constants": 35,
+      "theorem_constants": 23,
+      "proof_constants": 23,
+      "generated_runtime": 71,
+      "declared_theorems_and_lemmas": 14
+    },
+    {
+      "path": "examples/FoldedQuote.lean",
+      "module": "examples.FoldedQuote",
+      "constants": 25,
+      "theorem_constants": 7,
+      "proof_constants": 7,
+      "generated_runtime": 8,
+      "declared_theorems_and_lemmas": 4
+    },
+    {
+      "path": "examples/compiler-collision/Measured.lean",
+      "module": "examples.\u00abcompiler-collision\u00bb.Measured",
+      "constants": 16,
+      "theorem_constants": 7,
+      "proof_constants": 7,
+      "generated_runtime": 751,
+      "declared_theorems_and_lemmas": 7
+    },
+    {
+      "path": "examples/contextual-quote/Data.lean",
+      "module": "examples.\u00abcontextual-quote\u00bb.Data",
+      "constants": 14,
+      "theorem_constants": 9,
+      "proof_constants": 9,
+      "generated_runtime": 125,
+      "declared_theorems_and_lemmas": 0
+    },
+    {
+      "path": "examples/contextual-quote/Recorded.lean",
+      "module": "examples.\u00abcontextual-quote\u00bb.Recorded",
+      "constants": 7,
+      "theorem_constants": 2,
+      "proof_constants": 2,
+      "generated_runtime": 949,
+      "declared_theorems_and_lemmas": 1
+    },
+    {
+      "path": "examples/contextual-quote/Model.lean",
+      "module": "examples.\u00abcontextual-quote\u00bb.Model",
+      "constants": 13,
+      "theorem_constants": 11,
+      "proof_constants": 11,
+      "generated_runtime": 28,
+      "declared_theorems_and_lemmas": 11
+    },
+    {
+      "path": "examples/range-ledger/LinearProvenance.lean",
+      "module": "examples.\u00abrange-ledger\u00bb.LinearProvenance",
+      "constants": 56,
+      "theorem_constants": 29,
+      "proof_constants": 30,
+      "generated_runtime": 25,
+      "declared_theorems_and_lemmas": 4
+    }
+  ],
+  "allowed_standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "toolchain": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "lean_sha256": "92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023",
+  "negative_controls": [
+    {
+      "control": "sorry",
+      "result": "forbidden source form sorry at /tmp/compiler-proof-controls-3k9hzqn_/sorry.lean:1"
+    },
+    {
+      "control": "admit",
+      "result": "forbidden source form admit at /tmp/compiler-proof-controls-3k9hzqn_/admit.lean:1"
+    },
+    {
+      "control": "custom-axiom",
+      "result": "forbidden source form axiom at /tmp/compiler-proof-controls-3k9hzqn_/custom-axiom.lean:1"
+    },
+    {
+      "control": "native-decide",
+      "result": "forbidden source form native_decide at /tmp/compiler-proof-controls-3k9hzqn_/native-decide.lean:2"
+    },
+    {
+      "control": "decide-native",
+      "result": "forbidden source form decide +native at /tmp/compiler-proof-controls-3k9hzqn_/decide-native.lean:1"
+    },
+    {
+      "control": "implemented-by",
+      "result": "forbidden source form implemented_by at /tmp/compiler-proof-controls-3k9hzqn_/implemented-by.lean:2"
+    },
+    {
+      "control": "extern",
+      "result": "forbidden source form extern at /tmp/compiler-proof-controls-3k9hzqn_/extern.lean:1"
+    },
+    {
+      "control": "unsafe",
+      "result": "forbidden source form unsafe at /tmp/compiler-proof-controls-3k9hzqn_/unsafe.lean:1"
+    },
+    {
+      "control": "partial",
+      "result": "forbidden source form partial at /tmp/compiler-proof-controls-3k9hzqn_/partial.lean:1"
+    },
+    {
+      "control": "warning-option",
+      "result": "unapproved compiler option warningAsError at /tmp/compiler-proof-controls-3k9hzqn_/warning-option.lean"
+    },
+    {
+      "control": "kernel-option",
+      "result": "unapproved compiler option debug.skipKernelTC at /tmp/compiler-proof-controls-3k9hzqn_/kernel-option.lean"
+    },
+    {
+      "control": "quoted-option",
+      "result": "unapproved compiler option debug.\u00abskipKernelTC\u00bb at /tmp/compiler-proof-controls-3k9hzqn_/quoted-option.lean"
+    },
+    {
+      "control": "dynamic-option",
+      "result": "forbidden source form run_elab at /tmp/compiler-proof-controls-3k9hzqn_/dynamic-option.lean:1"
+    },
+    {
+      "control": "execution",
+      "result": "forbidden source form #eval at /tmp/compiler-proof-controls-3k9hzqn_/execution.lean:1"
+    },
+    {
+      "control": "interpolation",
+      "result": "forbidden source form native_decide at /tmp/compiler-proof-controls-3k9hzqn_/interpolation.lean:1"
+    },
+    {
+      "control": "character-quote",
+      "result": "forbidden source form native_decide at /tmp/compiler-proof-controls-3k9hzqn_/character-quote.lean:2"
+    },
+    {
+      "control": "raw-string",
+      "result": "forbidden source form native_decide at /tmp/compiler-proof-controls-3k9hzqn_/raw-string.lean:2"
+    },
+    {
+      "control": "quoted-comment",
+      "result": "forbidden source form native_decide at /tmp/compiler-proof-controls-3k9hzqn_/quoted-comment.lean:2"
+    },
+    {
+      "control": "elaborator",
+      "result": "forbidden source form elab at /tmp/compiler-proof-controls-3k9hzqn_/elaborator.lean:1"
+    },
+    {
+      "control": "term-elaboration",
+      "result": "forbidden source form by_elab at /tmp/compiler-proof-controls-3k9hzqn_/term-elaboration.lean:2"
+    },
+    {
+      "control": "initializer-attribute",
+      "result": "unapproved declaration attribute init at /tmp/compiler-proof-controls-3k9hzqn_/initializer-attribute.lean"
+    },
+    {
+      "control": "builtin-initializer-attribute",
+      "result": "unapproved declaration attribute builtin_init at /tmp/compiler-proof-controls-3k9hzqn_/builtin-initializer-attribute.lean"
+    },
+    {
+      "control": "command-attribute",
+      "result": "unapproved declaration attribute command_elab hidden at /tmp/compiler-proof-controls-3k9hzqn_/command-attribute.lean"
+    },
+    {
+      "control": "attribute-command",
+      "result": "unapproved declaration attribute term_elab hidden at /tmp/compiler-proof-controls-3k9hzqn_/attribute-command.lean"
+    },
+    {
+      "control": "nested-new-source",
+      "result": "discovered and rejected"
+    },
+    {
+      "control": "source-symlink",
+      "result": "rejected"
+    },
+    {
+      "control": "compiler-warning",
+      "result": "warning is an error"
+    },
+    {
+      "control": "environment-Custom",
+      "result": "custom axiom declaration"
+    },
+    {
+      "control": "environment-Use",
+      "result": "prohibited transitive axiom"
+    },
+    {
+      "control": "environment-Unsafe",
+      "result": "unrecognized unsafe declaration"
+    },
+    {
+      "control": "environment-Extern",
+      "result": "external implementation"
+    },
+    {
+      "control": "environment-Alternate",
+      "result": "alternate implementation"
+    },
+    {
+      "control": "range-sign",
+      "result": "false derivative rejected"
+    },
+    {
+      "control": "runtime-python-optimization",
+      "result": "optimized oracle execution is rejected"
+    },
+    {
+      "control": "python-environment-injection",
+      "result": "optimization/import environment ignored by isolated Python"
+    },
+    {
+      "control": "receipt-empty",
+      "result": "runtime receipt is empty"
+    },
+    {
+      "control": "receipt-truncated",
+      "result": "runtime receipt is not complete JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "control": "receipt-array",
+      "result": "runtime receipt must be a JSON object"
+    },
+    {
+      "control": "receipt-missing",
+      "result": "runtime coverage missing: channel_cases"
+    },
+    {
+      "control": "receipt-duplicate-key",
+      "result": "runtime receipt has duplicate key: optimum_mismatches"
+    },
+    {
+      "control": "receipt-nonfinite",
+      "result": "runtime receipt has a non-JSON constant: NaN"
+    },
+    {
+      "control": "receipt-missing-results",
+      "result": "runtime workload algorithm missing"
+    },
+    {
+      "control": "receipt-failed-check",
+      "result": "runtime mismatch or missing result: optimum_mismatches"
+    },
+    {
+      "control": "receipt-boolean-count",
+      "result": "runtime mismatch or missing result: decoder_mismatches"
+    },
+    {
+      "control": "receipt-lost-repeat",
+      "result": "runtime repeat check missing"
+    },
+    {
+      "control": "receipt-missing-workloads",
+      "result": "runtime workload coverage missing"
+    },
+    {
+      "control": "receipt-missing-timings",
+      "result": "runtime timing receipt missing"
+    },
+    {
+      "control": "live-python-optimization",
+      "result": "optimized live oracle execution is rejected"
+    },
+    {
+      "control": "live-receipt-empty",
+      "result": "live repair receipt is empty"
+    },
+    {
+      "control": "live-receipt-truncated",
+      "result": "live repair receipt is not complete JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "control": "live-receipt-array",
+      "result": "live repair receipt must be a JSON object"
+    },
+    {
+      "control": "live-receipt-missing",
+      "result": "live coverage missing: exhaustive_graph_domain_cost_cases"
+    },
+    {
+      "control": "live-receipt-duplicate-key",
+      "result": "live repair receipt has duplicate key: frontier_mismatches"
+    },
+    {
+      "control": "live-receipt-nonfinite",
+      "result": "live repair receipt has a non-JSON constant: NaN"
+    },
+    {
+      "control": "live-receipt-missing-results",
+      "result": "live result missing: unsupported_scalarization_point.sources"
+    },
+    {
+      "control": "live-receipt-failed",
+      "result": "live mismatch or missing result: frontier_mismatches"
+    },
+    {
+      "control": "live-receipt-boolean-count",
+      "result": "live mismatch or missing result: rollback_mismatches"
+    },
+    {
+      "control": "live-receipt-lost-repeat",
+      "result": "live repeat check missing"
+    },
+    {
+      "control": "live-receipt-missing-workloads",
+      "result": "live workload coverage missing"
+    },
+    {
+      "control": "live-receipt-missing-timings",
+      "result": "live process coverage missing"
+    },
+    {
+      "control": "live-receipt-missing-journal-replays",
+      "result": "live coverage missing: public_journal_replays"
+    },
+    {
+      "control": "live-receipt-missing-stale-rejections",
+      "result": "live coverage missing: stale_or_malformed_journals_rejected"
+    },
+    {
+      "control": "trajectory-python-optimization",
+      "result": "optimized trajectory oracle execution is rejected"
+    },
+    {
+      "control": "trajectory-receipt-empty",
+      "result": "trajectory repair receipt is empty"
+    },
+    {
+      "control": "trajectory-receipt-truncated",
+      "result": "trajectory repair receipt is not complete JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "control": "trajectory-receipt-array",
+      "result": "trajectory repair receipt must be a JSON object"
+    },
+    {
+      "control": "trajectory-receipt-missing",
+      "result": "trajectory coverage missing: exhaustive_scalar_schedules"
+    },
+    {
+      "control": "trajectory-receipt-duplicate-key",
+      "result": "trajectory repair receipt has duplicate key: frontier_mismatches"
+    },
+    {
+      "control": "trajectory-receipt-nonfinite",
+      "result": "trajectory repair receipt has a non-JSON constant: NaN"
+    },
+    {
+      "control": "trajectory-receipt-missing-results",
+      "result": "trajectory checkpoint result missing"
+    },
+    {
+      "control": "trajectory-receipt-failed",
+      "result": "trajectory mismatch or missing result: frontier_mismatches"
+    },
+    {
+      "control": "trajectory-receipt-boolean-count",
+      "result": "trajectory mismatch or missing result: migration_mismatches"
+    },
+    {
+      "control": "trajectory-receipt-lost-repeat",
+      "result": "trajectory repeat check missing"
+    },
+    {
+      "control": "trajectory-receipt-missing-workloads",
+      "result": "trajectory workload coverage missing"
+    },
+    {
+      "control": "trajectory-receipt-missing-timings",
+      "result": "trajectory process coverage missing"
+    },
+    {
+      "control": "trajectory-receipt-missing-evolutions",
+      "result": "trajectory coverage missing: exhaustive_source_evolutions"
+    },
+    {
+      "control": "trajectory-receipt-missing-journals",
+      "result": "trajectory coverage missing: public_evolution_journal_replays"
+    },
+    {
+      "control": "trajectory-receipt-missing-stale",
+      "result": "trajectory coverage missing: stale_evolution_journals_rejected"
+    },
+    {
+      "control": "trajectory-receipt-false-path-count",
+      "result": "trajectory complete-path benchmark count missing"
+    },
+    {
+      "control": "trajectory-receipt-malformed-vector",
+      "result": "trajectory objective vectors malformed"
+    },
+    {
+      "control": "trajectory-receipt-missing-continuation",
+      "result": "trajectory standing result differs from independent contract: dense_16_state_32_stage_checkpoint"
+    },
+    {
+      "control": "trajectory-receipt-unbound-examples",
+      "result": "trajectory coverage missing: bound_example_fixtures"
+    },
+    {
+      "control": "trajectory-receipt-erased-shared-prefix",
+      "result": "trajectory standing result differs from independent contract: shared_prefix_branches_need_different_endpoints"
+    },
+    {
+      "control": "trajectory-receipt-collapsed-objective-dimensions",
+      "result": "trajectory objective vectors malformed"
+    },
+    {
+      "control": "trajectory-receipt-erased-domain-evolution",
+      "result": "trajectory standing result differs from independent contract: birth_death_reindex_across_two_releases"
+    },
+    {
+      "control": "trajectory-receipt-dropped-tied-endpoint",
+      "result": "trajectory standing result differs from independent contract: equal_score_endpoints_need_distinct_futures"
+    },
+    {
+      "control": "trajectory-receipt-erased-evolution-continuation",
+      "result": "trajectory standing result differs from independent contract: one_witness_per_capacity_loses_future_optimum"
+    },
+    {
+      "control": "certificate-python-optimization",
+      "result": "optimized certificate oracle execution is rejected"
+    },
+    {
+      "control": "certificate-receipt-empty",
+      "result": "external certificate receipt is empty"
+    },
+    {
+      "control": "certificate-receipt-truncated",
+      "result": "external certificate receipt is not complete JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "control": "certificate-receipt-array",
+      "result": "external certificate receipt must be a JSON object"
+    },
+    {
+      "control": "certificate-receipt-missing",
+      "result": "certificate coverage differs from required contract: exhaustive_scalar_certificates"
+    },
+    {
+      "control": "certificate-receipt-duplicate-key",
+      "result": "external certificate receipt has duplicate key: coverage_mismatches"
+    },
+    {
+      "control": "certificate-receipt-nonfinite",
+      "result": "external certificate receipt has a non-JSON constant: NaN"
+    },
+    {
+      "control": "certificate-receipt-false-coverage",
+      "result": "certificate mismatch or missing result: coverage_mismatches"
+    },
+    {
+      "control": "certificate-receipt-boolean-mismatch",
+      "result": "certificate mismatch or missing result: witness_mismatches"
+    },
+    {
+      "control": "certificate-receipt-boolean-count",
+      "result": "certificate coverage differs from required contract: named_certificates"
+    },
+    {
+      "control": "certificate-receipt-missing-repeat",
+      "result": "certificate repeat check missing"
+    },
+    {
+      "control": "certificate-receipt-missing-cases",
+      "result": "certificate named results differ from independent contract"
+    },
+    {
+      "control": "certificate-receipt-missing-timings",
+      "result": "certificate executed-request evidence missing"
+    },
+    {
+      "control": "certificate-receipt-missing-resume",
+      "result": "certificate coverage differs from required contract: persisted_second_resumes"
+    },
+    {
+      "control": "certificate-receipt-missing-roundtrip",
+      "result": "certificate coverage differs from required contract: emitted_certificate_roundtrips"
+    },
+    {
+      "control": "certificate-receipt-missing-response-attacks",
+      "result": "certificate malformed-response evidence missing"
+    },
+    {
+      "control": "certificate-receipt-missing-request-attacks",
+      "result": "certificate malformed-request evidence missing"
+    },
+    {
+      "control": "certificate-receipt-unbound-examples",
+      "result": "certificate coverage differs from required contract: bound_example_fixtures"
+    },
+    {
+      "control": "certificate-receipt-wrong-path-count",
+      "result": "certificate path-space evidence missing"
+    },
+    {
+      "control": "certificate-receipt-missing-suffix",
+      "result": "certificate dense result differs from analytic oracle"
+    },
+    {
+      "control": "certificate-receipt-boolean-objective",
+      "result": "certificate objective vectors malformed"
+    },
+    {
+      "control": "certificate-receipt-missing-output-hash",
+      "result": "certificate exact output fingerprint missing"
+    },
+    {
+      "control": "certificate-receipt-boolean-layer",
+      "result": "certificate workload count malformed: layers"
+    },
+    {
+      "control": "certificate-receipt-boolean-plans",
+      "result": "certificate workload count malformed: certificate_plans"
+    },
+    {
+      "control": "certificate-receipt-boolean-checkpoint",
+      "result": "certificate workload count malformed: checkpoint_size"
+    },
+    {
+      "control": "certificate-receipt-erased-named-suffix",
+      "result": "certificate named results differ from independent contract"
+    },
+    {
+      "control": "policy-python-optimization",
+      "result": "optimized policy oracle execution is rejected"
+    },
+    {
+      "control": "policy-receipt-empty",
+      "result": "robust policy receipt is empty"
+    },
+    {
+      "control": "policy-receipt-truncated",
+      "result": "robust policy receipt is not complete JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+      "control": "policy-receipt-array",
+      "result": "robust policy receipt must be a JSON object"
+    },
+    {
+      "control": "policy-receipt-missing",
+      "result": "policy coverage differs from required contract: public_policy_invocations"
+    },
+    {
+      "control": "policy-receipt-duplicate-key",
+      "result": "robust policy receipt has duplicate key: controller_mismatches"
+    },
+    {
+      "control": "policy-receipt-nonfinite",
+      "result": "robust policy receipt has a non-JSON constant: NaN"
+    },
+    {
+      "control": "policy-receipt-false-frontier",
+      "result": "policy mismatch or missing result: frontier_mismatches"
+    },
+    {
+      "control": "policy-receipt-false-controller",
+      "result": "policy mismatch or missing result: controller_mismatches"
+    },
+    {
+      "control": "policy-receipt-false-trace",
+      "result": "policy mismatch or missing result: trace_mismatches"
+    },
+    {
+      "control": "policy-receipt-boolean-mismatch",
+      "result": "policy mismatch or missing result: witness_mismatches"
+    },
+    {
+      "control": "policy-receipt-missing-model-binding",
+      "result": "policy mismatch or missing result: raw_model_mismatches"
+    },
+    {
+      "control": "policy-receipt-missing-certificate-binding",
+      "result": "policy mismatch or missing result: certificate_mismatches"
+    },
+    {
+      "control": "policy-receipt-boolean-count",
+      "result": "policy coverage differs from required contract: positive_requests"
+    },
+    {
+      "control": "policy-receipt-missing-public-execution",
+      "result": "policy coverage differs from required contract: public_policy_invocations"
+    },
+    {
+      "control": "policy-receipt-missing-repeat",
+      "result": "policy repeat check missing"
+    },
+    {
+      "control": "policy-receipt-missing-cases",
+      "result": "policy named results differ from independent frozen contract"
+    },
+    {
+      "control": "policy-receipt-missing-roundtrip",
+      "result": "policy coverage differs from required contract: persisted_certificate_roundtrips"
+    },
+    {
+      "control": "policy-receipt-missing-external-check",
+      "result": "policy coverage differs from required contract: external_certificate_checks"
+    },
+    {
+      "control": "policy-receipt-missing-response-attacks",
+      "result": "policy malformed-response evidence missing or rebound"
+    },
+    {
+      "control": "policy-receipt-missing-request-attacks",
+      "result": "policy coverage differs from required contract: rejected_requests"
+    },
+    {
+      "control": "policy-receipt-unbound-fixtures",
+      "result": "policy coverage differs from required contract: fixture_count"
+    },
+    {
+      "control": "policy-receipt-boolean-seconds",
+      "result": "policy timing value invalid"
+    },
+    {
+      "control": "policy-receipt-negative-seconds",
+      "result": "policy timing value invalid"
+    },
+    {
+      "control": "policy-receipt-missing-exhaustive",
+      "result": "policy exhaustive families missing or unexpected"
+    },
+    {
+      "control": "policy-receipt-boolean-exhaustive",
+      "result": "policy exhaustive coverage differs: explicit"
+    },
+    {
+      "control": "policy-receipt-short-exhaustive",
+      "result": "policy exhaustive coverage differs: observation"
+    },
+    {
+      "control": "policy-receipt-boolean-objective",
+      "result": "policy objective vectors malformed"
+    },
+    {
+      "control": "policy-receipt-false-clairvoyance",
+      "result": "policy named results differ from independent frozen contract"
+    },
+    {
+      "control": "policy-receipt-negative-objective",
+      "result": "policy objective vectors malformed"
+    },
+    {
+      "control": "policy-receipt-duplicate-workload",
+      "result": "policy named results differ from independent frozen contract"
+    },
+    {
+      "control": "policy-receipt-erased-tied-witness-attack",
+      "result": "policy malformed-response evidence missing or rebound"
+    }
+  ],
+  "runtime_validation": {
+    "result": "PASS",
+    "log": "runtime.log",
+    "summary": {
+      "all_simple_graphs_through_four_sources": 76,
+      "channel_cases": 82,
+      "context_exhaustive_cases": 309,
+      "context_mismatches": 0,
+      "decoder_mismatches": 0,
+      "deterministic_exhaustive_cases": 341,
+      "distinguishing_word_failures": 0,
+      "malformed_inputs_rejected": 31,
+      "nondeterministic_context_exhaustive_cases": 101,
+      "optimum_mismatches": 0,
+      "repeat_output_byte_exact": true,
+      "small_algorithm_comparisons": 505,
+      "timing_scope": "observed subprocess wall time including Lean startup and JSON IO; no universal cost bound",
+      "timings": [
+        {
+          "process_seconds": 2.203672,
+          "run": "small_channels_auto"
+        },
+        {
+          "process_seconds": 2.946236,
+          "run": "small_channels_auto_repeat"
+        },
+        {
+          "process_seconds": 2.49247,
+          "run": "small_channels_backtracking"
+        },
+        {
+          "process_seconds": 2.430073,
+          "run": "small_channels_reference"
+        },
+        {
+          "process_seconds": 2.730278,
+          "run": "deterministic_exhaustion_auto"
+        },
+        {
+          "process_seconds": 2.49271,
+          "run": "deterministic_exhaustion_backtracking"
+        },
+        {
+          "process_seconds": 2.83479,
+          "run": "context_exhaustion"
+        },
+        {
+          "process_seconds": 2.13009,
+          "run": "context_exhaustion_repeat"
+        },
+        {
+          "process_seconds": 2.065505,
+          "run": "nondeterministic_context_exhaustion"
+        },
+        {
+          "process_seconds": 2.717043,
+          "run": "even_cycle_64"
+        },
+        {
+          "process_seconds": 2.61996,
+          "run": "odd_cycle_63"
+        },
+        {
+          "process_seconds": 2.945585,
+          "run": "crown_graph_32_interleaved"
+        },
+        {
+          "process_seconds": 2.5065,
+          "run": "one_artifact_128_distinct"
+        },
+        {
+          "process_seconds": 4.709776,
+          "run": "deterministic_256_sources_16_fibers"
+        },
+        {
+          "process_seconds": 3.84338,
+          "run": "deterministic_128_equal_observations"
+        },
+        {
+          "process_seconds": 2.903101,
+          "run": "noncommuting_word_order"
+        },
+        {
+          "process_seconds": 4.784752,
+          "run": "delayed_distinction_chain_32"
+        },
+        {
+          "process_seconds": 4.243363,
+          "run": "equivalent_copies_64_to_16_with_one_bit_repair"
+        },
+        {
+          "process_seconds": 4.11625,
+          "run": "constant_observation_64_to_1"
+        },
+        {
+          "process_seconds": 3.215569,
+          "run": "distinct_observations_64"
+        },
+        {
+          "process_seconds": 3.390588,
+          "run": "empty_sources_with_unreachable_artifacts"
+        },
+        {
+          "process_seconds": 3.594394,
+          "run": "empty_alphabet_repeated_large_observations"
+        },
+        {
+          "process_seconds": 3.263504,
+          "run": "context_nondeterministic_delayed_triangle"
+        },
+        {
+          "process_seconds": 3.131714,
+          "run": "context_nonempty_sources_no_outputs"
+        },
+        {
+          "process_seconds": 3.094634,
+          "run": "context_shared_outputs_repeated_observations"
+        },
+        {
+          "process_seconds": 2.886312,
+          "run": "measured_contextual_quote_16"
+        },
+        {
+          "process_seconds": 2.936933,
+          "run": "quote_reject_zero_tags"
+        },
+        {
+          "process_seconds": 4.175522,
+          "run": "quote_accept_minimum_tags"
+        },
+        {
+          "process_seconds": 6.245508,
+          "run": "quote_accept_nonminimum_identity_tags"
+        }
+      ],
+      "workloads": [
+        {
+          "algorithm": "backtracking",
+          "artifacts": 128,
+          "name": "even_cycle_64",
+          "palette": 2,
+          "sources": 64
+        },
+        {
+          "algorithm": "backtracking",
+          "artifacts": 126,
+          "name": "odd_cycle_63",
+          "palette": 3,
+          "sources": 63
+        },
+        {
+          "algorithm": "backtracking",
+          "artifacts": 272,
+          "name": "crown_graph_32_interleaved",
+          "palette": 2,
+          "sources": 32
+        },
+        {
+          "algorithm": "deterministic",
+          "artifacts": 1,
+          "name": "one_artifact_128_distinct",
+          "palette": 128,
+          "sources": 128
+        },
+        {
+          "algorithm": "deterministic",
+          "artifacts": 16,
+          "name": "deterministic_256_sources_16_fibers",
+          "palette": 8,
+          "sources": 256
+        },
+        {
+          "algorithm": "deterministic",
+          "artifacts": 10,
+          "name": "deterministic_128_equal_observations",
+          "palette": 1,
+          "sources": 128
+        },
+        {
+          "classes": 4,
+          "generators": 2,
+          "name": "noncommuting_word_order",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 4,
+          "sources": 4
+        },
+        {
+          "classes": 32,
+          "generators": 1,
+          "name": "delayed_distinction_chain_32",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 32,
+          "sources": 32
+        },
+        {
+          "classes": 16,
+          "generators": 2,
+          "name": "equivalent_copies_64_to_16_with_one_bit_repair",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 2,
+          "sources": 64
+        },
+        {
+          "classes": 1,
+          "generators": 2,
+          "name": "constant_observation_64_to_1",
+          "sources": 64
+        },
+        {
+          "classes": 64,
+          "generators": 2,
+          "name": "distinct_observations_64",
+          "sources": 64
+        },
+        {
+          "classes": 0,
+          "generators": 2,
+          "name": "empty_sources_with_unreachable_artifacts",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 0,
+          "sources": 0
+        },
+        {
+          "classes": 2,
+          "generators": 0,
+          "name": "empty_alphabet_repeated_large_observations",
+          "sources": 4
+        },
+        {
+          "classes": 4,
+          "generators": 3,
+          "name": "context_nondeterministic_delayed_triangle",
+          "repair_algorithm": "backtracking",
+          "repair_palette": 3,
+          "sources": 4
+        },
+        {
+          "classes": 3,
+          "generators": 1,
+          "name": "context_nonempty_sources_no_outputs",
+          "repair_algorithm": "backtracking",
+          "repair_palette": 1,
+          "sources": 3
+        },
+        {
+          "classes": 2,
+          "generators": 1,
+          "name": "context_shared_outputs_repeated_observations",
+          "repair_algorithm": "backtracking",
+          "repair_palette": 2,
+          "sources": 4
+        },
+        {
+          "classes": 9,
+          "generators": 4,
+          "name": "measured_contextual_quote_16",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 4,
+          "sources": 16
+        },
+        {
+          "classes": 9,
+          "generators": 4,
+          "name": "quote_reject_zero_tags",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 4,
+          "sources": 16
+        },
+        {
+          "classes": 9,
+          "generators": 4,
+          "name": "quote_accept_minimum_tags",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 4,
+          "sources": 16
+        },
+        {
+          "classes": 9,
+          "generators": 4,
+          "name": "quote_accept_nonminimum_identity_tags",
+          "repair_algorithm": "deterministic",
+          "repair_palette": 4,
+          "sources": 16
+        }
+      ]
+    },
+    "stdout_sha256": "e1401cf9e86c653953ef96faaf1f89218968d3d3dd11de5acd5bbda0eacbea12"
+  },
+  "live_validation": {
+    "result": "PASS",
+    "log": "live-runtime.log",
+    "summary": {
+      "context_mismatches": 0,
+      "exhaustive_graph_domain_cost_cases": 4096,
+      "exhaustive_migration_cases": 864,
+      "frontier_mismatches": 0,
+      "malformed_inputs_rejected": 26,
+      "public_journal_replays": 34,
+      "repeat_output_byte_exact": true,
+      "rollback_mismatches": 0,
+      "stale_or_malformed_journals_rejected": 14,
+      "timings": [
+        {
+          "process_seconds": 5.49188,
+          "run": "all_two_source_graph_domain_binary_cost_tables"
+        },
+        {
+          "process_seconds": 5.869197,
+          "run": "two_source_repeat"
+        },
+        {
+          "process_seconds": 3.825679,
+          "run": "three_source_migration_cases"
+        },
+        {
+          "process_seconds": 1.913976,
+          "run": "unsupported_scalarization_point"
+        },
+        {
+          "process_seconds": 2.22073,
+          "run": "nominal_capacity_vs_used_labels"
+        },
+        {
+          "process_seconds": 2.268944,
+          "run": "zero_weight_can_retag_free"
+        },
+        {
+          "process_seconds": 2.036931,
+          "run": "high_pinned_label"
+        },
+        {
+          "process_seconds": 2.459448,
+          "run": "pin_outside_bound"
+        },
+        {
+          "process_seconds": 2.454967,
+          "run": "arbitrary_costs_outside_old_bound"
+        },
+        {
+          "process_seconds": 1.984965,
+          "run": "impossible_pins"
+        },
+        {
+          "process_seconds": 2.097376,
+          "run": "weighted_greedy_trap"
+        },
+        {
+          "process_seconds": 1.999678,
+          "run": "large_natural_costs"
+        },
+        {
+          "process_seconds": 3.546257,
+          "run": "addition_invalidates_old_repair"
+        },
+        {
+          "process_seconds": 1.57222,
+          "run": "retraction_resurrects_tradeoff"
+        },
+        {
+          "process_seconds": 1.778956,
+          "run": "invalid_baseline_is_not_a_certificate"
+        },
+        {
+          "process_seconds": 1.721312,
+          "run": "invalid_baseline_repaired_by_removal"
+        },
+        {
+          "process_seconds": 1.621904,
+          "run": "unused_capacity_is_dominated"
+        },
+        {
+          "process_seconds": 1.704666,
+          "run": "empty_source_zero_capacity"
+        },
+        {
+          "process_seconds": 1.968996,
+          "run": "nonempty_source_zero_capacity"
+        },
+        {
+          "process_seconds": 1.953825,
+          "run": "directed_self_loop"
+        },
+        {
+          "process_seconds": 2.165966,
+          "run": "empty_domain"
+        },
+        {
+          "process_seconds": 1.757047,
+          "run": "bound_excludes_a_feasible_larger_repair"
+        },
+        {
+          "process_seconds": 2.070522,
+          "run": "quote_current_to_tariff"
+        },
+        {
+          "process_seconds": 5.031073,
+          "run": "quote_current_to_all_future"
+        },
+        {
+          "process_seconds": 2.2513,
+          "run": "quote_retract_future_demands"
+        },
+        {
+          "process_seconds": 2.951379,
+          "run": "quote_preserve_current_full_repair"
+        },
+        {
+          "process_seconds": 3.070876,
+          "run": "quote_full_after_local_tariff"
+        },
+        {
+          "process_seconds": 3.092368,
+          "run": "quote_full_after_prepared_tariff"
+        },
+        {
+          "process_seconds": 2.066209,
+          "run": "model_changes_despite_zero_graph_delta"
+        },
+        {
+          "process_seconds": 2.201027,
+          "run": "changed_transition_adds_future_distinction"
+        },
+        {
+          "process_seconds": 2.233692,
+          "run": "changed_emissions_add_artifact_collision"
+        },
+        {
+          "process_seconds": 2.741529,
+          "run": "weighted_even_cycle_32"
+        },
+        {
+          "process_seconds": 2.96362,
+          "run": "incremental_triangle_32"
+        },
+        {
+          "process_seconds": 1.823329,
+          "run": "checked_public_journal_roundtrips"
+        }
+      ],
+      "witness_mismatches": 0,
+      "workloads": [
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "name": "unsupported_scalarization_point",
+          "sources": 2
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              19
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "name": "nominal_capacity_vs_used_labels",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "name": "zero_weight_can_retag_free",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              8,
+              0
+            ]
+          ],
+          "name": "high_pinned_label",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [],
+          "name": "pin_outside_bound",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "name": "arbitrary_costs_outside_old_bound",
+          "sources": 1
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 1,
+          "frontier": [],
+          "name": "impossible_pins",
+          "sources": 2
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 1,
+          "frontier": [
+            [
+              2,
+              1
+            ]
+          ],
+          "name": "weighted_greedy_trap",
+          "sources": 2
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 1,
+          "frontier": [
+            [
+              2,
+              1000000000000
+            ]
+          ],
+          "name": "large_natural_costs",
+          "sources": 2
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 1,
+          "frontier": [
+            [
+              2,
+              1
+            ]
+          ],
+          "name": "addition_invalidates_old_repair",
+          "sources": 2
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "name": "retraction_resurrects_tradeoff",
+          "sources": 2
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              2,
+              1
+            ]
+          ],
+          "name": "invalid_baseline_is_not_a_certificate",
+          "sources": 2
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "name": "invalid_baseline_repaired_by_removal",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "name": "unused_capacity_is_dominated",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              0,
+              0
+            ]
+          ],
+          "name": "empty_source_zero_capacity",
+          "sources": 0
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [],
+          "name": "nonempty_source_zero_capacity",
+          "sources": 1
+        },
+        {
+          "changed_edges": 1,
+          "checked_added_edges": 1,
+          "frontier": [],
+          "name": "directed_self_loop",
+          "sources": 1
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [],
+          "name": "empty_domain",
+          "sources": 1
+        },
+        {
+          "changed_edges": 6,
+          "checked_added_edges": 6,
+          "frontier": [],
+          "name": "bound_excludes_a_feasible_larger_repair",
+          "sources": 3
+        },
+        {
+          "changed_edges": 40,
+          "checked_added_edges": 40,
+          "frontier": [
+            [
+              2,
+              4
+            ]
+          ],
+          "name": "quote_current_to_tariff",
+          "sources": 16
+        },
+        {
+          "changed_edges": 64,
+          "checked_added_edges": 64,
+          "frontier": [
+            [
+              4,
+              7
+            ]
+          ],
+          "name": "quote_current_to_all_future",
+          "sources": 16
+        },
+        {
+          "changed_edges": 64,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "name": "quote_retract_future_demands",
+          "sources": 16
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              4,
+              0
+            ]
+          ],
+          "name": "quote_preserve_current_full_repair",
+          "sources": 16
+        },
+        {
+          "changed_edges": 24,
+          "checked_added_edges": 24,
+          "frontier": [
+            [
+              4,
+              4
+            ]
+          ],
+          "name": "quote_full_after_local_tariff",
+          "sources": 16
+        },
+        {
+          "changed_edges": 24,
+          "checked_added_edges": 24,
+          "frontier": [
+            [
+              4,
+              3
+            ]
+          ],
+          "name": "quote_full_after_prepared_tariff",
+          "sources": 16
+        },
+        {
+          "changed_edges": 0,
+          "checked_added_edges": 0,
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "name": "model_changes_despite_zero_graph_delta",
+          "sources": 1
+        },
+        {
+          "changed_edges": 2,
+          "checked_added_edges": 2,
+          "frontier": [
+            [
+              3,
+              1
+            ]
+          ],
+          "name": "changed_transition_adds_future_distinction",
+          "sources": 3
+        },
+        {
+          "changed_edges": 2,
+          "checked_added_edges": 2,
+          "frontier": [
+            [
+              2,
+              1
+            ]
+          ],
+          "name": "changed_emissions_add_artifact_collision",
+          "sources": 2
+        },
+        {
+          "changed_edges": 64,
+          "checked_added_edges": 64,
+          "frontier": [
+            [
+              2,
+              16
+            ]
+          ],
+          "name": "weighted_even_cycle_32",
+          "sources": 32
+        },
+        {
+          "changed_edges": 2,
+          "checked_added_edges": 2,
+          "frontier": [
+            [
+              3,
+              1
+            ]
+          ],
+          "name": "incremental_triangle_32",
+          "sources": 32
+        }
+      ]
+    },
+    "stdout_sha256": "a01dd8675820c44dbef72cbbba2dde1269543a68e526e347f0f881a785e87283"
+  },
+  "trajectory_validation": {
+    "result": "PASS",
+    "log": "trajectory-runtime.log",
+    "summary": {
+      "bound_example_fixtures": 11,
+      "checkpoint_mismatches": 0,
+      "context_mismatches": 0,
+      "dense_benchmark_complete_paths": "340282366920938463463374607431768211456",
+      "dense_benchmark_stages": 32,
+      "dense_benchmark_states": 16,
+      "exhaustive_scalar_schedules": 6561,
+      "exhaustive_source_evolutions": 3635,
+      "exhaustive_two_release_evolutions": 576,
+      "exhaustive_vector_schedules": 2500,
+      "frontier_mismatches": 0,
+      "malformed_evolution_inputs_rejected": 36,
+      "malformed_trajectory_inputs_rejected": 24,
+      "migration_mismatches": 0,
+      "named_evolution_workloads": 19,
+      "named_trajectory_workloads": 17,
+      "public_evolution_journal_replays": 20,
+      "repeat_output_byte_exact": true,
+      "rollback_mismatches": 0,
+      "stale_evolution_journals_rejected": 4,
+      "timings": [
+        {
+          "process_seconds": 3.377225,
+          "run": "all_scalar_two_stage_schedules"
+        },
+        {
+          "process_seconds": 4.277415,
+          "run": "scalar_schedule_repeat"
+        },
+        {
+          "process_seconds": 2.46314,
+          "run": "all_binary_vector_mode_schedules"
+        },
+        {
+          "process_seconds": 3.098961,
+          "run": "all_small_source_maps_graphs_domains"
+        },
+        {
+          "process_seconds": 2.575158,
+          "run": "all_two_release_source_maps_domains"
+        },
+        {
+          "process_seconds": 2.141817,
+          "run": "named_trajectory_controls"
+        },
+        {
+          "process_seconds": 1.789574,
+          "run": "dense_16_state_32_stage_checkpoint"
+        },
+        {
+          "process_seconds": 1.967842,
+          "run": "named_evolution_controls"
+        },
+        {
+          "process_seconds": 1.678031,
+          "run": "named_evolution_repeat"
+        },
+        {
+          "process_seconds": 1.71978,
+          "run": "public_evolution_transaction_roundtrips"
+        }
+      ],
+      "witness_mismatches": 0,
+      "workloads": [
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "dimensions": 1,
+          "frontier": [
+            [
+              1
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "equal_score_endpoints_need_distinct_futures",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "dimensions": 1,
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "dominated_endpoint_becomes_complete_optimum",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                0
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                0
+              ]
+            ],
+            []
+          ],
+          "dimensions": 1,
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "shared_prefix_branches_need_different_endpoints",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "dimensions": 2,
+          "frontier": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "same_endpoint_keeps_incomparable_scores",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [
+            [
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "dimensions": 2,
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "peak_saturation_erases_strict_prefix_dominance",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "dimensions": 3,
+          "frontier": [
+            [
+              4,
+              14,
+              7
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "mixed_peak_sum_with_nonzero_initial_score",
+          "stages": 2
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              []
+            ]
+          ],
+          "dimensions": 0,
+          "frontier": [
+            []
+          ],
+          "kind": "trajectory",
+          "name": "zero_objectives_preserves_endpoint_reachability",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "dimensions": 2,
+          "frontier": [
+            [
+              7,
+              11
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "empty_horizon_retains_initial_score",
+          "stages": 0
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "dimensions": 0,
+          "frontier": [
+            []
+          ],
+          "kind": "trajectory",
+          "name": "empty_horizon_and_zero_objectives",
+          "stages": 0
+        },
+        {
+          "checkpoint_size": 0,
+          "continuations": [],
+          "dimensions": 1,
+          "frontier": [],
+          "kind": "trajectory",
+          "name": "unreachable_nonempty_horizon",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [
+            []
+          ],
+          "dimensions": 1,
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "reachable_prefix_dead_suffix",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [],
+          "dimensions": 1,
+          "frontier": [
+            [
+              1
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "duplicate_edges_do_not_duplicate_objective_points",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "dimensions": 2,
+          "frontier": [
+            [
+              3000000000000000000000000000001,
+              100000000000000000001
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "large_naturals_are_exact",
+          "stages": 2
+        },
+        {
+          "checkpoint_size": 3,
+          "continuations": [
+            [
+              [
+                1,
+                4,
+                5
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                5,
+                3,
+                1
+              ]
+            ]
+          ],
+          "dimensions": 3,
+          "frontier": [
+            [
+              0,
+              4,
+              4
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "three_objective_tradeoffs",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "dimensions": 1,
+          "frontier": [
+            [
+              2
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "bounded_cycles_are_stage_specific",
+          "stages": 3
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "dimensions": 1,
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "cache_before_prefix_change",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                100
+              ]
+            ]
+          ],
+          "dimensions": 1,
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "cache_after_prefix_change",
+          "stages": 1
+        },
+        {
+          "checkpoint_size": 16,
+          "complete_paths": "340282366920938463463374607431768211456",
+          "continuations": [
+            [
+              [
+                0,
+                15
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                13
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                4,
+                11
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            [
+              [
+                15,
+                15
+              ]
+            ]
+          ],
+          "dimensions": 2,
+          "frontier": [
+            [
+              0,
+              0
+            ]
+          ],
+          "kind": "trajectory",
+          "name": "dense_16_state_32_stage_checkpoint",
+          "stages": 32
+        },
+        {
+          "checkpoint_size": 3,
+          "continuations": [
+            [
+              [
+                2,
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "kind": "evolving",
+          "name": "locally_dominated_representation_prepositions_cheaply",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                2,
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              2,
+              1
+            ]
+          ],
+          "kind": "evolving",
+          "name": "one_witness_per_capacity_loses_future_optimum",
+          "source_counts": [
+            2,
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              5
+            ]
+          ],
+          "kind": "evolving",
+          "name": "survivor_permutation_and_birth",
+          "source_counts": [
+            2,
+            3
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              3,
+              19
+            ]
+          ],
+          "kind": "evolving",
+          "name": "deleted_sources_charge_once_without_new_moves",
+          "source_counts": [
+            3,
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              12
+            ]
+          ],
+          "kind": "evolving",
+          "name": "clones_move_per_new_source_and_delete_by_image",
+          "source_counts": [
+            2,
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              8
+            ]
+          ],
+          "kind": "evolving",
+          "name": "births_have_no_implicit_old_index",
+          "source_counts": [
+            0,
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              18
+            ]
+          ],
+          "kind": "evolving",
+          "name": "all_sources_deleted_and_zero_capacity",
+          "source_counts": [
+            2,
+            0
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              0
+            ]
+          ],
+          "kind": "evolving",
+          "name": "empty_evolution_horizon",
+          "source_counts": [
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 0,
+          "continuations": [],
+          "frontier": [],
+          "kind": "evolving",
+          "name": "empty_domain_makes_evolution_unreachable",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 0,
+          "continuations": [],
+          "frontier": [],
+          "kind": "evolving",
+          "name": "self_loop_cannot_be_repaired",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 3,
+          "continuations": [],
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "kind": "evolving",
+          "name": "zero_move_cost_preserves_all_reachable_endpoints",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              8,
+              19
+            ]
+          ],
+          "kind": "evolving",
+          "name": "peak_includes_initial_allocated_capacity",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 3,
+          "continuations": [],
+          "frontier": [
+            [
+              0,
+              0
+            ]
+          ],
+          "kind": "evolving",
+          "name": "zero_sources_allow_zero_and_unused_capacities",
+          "source_counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "checkpoint_size": 3,
+          "continuations": [
+            [
+              [
+                2,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "kind": "evolving",
+          "name": "known_suffix_branches_require_different_representations",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              23
+            ]
+          ],
+          "kind": "evolving",
+          "name": "birth_death_reindex_across_two_releases",
+          "source_counts": [
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              3000000000000000000000000000003
+            ]
+          ],
+          "kind": "evolving",
+          "name": "large_migration_birth_deletion_costs",
+          "source_counts": [
+            2,
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 2,
+          "continuations": [],
+          "frontier": [
+            [
+              2,
+              5
+            ]
+          ],
+          "kind": "evolving",
+          "name": "contextual_source_cloning_creates_distinction",
+          "source_counts": [
+            1,
+            2
+          ]
+        },
+        {
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "kind": "evolving",
+          "name": "contextual_model_changes_with_zero_graph_delta",
+          "source_counts": [
+            1,
+            1
+          ]
+        },
+        {
+          "checkpoint_size": 17,
+          "continuations": [
+            [
+              [
+                4,
+                7
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              2,
+              4
+            ]
+          ],
+          "kind": "evolving",
+          "name": "measured_quote_bounded_window_anticipation",
+          "source_counts": [
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    "stdout_sha256": "73012e2d01f844e24d796587eeb97c3411fecc82022d61172a132edb9a55bffc"
+  },
+  "certificate_validation": {
+    "result": "PASS",
+    "log": "certificate-runtime.log",
+    "summary": {
+      "bound_example_fixtures": 5,
+      "coverage_mismatches": 0,
+      "dense_certificate_plans": 512,
+      "dense_checkpoint_size": 16,
+      "dense_complete_paths": "340282366920938463463374607431768211456",
+      "dense_continuations": [
+        [
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        [
+          [
+            15,
+            15
+          ]
+        ]
+      ],
+      "dense_frontier": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dense_layers": 32,
+      "dense_outgoing_extensions": 7952,
+      "emitted_certificate_roundtrips": 20,
+      "exhaustive_scalar_certificates": 6561,
+      "exhaustive_vector_certificates": 2500,
+      "external_scalar_stdout_sha256": "6da94b3637ac0195727053fbf9747cca3900c7a40980e847898881cf68587822",
+      "frontier_mismatches": 0,
+      "malformed_responses_rejected": 17,
+      "named_certificates": 20,
+      "persisted_second_resumes": 16,
+      "rejected_requests": 34,
+      "rejection_names": [
+        "missing_stage_layer",
+        "extra_stage_layer",
+        "missing_equal_score_endpoint",
+        "empty_fabricated_infeasibility",
+        "fabricated_cheaper_score",
+        "forged_endpoint",
+        "forged_step_target",
+        "forged_step_cost",
+        "missing_path_step",
+        "reversed_chronology",
+        "changed_initial_state",
+        "changed_initial_score",
+        "changed_objective_mode",
+        "changed_live_edge",
+        "spliced_stage_order",
+        "terminal_paths_are_not_chain",
+        "short_score_vector",
+        "long_score_vector",
+        "short_delta_vector",
+        "negative_score",
+        "boolean_score",
+        "fractional_score",
+        "string_endpoint",
+        "extra_plan_field",
+        "short_plan",
+        "extra_step_field",
+        "certificate_not_array",
+        "layer_not_array",
+        "missing_certificate",
+        "unknown_operation",
+        "resume_without_continuation",
+        "unsupported_checkpoint_override",
+        "global_frontier_is_not_checkpoint",
+        "late_batch_failure_is_atomic"
+      ],
+      "repeat_output_byte_exact": true,
+      "response_rejection_names": [
+        "boolean_endpoint",
+        "boolean_state",
+        "boolean_checkpoint_size",
+        "boolean_frontier_size",
+        "boolean_dimension",
+        "boolean_stage_count",
+        "boolean_certificate_endpoint",
+        "boolean_certificate_score",
+        "boolean_certificate_step",
+        "boolean_canonical_endpoint",
+        "missing_canonical_frontier",
+        "missing_continuation",
+        "wrong_modes",
+        "missing_modes",
+        "wrong_prefix_reuse",
+        "wrong_suffix_length",
+        "boolean_suffix_length"
+      ],
+      "roundtrip_mismatches": 0,
+      "timings": [
+        {
+          "process_seconds": 3.63849,
+          "run": "external_scalar_certificates"
+        },
+        {
+          "process_seconds": 3.688676,
+          "run": "external_scalar_repeat"
+        },
+        {
+          "process_seconds": 2.714443,
+          "run": "external_vector_certificates"
+        },
+        {
+          "process_seconds": 2.138332,
+          "run": "named_external_certificates"
+        },
+        {
+          "process_seconds": 2.384994,
+          "run": "emit_certificates"
+        },
+        {
+          "process_seconds": 2.018849,
+          "run": "emitted_certificate_roundtrip"
+        },
+        {
+          "process_seconds": 1.884409,
+          "run": "persisted_second_resume"
+        },
+        {
+          "process_seconds": 2.74779,
+          "run": "dense_external_certificate"
+        },
+        {
+          "process_seconds": 2.12907,
+          "run": "missing_stage_layer"
+        },
+        {
+          "process_seconds": 2.099899,
+          "run": "extra_stage_layer"
+        },
+        {
+          "process_seconds": 2.40749,
+          "run": "missing_equal_score_endpoint"
+        },
+        {
+          "process_seconds": 2.448264,
+          "run": "empty_fabricated_infeasibility"
+        },
+        {
+          "process_seconds": 2.316374,
+          "run": "fabricated_cheaper_score"
+        },
+        {
+          "process_seconds": 2.214451,
+          "run": "forged_endpoint"
+        },
+        {
+          "process_seconds": 1.722367,
+          "run": "forged_step_target"
+        },
+        {
+          "process_seconds": 2.085724,
+          "run": "forged_step_cost"
+        },
+        {
+          "process_seconds": 2.089152,
+          "run": "missing_path_step"
+        },
+        {
+          "process_seconds": 1.853426,
+          "run": "reversed_chronology"
+        },
+        {
+          "process_seconds": 2.331365,
+          "run": "changed_initial_state"
+        },
+        {
+          "process_seconds": 2.101155,
+          "run": "changed_initial_score"
+        },
+        {
+          "process_seconds": 2.429341,
+          "run": "changed_objective_mode"
+        },
+        {
+          "process_seconds": 2.178614,
+          "run": "changed_live_edge"
+        },
+        {
+          "process_seconds": 2.44014,
+          "run": "spliced_stage_order"
+        },
+        {
+          "process_seconds": 2.456401,
+          "run": "terminal_paths_are_not_chain"
+        },
+        {
+          "process_seconds": 2.031491,
+          "run": "short_score_vector"
+        },
+        {
+          "process_seconds": 1.990554,
+          "run": "long_score_vector"
+        },
+        {
+          "process_seconds": 1.744708,
+          "run": "short_delta_vector"
+        },
+        {
+          "process_seconds": 2.277195,
+          "run": "negative_score"
+        },
+        {
+          "process_seconds": 3.019732,
+          "run": "boolean_score"
+        },
+        {
+          "process_seconds": 1.826056,
+          "run": "fractional_score"
+        },
+        {
+          "process_seconds": 2.327061,
+          "run": "string_endpoint"
+        },
+        {
+          "process_seconds": 2.135378,
+          "run": "extra_plan_field"
+        },
+        {
+          "process_seconds": 1.939948,
+          "run": "short_plan"
+        },
+        {
+          "process_seconds": 1.912015,
+          "run": "extra_step_field"
+        },
+        {
+          "process_seconds": 1.662754,
+          "run": "certificate_not_array"
+        },
+        {
+          "process_seconds": 2.097843,
+          "run": "layer_not_array"
+        },
+        {
+          "process_seconds": 1.98731,
+          "run": "missing_certificate"
+        },
+        {
+          "process_seconds": 2.529318,
+          "run": "unknown_operation"
+        },
+        {
+          "process_seconds": 2.915863,
+          "run": "resume_without_continuation"
+        },
+        {
+          "process_seconds": 2.297585,
+          "run": "unsupported_checkpoint_override"
+        },
+        {
+          "process_seconds": 2.270367,
+          "run": "global_frontier_is_not_checkpoint"
+        },
+        {
+          "process_seconds": 2.310666,
+          "run": "late_batch_failure_is_atomic"
+        }
+      ],
+      "witness_mismatches": 0,
+      "workloads": [
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              1
+            ]
+          ],
+          "layers": 1,
+          "name": "external_equal_score_endpoints_need_distinct_futures"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_dominated_endpoint_becomes_complete_optimum"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                0
+              ]
+            ],
+            [
+              [
+                1
+              ]
+            ],
+            [
+              [
+                0
+              ]
+            ],
+            []
+          ],
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_shared_prefix_branches_need_different_endpoints"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1,
+                5
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_same_endpoint_keeps_incomparable_scores"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                3,
+                0
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              1,
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_peak_saturation_erases_strict_prefix_dominance"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              4,
+              14,
+              7
+            ]
+          ],
+          "layers": 2,
+          "name": "external_mixed_peak_sum_with_nonzero_initial_score"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              []
+            ]
+          ],
+          "frontier": [
+            []
+          ],
+          "layers": 1,
+          "name": "external_zero_objectives_preserves_endpoint_reachability"
+        },
+        {
+          "certificate_plans": 0,
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              7,
+              11
+            ]
+          ],
+          "layers": 0,
+          "name": "external_empty_horizon_retains_initial_score"
+        },
+        {
+          "certificate_plans": 0,
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            []
+          ],
+          "layers": 0,
+          "name": "external_empty_horizon_and_zero_objectives"
+        },
+        {
+          "certificate_plans": 0,
+          "checkpoint_size": 0,
+          "continuations": [],
+          "frontier": [],
+          "layers": 1,
+          "name": "external_unreachable_nonempty_horizon"
+        },
+        {
+          "certificate_plans": 1,
+          "checkpoint_size": 1,
+          "continuations": [
+            []
+          ],
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_reachable_prefix_dead_suffix"
+        },
+        {
+          "certificate_plans": 3,
+          "checkpoint_size": 3,
+          "continuations": [],
+          "frontier": [
+            [
+              1
+            ]
+          ],
+          "layers": 1,
+          "name": "external_duplicate_edges_do_not_duplicate_objective_points"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              3000000000000000000000000000001,
+              100000000000000000001
+            ]
+          ],
+          "layers": 2,
+          "name": "external_large_naturals_are_exact"
+        },
+        {
+          "certificate_plans": 3,
+          "checkpoint_size": 3,
+          "continuations": [
+            [
+              [
+                1,
+                4,
+                5
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                5,
+                3,
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              0,
+              4,
+              4
+            ],
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              4,
+              0,
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_three_objective_tradeoffs"
+        },
+        {
+          "certificate_plans": 6,
+          "checkpoint_size": 2,
+          "continuations": [],
+          "frontier": [
+            [
+              2
+            ]
+          ],
+          "layers": 3,
+          "name": "external_bounded_cycles_are_stage_specific"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_cache_before_prefix_change"
+        },
+        {
+          "certificate_plans": 2,
+          "checkpoint_size": 2,
+          "continuations": [
+            [
+              [
+                100
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "layers": 1,
+          "name": "external_cache_after_prefix_change"
+        },
+        {
+          "certificate_plans": 4,
+          "checkpoint_size": 4,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              1
+            ]
+          ],
+          "layers": 1,
+          "name": "duplicate_and_dominated_cover_is_valid"
+        },
+        {
+          "certificate_plans": 3,
+          "checkpoint_size": 1,
+          "continuations": [
+            [
+              [
+                1
+              ]
+            ]
+          ],
+          "frontier": [
+            [
+              0
+            ]
+          ],
+          "layers": 2,
+          "name": "alternate_tied_witness_is_valid"
+        },
+        {
+          "certificate_plans": 1,
+          "checkpoint_size": 1,
+          "continuations": [],
+          "frontier": [
+            [
+              1
+            ]
+          ],
+          "layers": 1,
+          "name": "irrelevant_request_change_remains_valid"
+        }
+      ]
+    },
+    "stdout_sha256": "e1316b1d74f338749be656979eb61bb93879e4af8560d500c752dd17394b3c91"
+  },
+  "policy_validation": {
+    "result": "PASS",
+    "log": "policy-runtime.log",
+    "summary": {
+      "public_policy_invocations": 170,
+      "positive_requests": 3734,
+      "exhaustive": {
+        "explicit": 2112,
+        "observation": 1536
+      },
+      "named_workloads": [
+        {
+          "name": "commit_before_uncertainty",
+          "frontier": [
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "name": "observe_before_commit",
+          "frontier": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "name": "componentwise_worst_need_not_be_a_play",
+          "frontier": [
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "name": "incomparable_policies_cannot_be_mixed",
+          "frontier": [
+            [
+              0,
+              9
+            ],
+            [
+              9,
+              0
+            ]
+          ]
+        },
+        {
+          "name": "one_adversarial_dead_child_invalidates_policy",
+          "frontier": []
+        },
+        {
+          "name": "controller_can_avoid_dead_child",
+          "frontier": [
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "name": "zero_objectives_still_require_every_branch",
+          "frontier": []
+        },
+        {
+          "name": "empty_hidden_belief_is_dead",
+          "frontier": []
+        },
+        {
+          "name": "empty_horizon_keeps_hidden_worst_score",
+          "frontier": [
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "name": "aliased_observations_forbid_clairvoyance",
+          "frontier": [
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "name": "revealed_observations_allow_adaptation",
+          "frontier": [
+            [
+              0
+            ]
+          ]
+        },
+        {
+          "name": "hidden_scores_are_not_observations",
+          "frontier": [
+            [
+              10,
+              20
+            ],
+            [
+              20,
+              10
+            ]
+          ]
+        },
+        {
+          "name": "perfect_recall_after_reconvergence",
+          "frontier": [
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "name": "individual_actions_without_common_action_are_infeasible",
+          "frontier": []
+        },
+        {
+          "name": "common_action_cost_cannot_be_evaded",
+          "frontier": [
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "name": "all_nondeterministic_outcomes_must_survive",
+          "frontier": [
+            [
+              5
+            ]
+          ]
+        },
+        {
+          "name": "duplicate_worlds_actions_and_labels_remain_semantic",
+          "frontier": [
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "name": "large_naturals_and_peak_sum_are_exact",
+          "frontier": [
+            [
+              1237940039285380274899124231,
+              2475880078570760549798248462
+            ]
+          ]
+        },
+        {
+          "name": "zero_objective_hidden_repair",
+          "frontier": [
+            []
+          ]
+        }
+      ],
+      "rejected_requests": 27,
+      "malformed_response_controls": 111,
+      "response_mutations": [
+        "commit_before_uncertainty:accepted",
+        "commit_before_uncertainty:dimensions",
+        "commit_before_uncertainty:frontier_size",
+        "commit_before_uncertainty:cover_size",
+        "commit_before_uncertainty:game",
+        "commit_before_uncertainty:controller_not_replayable",
+        "observe_before_commit:accepted",
+        "observe_before_commit:dimensions",
+        "observe_before_commit:frontier_size",
+        "observe_before_commit:cover_size",
+        "observe_before_commit:game",
+        "observe_before_commit:controller_not_replayable",
+        "componentwise_worst_need_not_be_a_play:accepted",
+        "componentwise_worst_need_not_be_a_play:dimensions",
+        "componentwise_worst_need_not_be_a_play:frontier_size",
+        "componentwise_worst_need_not_be_a_play:cover_size",
+        "componentwise_worst_need_not_be_a_play:game",
+        "componentwise_worst_need_not_be_a_play:controller_not_replayable",
+        "incomparable_policies_cannot_be_mixed:accepted",
+        "incomparable_policies_cannot_be_mixed:dimensions",
+        "incomparable_policies_cannot_be_mixed:frontier_size",
+        "incomparable_policies_cannot_be_mixed:cover_size",
+        "incomparable_policies_cannot_be_mixed:game",
+        "incomparable_policies_cannot_be_mixed:controller_not_replayable",
+        "one_adversarial_dead_child_invalidates_policy:accepted",
+        "one_adversarial_dead_child_invalidates_policy:dimensions",
+        "one_adversarial_dead_child_invalidates_policy:frontier_size",
+        "one_adversarial_dead_child_invalidates_policy:cover_size",
+        "one_adversarial_dead_child_invalidates_policy:game",
+        "controller_can_avoid_dead_child:accepted",
+        "controller_can_avoid_dead_child:dimensions",
+        "controller_can_avoid_dead_child:frontier_size",
+        "controller_can_avoid_dead_child:cover_size",
+        "controller_can_avoid_dead_child:game",
+        "controller_can_avoid_dead_child:controller_not_replayable",
+        "zero_objectives_still_require_every_branch:accepted",
+        "zero_objectives_still_require_every_branch:dimensions",
+        "zero_objectives_still_require_every_branch:frontier_size",
+        "zero_objectives_still_require_every_branch:cover_size",
+        "zero_objectives_still_require_every_branch:game",
+        "empty_hidden_belief_is_dead:accepted",
+        "empty_hidden_belief_is_dead:dimensions",
+        "empty_hidden_belief_is_dead:frontier_size",
+        "empty_hidden_belief_is_dead:cover_size",
+        "empty_horizon_keeps_hidden_worst_score:accepted",
+        "empty_horizon_keeps_hidden_worst_score:dimensions",
+        "empty_horizon_keeps_hidden_worst_score:frontier_size",
+        "empty_horizon_keeps_hidden_worst_score:cover_size",
+        "empty_horizon_keeps_hidden_worst_score:game",
+        "empty_horizon_keeps_hidden_worst_score:controller_not_replayable",
+        "aliased_observations_forbid_clairvoyance:accepted",
+        "aliased_observations_forbid_clairvoyance:dimensions",
+        "aliased_observations_forbid_clairvoyance:frontier_size",
+        "aliased_observations_forbid_clairvoyance:cover_size",
+        "aliased_observations_forbid_clairvoyance:game",
+        "aliased_observations_forbid_clairvoyance:controller_not_replayable",
+        "aliased_observations_forbid_clairvoyance:controller_wrong_observation_label",
+        "aliased_observations_forbid_clairvoyance:controller_wrong_action",
+        "revealed_observations_allow_adaptation:accepted",
+        "revealed_observations_allow_adaptation:dimensions",
+        "revealed_observations_allow_adaptation:frontier_size",
+        "revealed_observations_allow_adaptation:cover_size",
+        "revealed_observations_allow_adaptation:game",
+        "revealed_observations_allow_adaptation:controller_not_replayable",
+        "hidden_scores_are_not_observations:accepted",
+        "hidden_scores_are_not_observations:dimensions",
+        "hidden_scores_are_not_observations:frontier_size",
+        "hidden_scores_are_not_observations:cover_size",
+        "hidden_scores_are_not_observations:game",
+        "hidden_scores_are_not_observations:controller_not_replayable",
+        "perfect_recall_after_reconvergence:accepted",
+        "perfect_recall_after_reconvergence:dimensions",
+        "perfect_recall_after_reconvergence:frontier_size",
+        "perfect_recall_after_reconvergence:cover_size",
+        "perfect_recall_after_reconvergence:game",
+        "perfect_recall_after_reconvergence:controller_not_replayable",
+        "individual_actions_without_common_action_are_infeasible:accepted",
+        "individual_actions_without_common_action_are_infeasible:dimensions",
+        "individual_actions_without_common_action_are_infeasible:frontier_size",
+        "individual_actions_without_common_action_are_infeasible:cover_size",
+        "common_action_cost_cannot_be_evaded:accepted",
+        "common_action_cost_cannot_be_evaded:dimensions",
+        "common_action_cost_cannot_be_evaded:frontier_size",
+        "common_action_cost_cannot_be_evaded:cover_size",
+        "common_action_cost_cannot_be_evaded:game",
+        "common_action_cost_cannot_be_evaded:controller_not_replayable",
+        "all_nondeterministic_outcomes_must_survive:accepted",
+        "all_nondeterministic_outcomes_must_survive:dimensions",
+        "all_nondeterministic_outcomes_must_survive:frontier_size",
+        "all_nondeterministic_outcomes_must_survive:cover_size",
+        "all_nondeterministic_outcomes_must_survive:game",
+        "all_nondeterministic_outcomes_must_survive:controller_not_replayable",
+        "duplicate_worlds_actions_and_labels_remain_semantic:accepted",
+        "duplicate_worlds_actions_and_labels_remain_semantic:dimensions",
+        "duplicate_worlds_actions_and_labels_remain_semantic:frontier_size",
+        "duplicate_worlds_actions_and_labels_remain_semantic:cover_size",
+        "duplicate_worlds_actions_and_labels_remain_semantic:game",
+        "duplicate_worlds_actions_and_labels_remain_semantic:controller_not_replayable",
+        "large_naturals_and_peak_sum_are_exact:accepted",
+        "large_naturals_and_peak_sum_are_exact:dimensions",
+        "large_naturals_and_peak_sum_are_exact:frontier_size",
+        "large_naturals_and_peak_sum_are_exact:cover_size",
+        "large_naturals_and_peak_sum_are_exact:game",
+        "large_naturals_and_peak_sum_are_exact:controller_not_replayable",
+        "zero_objective_hidden_repair:accepted",
+        "zero_objective_hidden_repair:dimensions",
+        "zero_objective_hidden_repair:frontier_size",
+        "zero_objective_hidden_repair:cover_size",
+        "zero_objective_hidden_repair:game",
+        "zero_objective_hidden_repair:controller_not_replayable",
+        "legal_tied_witness_absent_from_certified_cover"
+      ],
+      "repeat_output_byte_exact": true,
+      "persisted_certificate_roundtrips": 19,
+      "external_certificate_checks": 19,
+      "fixture_count": 9,
+      "frontier_mismatches": 0,
+      "witness_mismatches": 0,
+      "raw_model_mismatches": 0,
+      "certificate_mismatches": 0,
+      "controller_mismatches": 0,
+      "trace_mismatches": 0,
+      "seconds": 387.681936
+    },
+    "stdout_sha256": "13b7e5d0d0e5a02e139902980896546991f8fb952c48561c300ebdad29d12096"
+  },
+  "compiler_replay": {
+    "result": "PASS",
+    "log": "compiler-replay.log",
+    "mode": "compatible identity; exact object/table/contract receipt",
+    "stdout_sha256": "9a5827a1f138db315e24ce9f2c00885ac8a23b361b1496a04913f86d26afa7ac"
+  },
+  "contextual_compiler_replay": {
+    "result": "PASS",
+    "log": "contextual-replay.log",
+    "summary": {
+      "actual_compiler": {
+        "compiler_driver_sha256": "a23ecab8ff08f09ad8c80602c2c5df7f49e09c25905cb8975902e101bf72635f",
+        "compiler_version": "gcc (Debian 14.2.0-19) 14.2.0"
+      },
+      "artifact_pair_comparisons": 256,
+      "future_update_collision_control": "PASS",
+      "result": "PASS",
+      "source_configurations": 16,
+      "source_edits_checked": 64,
+      "unique_artifact_bytes": 4
+    },
+    "mode": "sixteen configurations; sixty-four source edits; exact bytes/model/receipt",
+    "stdout_sha256": "a7adae6c8509840a7498a8aa491eac5582258f1e31319cf5556b1959cf06c7ae"
+  },
+  "lean_files": 71,
+  "safe_constants": 3522,
+  "theorem_constants": 1876,
+  "proof_constants": 1949,
+  "declared_theorems_and_lemmas": 926,
+  "generated_runtime": 5347,
+  "custom_axioms": 0,
+  "source_escapes": 0,
+  "warnings_as_errors": true,
+  "verdict": "PASS"
+}

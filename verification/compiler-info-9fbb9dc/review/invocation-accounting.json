@@ -1,0 +1,85 @@
+{
+  "candidate_pin": "4d36367d545a0c4d96ffe12e11f84bd0a16a9f97",
+  "review_scope": "read-only Python source/data/receipt validation; no Lean or public handler execution",
+  "file_hashes": {
+    "tools/check_policy.py": "c51589f9a519671b858804b4258c2ea6bbad3676e81b7052d624e11ef3808521",
+    "tools/check.py": "80162683e9dcbe16b4b9c345b8b61cfef3129db9cce88b5f30a70f964d9c6990",
+    "tools/policy-contract.json": "2f3b511b12584516e4d74fc94447b25aac24f9ad7395b333c1ee89e86e4eab48",
+    "PROOF_STRENGTH.md": "18d078723ba7e1e2536da8967c868b22565c040a691e321544a13fe9adfa17f5"
+  },
+  "all_reviewed_files_equal_pinned_git_objects": true,
+  "invocation_parts": {
+    "explicit_batches": 33,
+    "observation_batches": 24,
+    "named_calls": 76,
+    "individual_rejections": 26,
+    "mixed_batch_rejection": 1,
+    "tied_witness_positive": 1,
+    "fixtures": 9
+  },
+  "total_invocations": 170,
+  "positive_requests": 3734,
+  "rejected_requests": 27,
+  "rejection_names": [
+    "missing_certificate",
+    "solve_with_ignored_certificate",
+    "fake_infeasibility",
+    "optimistic_score",
+    "missing_adversarial_branch",
+    "wrong_node_kind",
+    "policy_extra_field",
+    "solution_extra_field",
+    "boolean_score",
+    "negative_score",
+    "boolean_dimension",
+    "wrong_terminal_dimension",
+    "unknown_game_node",
+    "extra_game_field",
+    "unknown_operation",
+    "mixed_model_forms",
+    "missing_worlds",
+    "missing_actions",
+    "missing_outcomes",
+    "boolean_action",
+    "boolean_observation",
+    "negative_hidden_state",
+    "wrong_cost_dimension",
+    "unknown_mode",
+    "unsupported_checkpoint",
+    "revealed_policy_rebound_to_aliased_model"
+  ],
+  "recorded_author_receipt_counts_valid": true,
+  "count_drift_mutations": [
+    {
+      "field": "public_policy_invocations",
+      "value": 169,
+      "rejected": "policy coverage differs from required contract: public_policy_invocations"
+    },
+    {
+      "field": "public_policy_invocations",
+      "value": 171,
+      "rejected": "policy coverage differs from required contract: public_policy_invocations"
+    },
+    {
+      "field": "rejected_requests",
+      "value": 26,
+      "rejected": "policy coverage differs from required contract: rejected_requests"
+    },
+    {
+      "field": "rejected_requests",
+      "value": 28,
+      "rejected": "policy coverage differs from required contract: rejected_requests"
+    },
+    {
+      "field": "positive_requests",
+      "value": 3733,
+      "rejected": "policy coverage differs from required contract: positive_requests"
+    },
+    {
+      "field": "positive_requests",
+      "value": 3735,
+      "rejected": "policy coverage differs from required contract: positive_requests"
+    }
+  ],
+  "verdict": "NO DEFECT: expected rejection intentionally returns None after fail-closed assertions; both call sites ignore None; all invocations are counted; count drift rejects"
+}

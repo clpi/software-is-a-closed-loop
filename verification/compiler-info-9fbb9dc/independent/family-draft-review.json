@@ -1,0 +1,44 @@
+{
+  "actual_file_count": 6,
+  "adoption_script_sha256": "309ce8a3a2975537928cce81978640b51f58838b76fce2ed038ad015db7bf984",
+  "all_source_statements_preserved": true,
+  "current_source_census_sha256": "18d078723ba7e1e2536da8967c868b22565c040a691e321544a13fe9adfa17f5",
+  "draft_source_census_sha256": "18d078723ba7e1e2536da8967c868b22565c040a691e321544a13fe9adfa17f5",
+  "family_base_pin": "d612c52db87a38a444f227a174e1526a5a9041e1",
+  "files": {
+    "README.md": {
+      "base_sha256": "a3eea3403741bf7d1d4914bf556a93e659fd0ed307bc7967ed28af5b6b5adeb9",
+      "draft_sha256": "a8fc77536b2afecf245d0840f87c52ae48c9d8e1f70106bc7f1475eec6c66905"
+    },
+    "census.md": {
+      "base_sha256": "2b517f060b3b6f1eebfe36bce1711071d3127cef9ce5e36b32a6b10cfafeda36",
+      "draft_sha256": "02f539c391e8b5dac1ea27bc1a4f2a3ca8a8c3c0061e2c9b107fabc778291f45"
+    },
+    "census/software-compilers-lose-info.md": {
+      "base_sha256": "cbb65141ad3eb636a5c51e7f2680635e615a9507075f2cecf1a46102fe918214",
+      "draft_sha256": "1417571c8b3222502b05c0c2f424b1423de1e25e91ddf344d87f402a7c216f40"
+    },
+    "proof-strength.md": {
+      "base_sha256": "653f978df9ca1d6aaa497633b04d134ac3be66f68983def730295b2b5dca7963",
+      "draft_sha256": "fbe4d7383b3439b0ced544866d810c00b0c32e93460f45bacd103bfab0015ed7"
+    },
+    "synthesis-pins.json": {
+      "base_sha256": "551512738fa9006d74ccde918485bbfaa4b80e61416fece56eeb803bd2a7bbe9",
+      "draft_sha256": "f640627398c5fa452680763b2c57b7c8268de0b17acdc9986c3815a6aae19b88"
+    },
+    "synthesis.md": {
+      "base_sha256": "2a92d73069b1d5ac82bca9b34f1ea16577cf6af1ecda060289901c4481a798f1",
+      "draft_sha256": "05c096e3016b7567845a116892f768f5906109cc862b342b29ea27e0101afa6d"
+    }
+  },
+  "global_date_and_sweep_preserved": true,
+  "historical_watch_tail_sha256": "806e40190f82f4ce01eb44700a6c463079207d8bca18e4051dae6e9bf2f29f61",
+  "note_classification_updates_still_to_regenerate": [],
+  "original_listing_description_visibility_and_push_date_preserved": true,
+  "other_repository_text_and_pins_preserved": true,
+  "required_finalization": "Regenerate against freshest immutable family head using final compiler merge census and reviewed author/independent/hosted receipts. Compare all 926 full rows and both compiler pins again. The current MERGE_PIN/PENDING draft is not landed evidence.",
+  "scope": "Independent semantic scope and historical/unrelated preservation review; not a final pin adoption or validation of pending gate receipts.",
+  "scope_assessment": "No observed overclaim: full-history deterministic controllers over declared finite models; exact componentwise robust frontier; actual policy/instruction JSON AST binding; residual no-worse bound distinct from exact fixed-controller envelope preservation; typed envelope API does not imply recursive public JSON compression; bytes/IO/model completeness remain open.",
+  "status": "PASS; FINAL MERGE PIN AND RECEIPTS STILL PENDING",
+  "theorem_rows": 926
+}

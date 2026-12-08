@@ -1,0 +1,116 @@
+{
+  "schema": "compiler-pr6-final-archive-v1",
+  "source_pr": "https://github.com/clpi/software-compilers-lose-info/pull/6",
+  "raw_UTF8_files": 27,
+  "files": {
+    "independent/gate-receipt.json": {
+      "stored_path": "independent/gate-receipt.json",
+      "sha256": "d229f1f6d990a680023e59b0e6d3d401db0a08c0e5c2c4a3480b76b2a5ba8c88"
+    },
+    "independent/execution.json": {
+      "stored_path": "independent/execution.json",
+      "sha256": "dccb726762479adc05b0706c1488a68b6f82c8f61423d4c30844de50aac9dbca"
+    },
+    "independent/input-comparison.json": {
+      "stored_path": "independent/input-comparison.json",
+      "sha256": "d4ce81b1a4b64379ebb1ba56f0b2282abf78d0c1d68343c9774cff7ac78288f1"
+    },
+    "independent/author-input-comparison.json": {
+      "stored_path": "independent/author-input-comparison.json",
+      "sha256": "e9e0f96a38f66ffb77f7b652c1870bdd4e4c9450cbe0f6781c8614681adf8203"
+    },
+    "independent/review-source-comparison.json": {
+      "stored_path": "independent/review-source-comparison.json",
+      "sha256": "bf2d9a91a9e31601b39fd7f9c517d218d4f0e99ce3a9b0cb717efcca707dfe64"
+    },
+    "independent/full-gate.log": {
+      "stored_path": "independent/full-gate.log",
+      "sha256": "fef12074d4a193040107d2978fbfb6eecd89fa8b803bed355de9c3a2c19b9fdb"
+    },
+    "independent/census/execution.json": {
+      "stored_path": "independent/census/execution.json",
+      "sha256": "bae8cfb85190710bad2f0fe038f173a2d574fcfd52a0b287590406fe37a0db76"
+    },
+    "independent/census/parser.stderr.log": {
+      "stored_path": "independent/census/parser.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "independent/family-draft-review.json": {
+      "stored_path": "independent/family-draft-review.json",
+      "sha256": "a123d962bc9f8dc3ccc5d81f6261b5d140817f683afb8d825e2ca943c2c162bf"
+    },
+    "hosted/candidate-ci-receipt.json": {
+      "stored_path": "hosted/candidate-ci-receipt.json",
+      "sha256": "13b8c2ac2c79df883013c207c7c5421562a55f3336891a05091a61c7c96cfd80"
+    },
+    "review/invocation-accounting.json": {
+      "stored_path": "review/invocation-accounting.json",
+      "sha256": "adc840dbdb0854efd791e92a842f7e82688d553c451c082fd07d0d322a249fc9"
+    },
+    "independent/method/run_gate.py": {
+      "stored_path": "independent/method/run_gate.py",
+      "sha256": "0735b353bc21c4f82234270574d26833a6df921c00f6e4d9e3839649b78c0ae2"
+    },
+    "independent/method/run_census.py": {
+      "stored_path": "independent/method/run_census.py",
+      "sha256": "f57f6bf29621b643a2a34991166c530d3989df277c69288d04cb057681fdc207"
+    },
+    "independent/method/IndependentCensus.lean": {
+      "stored_path": "independent/method/IndependentCensus.lean.txt",
+      "sha256": "3b4c25048d3ad7805c4a90b5a38b3e5e53111c75206f63f0c1fe5b38a823c223"
+    },
+    "independent/method/run_wrapper.py": {
+      "stored_path": "independent/method/run_wrapper.py",
+      "sha256": "256e1f3352f86daa62a956b1419434f06a99f5531c9e3c1a55956ffc1ce4d44d"
+    },
+    "independent/cold-wrapper/execution.json": {
+      "stored_path": "independent/cold-wrapper/execution.json",
+      "sha256": "3a4e312a751ee20e8e1c9169d2c17fe245a2c4c6a720999431cce40f8a46e7b8"
+    },
+    "independent/cold-wrapper/stdout.json": {
+      "stored_path": "independent/cold-wrapper/stdout.json",
+      "sha256": "3586912b9a6e21608dccd5b222bc4ab0cd63a77f47e59890e70c8d48f3de3808"
+    },
+    "independent/cold-wrapper/stderr.log": {
+      "stored_path": "independent/cold-wrapper/stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "independent/cold-wrapper/batch-input.json": {
+      "stored_path": "independent/cold-wrapper/batch-input.json",
+      "sha256": "14d9c5e121ab5e5fe3c48decfc4f954cc636c6e8fd538ae046b681eebe53888b"
+    },
+    "independent/merge/reconciliation.json": {
+      "stored_path": "independent/merge/reconciliation.json",
+      "sha256": "79dfef87511e3adb3aeecb510a83def17e5c78b1b89d0ad1b33c9b6dd6cdafce"
+    },
+    "independent/merge/gate-input-comparison.json": {
+      "stored_path": "independent/merge/gate-input-comparison.json",
+      "sha256": "c9beb254f3d1aeac44c0dd9e4fb59f48dc43c6fc99e87d6d9c35e6d7b78bfb91"
+    },
+    "independent/merge/remote-merge_commit.json": {
+      "stored_path": "independent/merge/remote-merge_commit.json",
+      "sha256": "98690d7a0b72b5ffb5c4ebd742bfe34f0724a6801cdc7a146c9dc8375f9bd8f9"
+    },
+    "independent/merge/merge-commit.raw": {
+      "stored_path": "independent/merge/merge-commit.raw",
+      "sha256": "ce2e31f7c54e40d15df78e2aac1b8d1a8e51d311024a8f2a26d5acff77c9d94d"
+    },
+    "independent/merge/signature-reader-correction.json": {
+      "stored_path": "independent/merge/signature-reader-correction.json",
+      "sha256": "61933aad64916d5e93fc47af958f78d822d545b8fcc691d804a2e7e9b75ba937"
+    },
+    "independent/merge/reconcile_merge.py": {
+      "stored_path": "independent/merge/reconcile_merge.py",
+      "sha256": "00e64fd73256aac61fa8f7a558eea000c03880676b0f8e305681341ba34f1738"
+    },
+    "independent/candidate-review.md": {
+      "stored_path": "independent/candidate-review.md",
+      "sha256": "1642ee4f5fcf19740bb1e58c35416d6d86daa94ad68f60f202f0483001005ee2"
+    },
+    "hosted/merge-ci-receipt.json": {
+      "stored_path": "hosted/merge-ci-receipt.json",
+      "sha256": "084cd536f801b45cbd2e1012eb942b65ddab7dc13e21799b4d59d486dce56e77"
+    }
+  },
+  "note": "Raw bytes are preserved. Archived Lean parser methods have a .txt suffix and are evidence, not additions to the family proof build."
+}

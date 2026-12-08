@@ -14,6 +14,16 @@ appears in the census, and the nine landed software proof
 repos (plus a tenth announced) receive theorem-level
 synthesis.
 
+## Current compiler-information census — 2026-12-07
+
+The [complete compiler census](census/software-compilers-lose-info.md) is adopted at the landed source pin below. Its former census pin `f531e31a4e647461a28228e4b9d64f40d1782908` is superseded for this placement; dated sweep/watch entries below remain historical.
+
+| Repository | Source head and census pin | Complete census | Verification and claim |
+|---|---|---|---|
+| `software-compilers-lose-info` | `9fbb9dc87409a0a18e637273c0e728fea81f68de` | 71 Lean files; 926 theorems; 0 lemmas; 0 UNREAD | Whole gate and actual merge CI PASS; 145 standing rejection controls. Scoped loss/recovery and exact finite repair/planning/policy constructions proved; blanket inevitable loss refuted. |
+
+The 434th watch's 920 count missed six inline `@[simp] theorem` declarations. The full source-signature check includes them. [Final evidence](verification/compiler-info-9fbb9dc/README.md) binds the source tree, independent candidate execution, actual merge run, and all 136 gate inputs. This is one completed targeted adoption; unrelated estate census obligations retain their existing state.
+
 ## The closed loop, in one paragraph
 
 Named software and named criteria are the only external

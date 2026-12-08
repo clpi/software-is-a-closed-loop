@@ -1,5 +1,11 @@
 # The estate census — every repo placed in the loop
 
+## Current targeted compiler recensus — 2026-12-07
+
+`software-compilers-lose-info` now has source head **and** completed census at `9fbb9dc87409a0a18e637273c0e728fea81f68de`: **71 Lean files, 926 explicit theorems, 0 lemmas, 0 UNREAD**. The [full per-theorem census](census/software-compilers-lose-info.md), proof-strength row, synthesis placement, and machine-readable census pin are updated together. [Exact source verification evidence](verification/compiler-info-9fbb9dc/README.md) includes the successful actual merge gate and a fresh structural comparison of all 926 source signatures.
+
+The old census pin `f531e31a4e647461a28228e4b9d64f40d1782908` and the 434th watch's 920 extraction count are historical, superseded for the current placement. Six inline `@[simp] theorem` declarations account for the difference. The original listing descriptions, visibility and push-date fields in historical estate tables are retained verbatim; they do not replace this current evidence-qualified placement. No other repository is re-censused by this targeted update.
+
 First census, 2026-11-18. Method: the estate was enumerated
 completely through the authenticated owner listing (558
 repos: 249 public, 309 private, 2 archived, 45 forks),
@@ -693,9 +699,13 @@ A forty-sixth enumeration: 573 repos, every head read individually, no read erro
 Added by the sweep (same placement depth — synthesis.md
 section 3.10 and the annex):
 
-- software-compilers-lose-info (private) — the topological
-  thesis: forgetting compilation loses provenance, proven;
-  derivation-carrying compilation loses nothing. Pin f531e31a.
+- software-compilers-lose-info (private) — current census/source pin
+  `9fbb9dc87409a0a18e637273c0e728fea81f68de`; 71 Lean files and 926 explicit theorems.
+  Observation-relative loss/recovery, contextual sufficiency, finite minimum
+  repairs, exact release frontiers and full-visible-history robust policies
+  are proved at their declared models. Blanket inevitable loss is refuted;
+  physical compiler/model and text/IO refinement remain unproved. Complete
+  statements, premises, controls and receipts are in its census annex.
 - software-is-more-traceable-than-you-think (private) — landed
   after the first census; at pin 4420fb1e the repo carries a
   readme and a fixture-scale example, its thesis recorded as
