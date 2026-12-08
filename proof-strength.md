@@ -9393,3 +9393,17 @@ Restated rows, at their fresh heads:
 
 - idol — fresh head 752df5fa260443f0f889edab99aa85ac7a580235, census pin 561cf395 standing, proof-bearing content only. Proven: unchanged — all thirteen Lean files are byte-identical at both heads and no other changed file is proof-bearing, still carrying their 86 declarations on the premises its row records. The movement is four commits of closure conversion, written-field operand, and signal gate work, seven files in all, none of them proof-bearing. Gate: as its annex records; a full census of the release tools and solver developments remains owed.
 - software-is-a-closed-loop — fresh head c2f9ce630575cdc1d0c2dc7b0e1329679ece78d9, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-fifty-ninth watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-08, the four-hundred-sixty-first hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, and the final reads carry no errors. The one moved proof repo was read at its fresh head. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in the moved proof repo: its proven set held unchanged. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software-is-a-closed-loop — fresh head cc61131a161a5e461a72d223d746b669303fd020, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-sixtieth watch landing itself, and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
