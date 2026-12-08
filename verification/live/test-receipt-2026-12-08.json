@@ -1,0 +1,28 @@
+{
+  "schema": "verification-tool-local-execution-v1",
+  "date_utc": "2026-12-08",
+  "tested_blobs": {
+    "audit.py": "39281ae45c1663f5f11c58569910a82f4750f959",
+    "test_audit.py": "97458b4a2111654ad138c019727d329599d9c4af"
+  },
+  "tested_sha256": {
+    "audit.py": "6f270d50d3c8bdb01e792d4df568cae98378b0dda585d5490f04610ea919e0a3",
+    "test_audit.py": "f9608eba3dc94bff650991dca2bc8adf9128345ea21d867087680320606b7556"
+  },
+  "runs": [
+    {
+      "command": "python3 -I test_audit.py",
+      "tests": 6,
+      "seconds": 0.875,
+      "exit": 0
+    },
+    {
+      "command": "python3 -I -O test_audit.py",
+      "tests": 6,
+      "seconds": 0.782,
+      "exit": 0
+    }
+  ],
+  "dependency_configurations_per_run": 4096,
+  "scope": "Synthetic Git checkouts and independent finite oracle; not a fresh source proof gate."
+}

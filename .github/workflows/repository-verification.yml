@@ -1,0 +1,25 @@
+name: Repository verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Falsify snapshot and incremental planner
+        run: |
+          set -eu
+          python3 -I verification/live/test_audit.py
+          python3 -I -O verification/live/test_audit.py
+      - name: Replay the exact dated drift observation
+        run: |
+          set -eu
+          git show 0936a921efd873bfbb54655713d1c41e4f242d3d:synthesis-pins.json > "$RUNNER_TEMP/census-pins.json"
+          python3 -I verification/live/audit.py drift "$RUNNER_TEMP/census-pins.json" verification/live/observations-2026-12-08.json > "$RUNNER_TEMP/drift.json"
+          python3 -I -c 'import json,sys; a,b=(json.load(open(p)) for p in sys.argv[1:]); sys.exit(0 if a==b else "drift report differs")' "$RUNNER_TEMP/drift.json" verification/live/drift-2026-12-08.json
