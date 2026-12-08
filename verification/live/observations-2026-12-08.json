@@ -1,0 +1,211 @@
+{
+  "deterministic-llms": {
+    "kind": "default",
+    "commit": "d41b28050306fa1eca3f2fcc40325f4f13ab1073",
+    "tree": "8bab17b7e061cce8f11b75f1d2bcadafe6536355"
+  },
+  "idol": {
+    "kind": "default",
+    "commit": "a018f332aab6ad434f5f8f27989da85c4ac010c2",
+    "tree": "a633e7f3d42cc1211dca0ed2614a5c27ffbe6294"
+  },
+  "idol-eyes": {
+    "kind": "default",
+    "commit": "a0823d6fcae9cc9e352a57fbf254ee7674c9c046",
+    "tree": "743bfcec7b618ac81a8a8ac0ea092ab0f6a9485a"
+  },
+  "idol-lib": {
+    "kind": "default",
+    "commit": "7dbc695ce5bb41ecb96deb4fdb0f8460b7a42583",
+    "tree": "a409045e0862d93a2c5148b1f2a9b649b9f8d98a"
+  },
+  "idol-semi": {
+    "kind": "default",
+    "commit": "0d730e5bd8568ca0ddccc146341f0574812e6d3b",
+    "tree": "0d590ec309200045f8f1e0fb66931b7c46af039e"
+  },
+  "idol-theses": {
+    "kind": "default",
+    "commit": "b6e810c57a3c0ef84c37b380c120276f4f93bfaf",
+    "tree": "18485c818f3ef7d75bdd3b9c6639da9e8bb95814"
+  },
+  "premise-retraction-playground": {
+    "kind": "default",
+    "commit": "47f469a4e868ce9f7ad5f17e329739ef22b8066c",
+    "tree": "2a4c6a9dbdec14f1b8b443279a5489e960b45c96"
+  },
+  "semi-persistent": {
+    "kind": "default",
+    "commit": "508d7c66386674e6161aa7d2262ae303f87d6135",
+    "tree": "7929dc3610aa41e7fb1ce988205f1f4ed00ff77b"
+  },
+  "software": {
+    "kind": "default",
+    "commit": "a8e44398691994218dc3c4f5de6ba29c39a7ab80",
+    "tree": "d788ffe323833ce04c2a13e7d9121cd1a50a8d58"
+  },
+  "software-benchmarking-is-redundant-and-suboptimal": {
+    "kind": "default",
+    "commit": "a85286acc1f62c12992aa3a0ac8dee529b62927d",
+    "tree": "0c8f48f9b6c56ac07d342201d6a1f5a3f28882ec"
+  },
+  "software-certification-is-monotone": {
+    "kind": "default",
+    "commit": "4539760e0589fdcb3327d7b6ded90bb71af3a808",
+    "tree": "f25bf80b865b2095925d266cddd52b7255e59e99"
+  },
+  "software-checking-is-choral": {
+    "kind": "default",
+    "commit": "f1ce1cb45bb25475fb2dca522a220cb4b5347240",
+    "tree": "a7e5731b6afb458a08ad60ed33655de5956e3291"
+  },
+  "software-compilers-lose-info": {
+    "kind": "default",
+    "commit": "9fbb9dc87409a0a18e637273c0e728fea81f68de",
+    "tree": "fc6285500a2a2bce37edbf1ba06f5787c00b475b"
+  },
+  "software-doesnt-have-to-regress": {
+    "kind": "default",
+    "commit": "70b057c4f3d0fb6c2cb1aff0d199153faf15b655",
+    "tree": "099228255127297a52617709bb536c27c7651429"
+  },
+  "software-doesnt-need-review": {
+    "kind": "default",
+    "commit": "9055ef89d8c95bea1a8f462c2dbb24625c23f0f7",
+    "tree": "aac638e520070ab4928098174a6b5eeee3cf691c"
+  },
+  "software-emergence-is-decidable": {
+    "kind": "default",
+    "commit": "5b7a0e022f1b5023f33a444e5334c026f8c7f147",
+    "tree": "9f7dbbdeffc1c3b681557ea919316054318c6dd5"
+  },
+  "software-estate-is-censused": {
+    "kind": "default",
+    "commit": "1a67fef4d6d9bca33e41844f7f66d93678a96b65",
+    "tree": "c907053da11b78f7ceff1b63ab47e7aad445ac67"
+  },
+  "software-frontier-is-solvable": {
+    "kind": "default",
+    "commit": "6b04ab26d33c092816d2aa82b5ef5e6c53631cab",
+    "tree": "397486f5b74c8dd279b125a7ef420860a515309d"
+  },
+  "software-fuzzing-is-suboptimal": {
+    "kind": "default",
+    "commit": "6ed7a59651ae9dab006b7903a98d3d598cca19ea",
+    "tree": "2f13895f0bebe73f2cc1a971db18d0e7a1f956e6"
+  },
+  "software-has-a-highest-minimal-axis": {
+    "kind": "default",
+    "commit": "aecca255c1eaf3767728fe6e874c8920c85b23a1",
+    "tree": "7cddf41dada8914842a25d52101b13e91176a2b1"
+  },
+  "software-is-a-closed-loop": {
+    "kind": "default",
+    "commit": "0936a921efd873bfbb54655713d1c41e4f242d3d",
+    "tree": "897850935387f67e63d687b90737769ebbd05d52"
+  },
+  "software-is-a-parametric-language-model": {
+    "kind": "default",
+    "commit": "aedf97ec908afb2957db91e512c13b06461cfab1",
+    "tree": "d6c6a17261424de8ce34a672aa8e6237bc7bab8b"
+  },
+  "software-is-bidirectional": {
+    "kind": "default",
+    "commit": "b14fc92b77d27411775be1a6a64428ff8fad247a",
+    "tree": "bb8a2d117131c934fa45b3f3cd74d411698e95c9"
+  },
+  "software-is-composable": {
+    "kind": "default",
+    "commit": "28db791370ba64491764ddbbdb783b347bc3fc64",
+    "tree": "9c0c5dc1afd66cfa9517afdec65700d7e161b575"
+  },
+  "software-is-incrementally-certifiable": {
+    "kind": "default",
+    "commit": "6cf33b9f5cdbfde67d9c527541fd59c3336899e5",
+    "tree": "a551c45f0a10440cd63b256b8377f9b0d8519461"
+  },
+  "software-is-incrementally-safe": {
+    "kind": "default",
+    "commit": "776749c3ddc88c5ddbb1af32a400df4c96ced41d",
+    "tree": "7ae111185d47cf3d15aa90119295778548b6f701"
+  },
+  "software-is-more-traceable-than-you-think": {
+    "kind": "default",
+    "commit": "db3776b013062e396b7ab75a477a8b1c77abb3b9",
+    "tree": "1638353df1e3be79f6e75e2e1d0c2fddef5c3171"
+  },
+  "software-is-quantifiable": {
+    "kind": "default",
+    "commit": "a1633879dd73ece346e6f3692c72a3097cfa1148",
+    "tree": "1ba04f8e98d9af3298d5b76474a1a19b16197f45"
+  },
+  "software-is-reversible": {
+    "kind": "default",
+    "commit": "91d396df6da5d77823360d8bd29d7f75a7b790c5",
+    "tree": "641914d02fcdf4b0d00800785e3f178764bb129d"
+  },
+  "software-is-solvable": {
+    "kind": "default",
+    "commit": "ccf7a358ba8e6b8a614a10c32182230822701276",
+    "tree": "2d6ce543bc306dc78dbf909667048deca0cc5c4d"
+  },
+  "software-losses-are-compositional": {
+    "kind": "default",
+    "commit": "12ee66e9c9cdaeec4bea5eb8fb1fd61e6df780fb",
+    "tree": "986f9d18954280ead545df868e26a0d8837fc708"
+  },
+  "software-optimality": {
+    "kind": "default",
+    "commit": "06b09449d580e6192138deedbdac2a341c7c51a7",
+    "tree": "14f1f699824e3141c85de194cdfb08c365ce550d"
+  },
+  "software-pareto-is-provable": {
+    "kind": "default",
+    "commit": "5b45d5fd22e57e0bf9044d4efe4fbc1ed7bc1f00",
+    "tree": "66be2dfb60386c5717b0492dc3ea0c8ee3f14d2d"
+  },
+  "software-persistence-is-minimal": {
+    "kind": "default",
+    "commit": "eb01cf2e33a20bfbda5a03aba7a48c70fbd10741",
+    "tree": "980d568127428d745c5a37c2fa99a3c6d2f7347e"
+  },
+  "software-profiling-is-synthesizable": {
+    "kind": "default",
+    "commit": "a53c4bf5aa83e8677ecb66571d61ed4c11e2d88d",
+    "tree": "9c40e453d3cd1cd5db025bed6a6d39e7273e9c1d"
+  },
+  "software-proofs-are-portable": {
+    "kind": "default",
+    "commit": "d2dd570c01a94304f34bb2a7c49bb4f56b28a5d0",
+    "tree": "ceb806cdeb0fe0d517df8e9fd73ccfe2fba752c8"
+  },
+  "software-qualification-is-two-sided": {
+    "kind": "default",
+    "commit": "6d68fbd81f45865050e0a7411a8e91a3919b6c5f",
+    "tree": "f18a68fd68649a734ec8655a6cbaaba341e43d41"
+  },
+  "software-redundancy-is-equivalence": {
+    "kind": "default",
+    "commit": "881aa57f331063dd346f0ca90e7088e9a2f821ac",
+    "tree": "7e930cd0e710eba59562fc604af98fd3624392fb"
+  },
+  "software-redundant-compute-expands": {
+    "kind": "default",
+    "commit": "3cc81ccf8f1107d9e7ab8c11e5bd5d058d793d0f",
+    "tree": "1757b0ac54a55c60b009b20fd20b7cfe2d1b0d6d"
+  },
+  "software-tensors-are-editable": {
+    "kind": "default",
+    "commit": "eb0c79ae5c78f4d46f03d0baa5d3891e6d994300",
+    "tree": "f1de29426afa1db70038640be2f10cf1fd8cddbd"
+  },
+  "software-testing-is-redundant": {
+    "kind": "default",
+    "commit": "18feb7ab60d542007124405fd8e1dc209c68361a",
+    "tree": "3e17d6e0c75645eb0f7b2b74079ab68aed8256e2"
+  },
+  "software-is-incrementally-safe-content-branch": {
+    "kind": "historical",
+    "reason": "Historical census label for the former branch at 5c1006a6ae6ee41a4bc19247db3a95589f5a3e9e, not a separate repository or live default ref; the original branch name is no longer listed."
+  }
+}
