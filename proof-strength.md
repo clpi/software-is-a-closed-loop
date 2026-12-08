@@ -9180,3 +9180,18 @@ Defect-rule dispositions for this refresh:
 Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head ac215764c548f1de0f9ac11a686e5d122f3f678e, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-forty-fifth watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-07, the four-hundred-forty-seventh hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, and the final reads carry no errors. The two moved proof repos were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Both moved proof repos held their sets unchanged, their name sets checked at both heads. No regression is flagged.
+- No pin moved without this ledger moving: both moved proof repos have their rows restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software-is-a-closed-loop — fresh head 218d2165a5e6b7c25b74bd3820c8307e0c2b56db, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-forty-sixth watch's annex, placement, ledger, census and readme, and pins commits and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+- idol-lib — fresh head 7dbc695ce5bb41ecb96deb4fdb0f8460b7a42583, census pin 578b8b3a standing. Proven: 128 theorems, unchanged — every Lean file byte-identical between the last recorded head and the fresh head, the same name set at both, counted by the watch method over the tree at each head, beside the same six checked examples, with no name gained and none lost. The five commits between the heads land csv, glob, nanoid, and uuid Idol source and verification work beside two dated port records, none of it Lean; the records state their own executed results, read firsthand here and not re-run by this watch, counted nowhere in the proven column. Premise set, controls, and gate state stand as the last refresh records.
