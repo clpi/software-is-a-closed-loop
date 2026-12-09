@@ -9593,3 +9593,18 @@ Restated rows, at their fresh heads:
 - idol — fresh head 3e11b491e125c321cd1e57591159c1744b8250bd, census pin 561cf395 standing. Proven: 114 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the one commit between them adds a gate folder of Idol sources and carries no proof file change. Controls and gate stand as recorded in its annex.
 - idol-lib — fresh head 60100ab3f6b28acb1538e97c56fe609055de9a51, census pin 578b8b3a standing. Proven: 128 declarations over 125 names, unchanged — the same name set at the last recorded head and at the fresh head; the fifteen commits between them add an automation tree and carry no proof file change. Controls and gate stand as recorded in its annex.
 - software-is-a-closed-loop — fresh head 27992ecdbe3275f547248ca2e512d91c62ba3c54, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-seventy-third watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-09, the four-hundred-seventy-fifth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, and the final reads carry no errors. The two moved proof repos were read at their fresh heads. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in each moved proof repo: every proven set held unchanged. No regression is flagged.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol-lib — fresh head ab17f480cebc092d5037db42102e6e50174c3c2a, census pin 578b8b3a standing. Proven: 128 declarations over 125 names, unchanged — the same name set at the last recorded head and at the fresh head; the eleven commits between them land sanitizer realization work and two dated port records and carry no proof file change. Controls and gate stand as recorded in its annex.
+- software-is-a-closed-loop — fresh head a18c29e9cdb0b9ec4a349bd5c84100423cc165b6, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the seven commits between them are the four-hundred-seventy-fourth watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
