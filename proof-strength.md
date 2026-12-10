@@ -9934,3 +9934,18 @@ Defect-rule dispositions for this refresh:
 Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head bc4b824fb442304be8e885644786d2b9eb061051, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-ninety-seventh watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-10, the four-hundred-ninety-ninth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state, and the final reads carry no errors. The two moved proof repos were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in either moved proof repo: both proven sets held unchanged, with every Lean file byte-identical between the heads. No regression is flagged.
+- No pin moved without this ledger moving: both moved proof repos have their rows restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol-lib — fresh head 3d0b2b11421053545103746f33052b943968afde, census pin 578b8b3a standing. Proven: 128 declarations over 125 names, unchanged — the same name set at the last recorded head and at the fresh head; the four commits between them add a census self test script and its census text and change the workflow file, a dated port record, and the realization runner, and carry no proof file change. Controls and gate stand as recorded in its annex.
+- software-is-a-closed-loop — fresh head b36d166debd8324f9016e6ebc6135d7b138b40d5, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the four-hundred-ninety-eighth watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
