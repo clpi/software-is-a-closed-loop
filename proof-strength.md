@@ -9982,3 +9982,17 @@ Restated rows, at their fresh heads:
 - idol — fresh head 26749dc2377ae1542b54d25853b10ed823e2f057, census pin 561cf395 standing. Proven: 114 declarations over 114 names, unchanged — the same name set at the last recorded head and at the fresh head; the eight commits between them add an evaluation chapter, a wasm engine gate in Idol, the vendored compiler port modules, and list test sources, change workflow, build, documents, gates, and compiler sources, and remove the shell form of the wasm engine gate, and carry no proof file change. Controls and gate stand as recorded in its annex.
 - idol-lib — fresh head c059ad85eb3fa810fb8d26f2edc597c0a2b4a04b, census pin 578b8b3a standing. Proven: 128 declarations over 125 names, unchanged — the same name set at the last recorded head and at the fresh head; the seven commits between them add differential C sources for six crypto homes and change the realization workflow, a port selection workflow and its test, a dated record, and the realization census and script, and carry no proof file change. Controls and gate stand as recorded in its annex.
 - software-is-a-closed-loop — fresh head 3baebab86f2e4ee036aa117ac63f068daf29ab97, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundredth watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-10, the five-hundred-second hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state. The one moved proof repo was read at its fresh head. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in the moved proof repo: its proven set held unchanged, with every proof file byte-identical between the heads. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 71c414a7bf8b9678280f3ce508aabeb2461e81fa, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-first watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
