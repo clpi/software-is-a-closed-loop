@@ -10010,3 +10010,18 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 2d1ea2bb7a17c1fd8fc101966fb911fe48a3c5b4, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-second watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+
+## Watch refresh — 2026-12-10, the five-hundred-fourth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state. Both moved proof repos were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in either moved proof repo: both proven sets held unchanged, with every proof file byte-identical between the heads. No regression is flagged.
+- No pin moved without this ledger moving: both moved proof repos have their rows restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head 01de2e73bec42743deedd854e4bc266b6342798f, census pin 561cf395 standing. Proven: 114 declarations over 114 names, unchanged — the same name set at the last recorded head and at the fresh head; the one commit between them changes an evidence head file, a gap record, and the parser Zig source, and carries no proof file change. Controls and gate stand as recorded in its annex.
+- software-is-a-closed-loop — fresh head 5cb3eff40c7977ff5bfec25f5c0170e7b9498e11, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-third watch landing itself and carry no Lean change. Controls and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
