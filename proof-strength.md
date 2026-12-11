@@ -10184,3 +10184,18 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 213db7d0ba88405cc07cf7c41a4d143a16f79717, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-fifteenth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-10, the five-hundred-seventeenth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 585 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty empty repos returned no head, matching their recorded empty state. The three moved proof repos were read at their fresh heads. No other proof repo moved, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. The name comparison found zero lost names in every moved proof repo: each proven set held unchanged, with every proof assistant file byte-identical between the heads. No regression is flagged.
+- No pin moved without this ledger moving: every moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head 2f54d4b5c0dedb1653998093fe47917545fec9e5, census pin 561cf395 standing. Proven: 114 declarations, unchanged — the same name set at the last recorded head and at the fresh head; the four commits between them carry self host driver work, its gate forms, and rebuilt bootstrap drivers, and no proof file change. Premise and absent sets, controls, and gate stand as recorded in its annex.
+- software-is-a-closed-loop — fresh head 5fa8f420239b1be6ee044682fb37196fa56164de, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-sixteenth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+- software-redundant-compute-expands — fresh head b5514188c1819e5a8724c4c2539fd298c7d74997, census pin 1ea28648 standing. Proven: 785 declarations whole tree and 479 in the proof folder, unchanged — every proof assistant file byte-identical between the heads, the same name set at both. The movement is reasoning example work in four commits, a native general clause prover with its schedule, bench inputs, and tests, not independently checked in this watch and counted nowhere in the proven column. Premises stand as the earlier rows record — the yield premise and the mirror fidelity premise, beside the generalization file's named recursion premise; absent set, controls, and gate stand as the earlier rows record.
