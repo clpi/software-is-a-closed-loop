@@ -10434,3 +10434,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 77361d02ccd705205bd18eee88fa26bf319d22c5, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-thirty-third watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-11, the five-hundred-thirty-fifth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 586 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty-one empty repos returned no head, matching their recorded empty state. The one moved proof repo was read at its fresh head; the second moved repo, the idol family relay repo, carries no proof file at either head and added only one transport probe record, so it is not proof-bearing. No other proof repo moved and no repo was newly found proof-bearing, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Every proof assistant file in the moved proof repo is byte-identical between its heads, so its proven set held unchanged with zero lost names. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 13682fa5f578bdedd46b7a195fafb85c301a5e71, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-thirty-fourth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
