@@ -10367,3 +10367,17 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head e1ace24fb474ee6060612e2883906e5ab5fd7f97, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-twenty-eighth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-11, the five-hundred-thirtieth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 586 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty-one empty repos returned no head, matching their recorded empty state. The two moved proof repos were read at their fresh heads. No other proof repo moved and no repo was newly found proof-bearing, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Every proof assistant file in each moved proof repo is byte-identical between its heads, so each proven set held unchanged with zero lost names. No regression is flagged.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head c6c3c5fe269b22b98e3c829357948f65a5d878d8, census pin 561cf395 standing. Proven: 114 declarations, unchanged — the same name set at the last recorded head and at the fresh head; the three commits between them carry loop carried ranges and an unsigned divide with speculation bound per loop nest, their gate forms and fuzz gate, backend changes, and rebuilt bootstrap drivers, and no proof file change. Premise and absent sets, controls, and gate stand as recorded in its annex.
+- software-is-a-closed-loop — fresh head 62d15602d3533cf0ae49c2d9c906674b915979eb, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-twenty-ninth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
