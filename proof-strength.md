@@ -10629,3 +10629,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 3303c302b9fcca30e31068b4b2ffc526dfaa8c6c, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-forty-seventh watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-12, the five-hundred-forty-ninth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no read errors; the eighty-one empty repos returned no head. One of the three moved repos is a proof repo and was read at its fresh head; the other two, the idol family relay and sites repos, carry no proof-assistant source, proof script, or machine-checked result artifact in their trees at either head — the sites movement updates a tracker register whose own data plan still states its rows start proposed or gap with no executed code record in hand. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: the one moved proof repo is byte-identical in every Lean file between its heads. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 69be1d181fc96b67fbb389113417bdf89895c831, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-forty-eighth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
