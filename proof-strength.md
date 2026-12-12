@@ -10447,3 +10447,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 13682fa5f578bdedd46b7a195fafb85c301a5e71, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-thirty-fourth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-11, the five-hundred-thirty-sixth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 586 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty-one empty repos returned no head, matching their recorded empty state. The one moved repo is a proof repo and was read at its fresh head. No other proof repo moved and no repo was newly found proof-bearing, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Every proof assistant file in the moved proof repo is byte-identical between its heads, so its proven set held unchanged with zero lost names. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head a7fccbae8c9873e121a36ad5cb774a3bae8f53ab, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-thirty-fifth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
