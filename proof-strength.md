@@ -10561,3 +10561,16 @@ Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head 705fb45236a5828751fb13985640214c56424c3e, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-forty-second watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
 - idol-theorems — fresh head and census pin fee8ceb2d76c1e18c411b0892223ab43d670f7c0. Proven set at this watch's evidence level: no new first home theorem independently verified here. Implemented and receipted: 3,216 copied and rewritten source theorem declarations outside two deliberate false fixtures, nine control theorems in all, eight Mathlib layers and a 98,836 declaration union whose Idol and Lean certificate sets this watch checked equal by reading them, route receipts at 3,881 routes and seventy dominating edits with no failures, and words receipts at 112 of 112 corpus theorems, 19 of 19 controls, and 227 words in 280 senses. Premise set: the receipts' originals, the exports, and the structural hashes. Absent set: a firsthand gate, kernel, or certifier rerun, completeness against current source heads, the rest of Mathlib, Idol elaboration of Mathlib source, the words still in progress, merged duplicates, and any like for like speed or memory measurement by this watch. Controls in tree: the standing controls and false fixtures, the Mathlib mutation controls, the stale route witness control, and the words refusal controls and kernel mutants. Gate state: recorded zero in all twenty-two directories and no recorded route or words failures, not rerun by this watch, claimed-not-proven at this evidence level.
+
+## Watch refresh — 2026-12-12, the five-hundred-forty-fourth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no read errors; the eighty-one empty repos returned no head. One of the two moved repos is a proof repo and was read at its fresh head; the other is the idol family API repo, with no proof-assistant source or machine-checked result artifact at either head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: this repo is byte-identical in every proof file between its heads.
+- No pin moved without this ledger moving: the one moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head e16e1123b48588f5d4dc5fc059994fd37524e189, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-forty-third watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
