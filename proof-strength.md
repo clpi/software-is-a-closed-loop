@@ -10474,3 +10474,16 @@ Restated rows, at their fresh heads:
 
 - software-is-a-closed-loop — fresh head 8c5f5025cbc047241c507471254318aabb5751b7, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-thirty-sixth watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
 - idol — fresh head 3f5ccdae4b87773133347d4228129c872252aa27, census pin 561cf395 standing. Proven: 114 declarations, unchanged — the same name set at the last recorded head and at the fresh head; the one commit between them carries canonical literal and operator forms and the projection application identity law, and no proof file change. Premise and absent sets, controls, and gate stand as recorded in its annex.
+
+## Watch refresh — 2026-12-11, the five-hundred-thirty-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 586 repos, every head read individually through the authenticated owner listing, paginated past the public cap; the eighty-one empty repos returned no head, matching their recorded empty state. The one moved proof repo was read at its fresh head. No other proof repo moved and no repo was newly found proof-bearing, so no other ledger row is owed in this pass. Placements stand at the census pins named in each row; no census pin moves in this pass.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank. Every proof assistant file in the moved proof repo is byte-identical between its heads, so its proven set held unchanged with zero lost names. No regression is flagged.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 110519685f7dcf3cf4f8b5343637fe76a52e50d9, census pin d558669b standing. Proven: 17 theorems, unchanged — the same name set at the last recorded head and at the fresh head; the five commits between them are the five-hundred-thirty-seventh watch landing itself and carry no Lean change. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
