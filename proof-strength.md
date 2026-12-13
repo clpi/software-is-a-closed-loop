@@ -10746,3 +10746,17 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 2e85190d5817976ee0745a9d0cecc2db1ba2e856, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-fifty-sixth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-12, the five-hundred-fifty-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no read errors; the eighty-one empty repos returned no head. Both moved repos are proof repos and were read at their fresh heads. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: the theorems repo keeps the same Lean files and identical declaration lists in every changed file, and this repo is byte-identical in every Lean file between its heads. No regression is flagged for a shrunken proven set; the theorems repo's earlier axiom strength regression stands, at the same 95 recorded gains.
+- No pin moved without this ledger moving: both moved proof repos have their rows restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol-theorems — fresh head and census pin a90c0e2a880552c14fb2006da99881bf60051217. Proven set at this watch's evidence level: no new first home theorem independently verified here. Implemented and receipted: 3,216 copied and rewritten source theorem declarations outside two deliberate false fixtures, nine control theorems, 3,227 theorem declarations in all in 262 Lean files, 39 shorter proofs landed in 32 files in this window, and a verification receipt over twenty-two directories at 8,250 nodes and 3,639 theorem rows, 95 rows gaining an axiom and 22 losing one, no recorded failures. Premise set: the receipts' originals, the exports, and the structural hashes. Absent set: a firsthand gate, kernel, or certifier rerun, completeness against current source heads, the rest of Mathlib, Idol elaboration of Mathlib source, merged duplicates, and any like for like speed or memory measurement by this watch; the earlier axiom strength regression stands. Controls in tree: the standing controls and false fixtures, the Mathlib mutation controls, the stale route witness control, and the words refusal controls and kernel mutants. Gate state: recorded zero in all twenty-two directories and no recorded failures, not rerun by this watch, claimed-not-proven at this evidence level.
+- software-is-a-closed-loop — fresh head 51b61109846f2b1ac43819561c0f3b70e426b223, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-fifty-seventh watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
