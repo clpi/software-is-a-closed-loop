@@ -10884,3 +10884,17 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 753bbfbe8edac47e87ce6274463fe41635e38fa8, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-sixty-sixth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-13, the five-hundred-sixty-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no read error, and the eighty-one empty repos returning no head. Two of the three moved repos are proof repos and were read at their fresh heads; the other, the relay repo, carries no proof assistant source file at either head, and its three added files were read in full. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every Lean file in each moved proof repo is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software-is-a-closed-loop — fresh head cb603d4b113e9718c47818341840ca976dcd5358, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-sixty-seventh watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+- idol-lib — fresh head 517f739410c688bdd5bfe3956cfa80e3e15deea3, census pin 578b8b3a standing, head moved past census pin — re-census owed. Proven: 128 declarations over 125 names, unchanged — all twenty-one Lean files byte-identical. Recorded, not rerun: a Porter stemmer battery at 23,537 of 23,537 on the C and Wasm routes, the native route refused, a rate above a from-specification pure Python floor written in the same home, the upstream rate unmeasured, and speed against C unmeasured; claimed-not-proven here, with no speed claim adopted. Premise and absent sets, controls, and gate stand as recorded in its annex, widened by that new battery in tree and a firsthand run of it still absent.
