@@ -10831,3 +10831,17 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 0260b76fa067102c1ebe8b09a27bb50e4724330a, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-sixty-second watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-12, the five-hundred-sixty-fourth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with one transient stream cancel cleared by a single retry and the eighty-one empty repos returning no head. Two of the three moved repos are proof repos and were read at their fresh heads; the third, the relay repo, carries no proof assistant content. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every Lean file in both moved proof repos is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: both moved proof repos have their rows restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- software — fresh head d6b2ebb79a92181be815b63fff469d533f54d263, census pin eb8282a3 standing, head moved past census pin — re-census owed. Proven: 5,732 declarations, unchanged — every one of the four hundred fifty-nine Lean files stands at the same blob at both heads, the same name set at both. The five commits between them touch four non-Lean files in the redundancy thesis saturation exact folder, one new standing controls file among them; the review fix claims are relayed, claimed-not-proven here, and were not re-run in this watch. Premises stand as each thesis row records; absent set, controls beside that new unrun file, and gate stand as the earlier rows record, and this watch ran no gate of its own.
+- software-is-a-closed-loop — fresh head b47439d39c61295dafb5273f90a02781de55caf3, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-sixty-third watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
