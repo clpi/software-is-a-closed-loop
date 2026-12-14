@@ -11041,3 +11041,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 06609bfdcf45092fee9d1d1f806c715c8742e648, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-seventy-eighth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-13, the five-hundred-eightieth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no read errors, and the eighty-one empty repos returning no head. One repo had moved; it is a proof repo and was read at its fresh head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every Lean file in the moved proof repo is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 2bec91dc8a24cb0f01f6295014559c6cec243509, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-seventy-ninth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
