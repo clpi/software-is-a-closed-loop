@@ -365,6 +365,56 @@ Targeted full recensus adopted 2026-12-07, superseding census pin `f531e31a4e647
 - **Controls and evidence:** all existing runtime/replay lanes remain mandatory. The policy lane records 3,734 successful requests, 27 rejected requests and 111 response forgeries, with zero mismatch counters. A substitution of a legal tied policy absent from the checked cover is a standing rejection. Independent physical-trace and envelope attacks are separately recorded. The independent candidate gate checked `4d36367d545a0c4d96ffe12e11f84bd0a16a9f97`; equal-tree/input reconciliation and actual merge CI establish this source pin. No candidate run is relabeled as a local merge run.
 - **Count correction and preservation:** 920 in the historical 434th watch omitted six inline `@[simp] theorem` declarations; all 926 full rows are adopted, including all 723 preceding rows unchanged. Fresh Lean syntax comparison matches all 926 signatures. Generated theorem constants are counted separately from named source declarations. Dated watch entries below retain their original evidence scope and are superseded by this row for this repository's current census.
 
+## software-is-more-traceable-than-you-think — pin af06d67 (fresh-head re-census, 2026-12-14, executed by the census lane; supersedes the row below as current, which is kept as the 8f6a1280 record)
+
+- Proven: 561 authored theorem/lemma declarations across 34 authored
+  Lean files (322 proof, 14 examples, 225 subsumption), with a
+  kernel-level inventory of 3,347 declarations including generated
+  receipts — the fold model (losslessness on both faces, order,
+  permutation, duplication and time independence, retraction
+  exactness) plus, grown since the first pin: the executable
+  contributor equivalence with no propositional hypotheses
+  (contributor_isSome), the two-voice return repair
+  (returns_recorded_edge_weaker named weaker; returns_recorded_head
+  for the concrete recordLift; HeadedReturn closure under explicit
+  headed/closed/grounded conditions; ten return controls), the
+  cumulative incremental pipeline (reuse exact against fresh
+  computation, zero work on a hit and one on a miss, shared-diamond
+  n+1 vs 2^(n+1)-1 compression, every binary selection correct,
+  fabricated values refused), stable provenance, compatible
+  environments, active-query and delta-join developments with
+  controls, component subsumption and first-order matching, and the
+  incremental witness runtime with byte-exact legacy agreement and
+  Lean provenance receipts.
+- On named premises: the lifting premise is now labeled by the repo
+  itself as EXTERNAL_CAPTURE (no theorem authenticates an observation,
+  proves an instrumenter complete, or makes recorded premises
+  causally valid); WEAKER_RECORDED_PROVENANCE (recorded identity,
+  ordered prerequisites, contributor recovery; semantic refinement
+  open); QUERY_DOMAIN and CURRENT_MONOTONICITY carry their
+  counterexamples in-tree; the store-level snapshot evidence remains
+  execution-verified, not proven; the Lane 9 census pin and 101-problem
+  corpus are recorded as SOURCE_UNAVAILABLE and excluded from
+  reproduction claims.
+- Controls in tree: the ten return controls, the incremental,
+  environment, active-selection, stable-provenance, subsumption and
+  query controls, the journal-anchor forgery and its rejection, and
+  the two example must-fail mutation controls (invoice signature
+  omission, wrong middle bridge) — the last two landed from this
+  census's own orders via merged PR #11 and verified firing.
+- Gate state: GREEN under the census lane's independent full run at
+  the fresh head — proof/audit.py (fresh-build compile of all 89
+  Lean files, warnings as errors, escape scan, kernel-level
+  theorem enumeration, per-theorem axiom audit: subset {propext,
+  Quot.sound} exactly), all example gates including the subsumption
+  campaign (status PASS, both evidence verifications).
+- Work orders: all four census orders closed — dominated point and
+  gate coverage closed in-repo in stronger forms; patch dependency
+  and invoice control closed by merged PR #11.
+- Name verdict: weaker statement proven, wider and more honest than
+  at the first pin — the repo now labels every weaker-than-it-looks
+  result and the open lifting obligation itself.
+
 ## software-is-more-traceable-than-you-think — pin 8f6a1280 (sweep re-census 2026-11-18, independently re-verified; prior census pin 4420fb1e, superseded — the proof landed between the two pins; the repo's head has since moved far ahead, watch rows below carry the fresh heads, a full re-census there is owed)
 
 - Proven in this repo at the census pin: 43 theorems over 4 Lean
