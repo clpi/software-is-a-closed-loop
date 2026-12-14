@@ -11336,3 +11336,16 @@ Restated rows, at their fresh heads:
 
 - idol — fresh head 9bc9327d4091b7f21b7e04b7ce639c2bd2c64381, census pin 561cf395 standing, head moved past census pin — re-census owed. Proven: 129 declarations, unchanged — every proof assistant source and solver file at the same blob at both heads. Implemented and unrun by this watch: derived results revalidated through their current native owners, the review record stating no public certificate admits a derived runner observation whole from an old text row; claimed-not-proven at this evidence level, speed against C unmeasured. Premise and absent sets, controls beside the new unrun controls, and gate stand as recorded in its annex, a firsthand run of the new work still absent.
 - software-is-a-closed-loop — fresh head 8417a2e18e2d4969f71c39545cc5c38b2b29907d, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-ninety-fourth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-14, the five-hundred-ninety-sixth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no head read failed and the eighty-one empty repos returning no head, and read all 506 non-empty repos by direct tree with Verus and Kani content searches, the forty-six hit repos, their hit lists, and their blobs matching the prior watch. One repo had moved, a proof repo, and it was read at its fresh head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every Lean file in the moved proof repo is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 2448753855459189646c6c21dbf8a226ad9d4583, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-ninety-fifth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
