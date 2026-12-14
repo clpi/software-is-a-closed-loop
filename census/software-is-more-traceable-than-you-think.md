@@ -1,4 +1,107 @@
-# Census — software-is-more-traceable-than-you-think
+Fresh-head re-census — pin af06d67 (master, 2026-12-14; the owed re-census the watch deltas below demand)
+=============================================================================================
+
+The target repo's head moved from the census pin 8f6a1280 through its
+own two-voice return-proof repair, the HeadedReturn development, the
+cumulative incremental hypergraph pipeline, stable provenance, active
+queries, component subsumption, and the merge of this census's own
+control fixes (PR #11, commit b4b7e24, merged as af06d67). This
+section is the full mechanical re-census at that head, executed by the
+same census that wrote the 8f6a1280 census below.
+
+**Files and declarations.** 89 Lean files: 20 in proof/ (322 authored
+theorem/lemma declarations), 3 authored in examples/ (14 declarations)
+plus 11 generated receipt files, 1 in incremental/ (a schema file, 0
+declarations), 10 authored in subsumption/ (225 declarations) plus 45
+generated receipt files. Authored declarations total 561; the
+kernel-level inventory (generated and private included, by the repo's
+own audit) is 3,347.
+
+**Hygiene, rescanned by this census over all 89 files:** zero sorry,
+zero axiom declarations, zero native_decide / implemented_by / extern
+/ unsafe / admit tokens. The repo's own gate agrees: "Gate passed: 89
+Lean files, warnings as errors, fresh imports, no prohibited proof
+tokens", "Kernel theorem audit: 3347 theorem declarations", "Axiom
+subset check passed: every repository theorem uses only [propext,
+Quot.sound]" — executed by this census at the fresh head with the
+pinned toolchain (Lean 4.19.0), not relayed. The full examples gate
+also ran green end to end, including the subsumption campaign: both
+evidence verifications report status PASS, with the campaign's own
+honest limits recorded verbatim ("lane9_101_reproduction":
+"SOURCE_UNAVAILABLE", "native_execution_repeated_by_this_check":
+false, 79 synthetic pairs, 162 recorded native runs checked as
+receipts).
+
+**The return-premise repair, verified against this census's earlier
+finding.** The repo's own two-voice review (proof/REPORT.md) removed
+the old returns_head — citing this census's dominated-point finding
+and the boundary its counterexample established — and replaced it
+with: an unconditional executable-extraction theorem with no
+propositional hypotheses (`contributor_isSome`: the recursive union
+fold and the first-success stream search agree, for every supplied
+lifting, stream, and derivation); an explicitly named weaker
+recorded-edge recovery theorem (`returns_recorded_edge_weaker`);
+a head-recovery theorem for the concrete `recordLift` construction
+(`returns_recorded_head`); and the HeadedReturn closure development
+under explicit per-event headed/closed/grounded conditions, with ten
+standing return controls attacking each condition. The unrestricted
+naive strengthening is stated in-repo as false, exactly matching this
+census's independent counterexample. This is the family's improving
+bar met in full: stronger conclusions, weaker hypotheses, the premise
+labels explicit.
+
+**Named weaker/open labels the repo now carries in its own reports**
+(each a standing boundary, not an overclaim): WEAKER_RECORDED_PROVENANCE
+(recorded identity, ordered prerequisites, contributor recovery —
+Python semantic refinement open); QUERY_DOMAIN (finite-record query
+exactness is not equality of arbitrary characteristic functions;
+extra-bit counterexample); CURRENT_MONOTONICITY (active derived views
+need not grow monotonically; short-pin counterexample; retained
+history is the append-only object); EXTERNAL_CAPTURE (no theorem
+authenticates an observation, proves an instrumenter complete, or
+makes recorded premises causally necessary, sufficient, or truthful).
+
+**Work orders from the 8f6a1280 census: all four closed.** Dominated
+point — closed by the two-voice repair above. Gate coverage — closed
+by proof/audit.py (fresh-build compile of every file, escape scan,
+kernel-level enumeration, per-theorem axiom audit), independently run
+green by this census. patch-binary dependency and the un-reproducible
+invoice control — closed by merged PR #11, verified firing under this
+census's runs ("Rejected control: omit the signature from an override
+trace (Lean exit 1).", "Rejected control: use the wrong middle bridge
+for the chain decoder.").
+
+**Name verdict at the fresh head:** still a weaker statement than the
+name, but wider and more honest than at the first pin — the fold
+model's losslessness, order/duplication/time independence, and
+retraction exactness stand (now plus the executable contributor
+equivalence), and the executed lane has grown an incremental
+implementation with byte-exact legacy agreement and Lean provenance
+receipts; but the real-execution lifting remains an explicitly named
+open obligation (EXTERNAL_CAPTURE), the recorded-provenance result is
+explicitly weaker than semantic provenance, and the store-level
+snapshot evidence remains execution-verified, not proven. No
+dishonest overclaim: the repo now labels every boundary itself.
+
+**Ledger row at the fresh head:** pin af06d67 · 89 Lean files (all
+scanned; census read the authored proof set in full and the
+generated receipts mechanically) · 561 authored theorem/lemma
+declarations (322 proof + 14 examples + 225 subsumption); 3,347
+kernel-level including generated · hygiene 0 sorry / 0 custom axioms /
+0 escapes (audit gate + census scan agree) · gate GREEN under this
+census's independent full run at the fresh head (audit.py: 89 files,
+warnings as errors, axiom subset {propext, Quot.sound}; all example
+gates incl. the subsumption campaign PASS with controls firing) ·
+work orders: all four census orders closed (two in-repo stronger, two
+via merged PR #11) · name: weaker statement proven, now with the
+lifting premise and every weaker-than-it-looks result labeled by the
+repo itself (WEAKER_RECORDED_PROVENANCE, QUERY_DOMAIN,
+CURRENT_MONOTONICITY, EXTERNAL_CAPTURE).
+
+---
+
+The sections below are the 2026-11-18 census at pin 8f6a1280, kept as
+the record of that pin.
 
 Sweep re-census at the landed head. It supersedes the first census of
 this repo, taken at pin 4420fb1e before the proof landed: that census
