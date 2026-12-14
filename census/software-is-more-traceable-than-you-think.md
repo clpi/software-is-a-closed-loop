@@ -15,7 +15,14 @@ plus 11 generated receipt files, 1 in incremental/ (a schema file, 0
 declarations), 10 authored in subsumption/ (225 declarations) plus 45
 generated receipt files. Authored declarations total 561; the
 kernel-level inventory (generated and private included, by the repo's
-own audit) is 3,347.
+own audit) is 3,347; source-text theorem/lemma statements across all
+89 files total 2,242 by this census's mechanical extraction — the
+difference between 2,242 and 3,347 is declarations the kernel counts
+beyond source-text statements (programmatically generated ones).
+Every one of the 2,242 source-text declarations is enumerated with
+its one-line statement in the appendix file
+census/software-is-more-traceable-than-you-think-declarations.md,
+file by file, as the standing census order demands.
 
 **Hygiene, rescanned by this census over all 89 files:** zero sorry,
 zero axiom declarations, zero native_decide / implemented_by / extern
@@ -71,6 +78,14 @@ the receipts had not been regenerated when PR #11 landed. Fix landed
 as the target repo's PR #12 (branch vibe/receipt-refresh-3b6486,
 commit 551676a, verified green by this census: gate exit 0 over all
 89 files, 243 manifest entries all re-verified, platform audit PASS).
+
+**Dead-premise scan at the fresh head:** every theorem and lemma
+signature across all authored files scanned for underscore-named
+(unread) hypotheses — zero, so no returns_head-class decoration
+remains in the tree. **Data artifacts at the fresh head:** the
+landed hypergraph.json still hashes to the verified content address
+a847fb54…29ea5, and results.json is byte-unchanged since the
+integrity recheck.
 
 **Work orders from the 8f6a1280 census: all four closed.** Dominated
 point — closed by the two-voice repair above. Gate coverage — closed
