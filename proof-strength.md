@@ -11283,3 +11283,16 @@ Restated row, at its fresh head:
 A direct tree read of all 506 non-empty repos in the same watch found one proof repo the ledger had no row for, so the no-newly-found line in the refresh above is superseded. No proven set shrank, and the newly found repo gets its row in this same correction, so no pin stands without a ledger row.
 
 - Idris-dev — head and census pin 6f968e599702233ad928948f2ddae360168333be. Proven: unknown; 661 Idris files and 3,436 top-level signatures by the annex method, which counts ordinary functions beside theorem-shaped declarations, and no checker was run. Premise: unknown beyond marker occurrences in the annex, the postulate word 10, the unsafe belief cast 108, asserted totality 115, partial declarations 55. Absent: no checker receipt read, and no result placed as this estate's own work; an upstream fork unmoved since 2020. Controls: the test area, 413 Idris files, unrun. Gate: not run.
+
+## Watch refresh — 2026-12-14, the five-hundred-ninety-second hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no head read failed and the eighty-one empty repos returning no head, and read all 506 non-empty repos by direct tree with Verus and Kani content searches, the forty-six hit repos and their hit lists matching the prior watch. One repo had moved, a proof repo, and it was read at its fresh head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every Lean file in the moved proof repo is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head 80a2b9d986e22d238c88bf6ed30cf1feec14a78d, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the ten commits between them are the five-hundred-ninety-first watch landing and its correction. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
