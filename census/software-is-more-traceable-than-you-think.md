@@ -26,6 +26,44 @@ The repo's claim splits into an executed lane and a proven lane, and
 the README says plainly which is which.
 
 - Executed, not proven: the hypergraph establishment over the frozen witness store (2,509 witnesses, 8,482 recorded join edges in; 20,480 nodes, 9,356 hyperedges out; construction run four times with byte-identical output including a shuffled and a duplicated feed; 719 classes re-derived from the hypergraph alone, identical) and the grain map (1,526 accounting entries: 1,522 provable returns at symbol grain, 4 at derivation-step grain, none failing). These are verified by running Python over a snapshot; nothing in the Lean imports or touches the store. The README also concedes the store's records carry no timestamp field: exact time in this store is the batch and its step index.
+
+**This census re-verified the executed lane from the in-tree artifacts,
+independently of the README's claims:** (a) `sha256sum hypergraph/hypergraph.json`
+= `a847fb5465f743700f90b34b423444fa8441660b6854c53cd8f62aea58829ea5`, the
+exact content address the README claims, and the JSON holds 20,480 nodes and
+9,356 edges as claimed; (b) the node-kind histogram recomputed from
+hypergraph.json matches hypergraph/REPORT.md line for line (witness 2509,
+state 8555, join 8467, fact 180, class 719, procedure 16, batch 15, venue 10,
+project 9; total 20480); (c) the grain map recomputed from
+returns/results.json: `checked: 1526`, verdict histogram 1,522 `exact at symbol
+grain` and 4 `exact at step grain`, 0 failing, exactly as the README states;
+(d) the 4 step-grain entries are one class (`260b73ef…`, project idol, fact
+`execution: idol-prof battery`) — GRAINMAP.md's "one refinement site" claim
+confirmed in the data. What could NOT be re-executed: `build.py` and
+`extract.py` themselves — their inputs (witnesses.json, steps.json,
+accounting.json) are out-of-tree, so the four-run byte-identity claim and the
+grain-checking logic rest on the reports and the landed artifacts, not on
+reproducible in-tree evidence. That is the executed lane's standing gap.
+
+**Artifact integrity, recomputed over the whole file (not relayed):**
+(e) every one of the 20,480 node addresses and all 9,356 edge addresses
+recomputes exactly from its own fields under the canonical encoding the
+REPORT defines — 0 mismatches; the file is a byte-identical round trip of
+the canonical writer, and both lists are sorted by address, so the sha256
+is a function of content alone; (f) referential integrity over the whole
+file: 0 dangling premises or conclusions; (g) the 719 class nodes carry
+1,526 accounting-entry addresses, each exactly once, and the edge-kind
+histogram (join 8467, derivation 719, boundary 170) matches the REPORT's
+link table line for line; (h) cross-artifact consistency: the 1,526 entry
+addresses in returns/results.json are the identical set the class nodes
+carry, every result class label exists on a class node, and every result
+entry is carried by its own class — the two lanes agree at full grain.
+And (i): the executed lane's code implements the same fold the Lean
+proves — build.py's join is a content-addressed set union (idempotent,
+commutative by construction of the sorted serialization), time is marked
+on nodes but never in an address, and the shuffled/duplicated feed modes
+are the Python face of fold_ext/fold_append_self; extract.py path one
+reads the hypergraph alone, which is the Python face of fold_edges.
 - Proven: the witness-stream level — order independence, duplication independence, time independence, retraction exactness, and what the fold does and does not lose, quantified over arbitrary node, event, and time types and an arbitrary lifting; plus the invoice and range-ledger examples as checked worked instances. All 43 named theorems are listed below.
 
 ## Theorem census — 43 theorems, zero lemmas, four files
@@ -126,22 +164,65 @@ zero.
 - **Mechanical platform audit**: `proof/platform-audit.py` + `PLATFORM-AUDIT.log` — 52 platform words (linux, windows, posix, java, rust, compiler…) scanned against every `#check`-printed statement, receipt: `Hits: 0` / `Platform audit: PASS`.
 - PREMISE-labeled items: one, `returns_head`'s `contributed` (the hypothesis *is* fold_edges; the witnessed-head hypothesis is dead). Every other load-bearing hypothesis (`fold_ext` membership, `retract_eq` survivor-set definition, `least_support`'s `ok`, `returned_cut`'s `found`) is the theorem's intended grain, not a smuggled conclusion — recorded here as carried, not as defects.
 
-## Gate verdict
+**Independent counterexample attempt, executed in Lean at the pin**
+(this census's own model, not the in-tree controls): the attempted
+strengthening "witnessed head ⇒ derivation present" — i.e. returns_head
+without its `contributed` premise — was written as a concrete
+contribution assignment and refuted by the kernel: on the model, the
+head node is present while a premise-less derivation with the same head
+is absent, so the naive strengthening is false
+(`naive_strengthening_fails`, compiles clean, propext only). Result:
+`contributed` is load-bearing, the premise audit stands, and the in-tree
+`grain_claim_fails` control is not vacuous — the same boundary was
+reached independently. **Dominated point, open work order under the
+improving bar:** `returns_head` is strictly dominated by `fold_edges`
+(its statement is a specialization, its `_witnessed` hypothesis is
+never read by the proof term, and the attempted replacement without
+`contributed` is refuted) — the reachable improvement is to drop the
+dead hypothesis or restate the theorem at its true strength.
 
-- **Cover exists**: `proof/check.sh` is the widened family gate — escape-token scan, compile with `-DwarningAsError=true`, retry loop over deferred imports, failure on any `sorryAx|error:|warning:` in the log, and an axiom-subset check. **Coverage caveat**: it runs from `proof/`, so its recursive scan and enforcement reach only the two `proof/` files. The two example files are covered by `examples/check.sh` (compiles `InvoiceTrace.lean` with warnings as errors) and `examples/range-ledger/check.sh` (compiles `BridgeRepair.lean` with warnings as errors, then applies `mutation.patch` and asserts the mutated file *fails* to compile — a must-fail control that lands in-tree). Collectively every one of the four Lean files is compiled by some warnings-as-errors gate at the pin; the escape scan and axiom-subset enforcement apply to `proof/` only (this census's own scan closes that gap for the examples, at the cost of not being in the gate).
-- **Result at the pin**: by the repo's committed receipts — `proof/CHECK.log`: version line `Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)`, then 16 `Traceability` axiom print-outs, then 12 `Controls` print-outs, then the two closing PASS lines; `examples/verification.txt` and `examples/range-ledger/verification.txt`: same version line, per-theorem axiom lines, and `Rejected control:` lines showing the must-fail controls fired.
-- **Receipt finding (minor)**: `examples/verification.txt` ends `Rejected control: omit the signature from an override trace (Lean exit 1).` — but the `examples/check.sh` at this head has no mutation step and no `mutation.patch` for the invoice example exists in tree (only range-ledger's does). That control line is un-reproducible from the tree as gated; either the control step or the receipt predates the current script.
-- **Independent re-run**: NOT EXECUTED. No Lean toolchain exists in the census environment and toolchain download is network-blocked, so this census could not re-run the gates itself; the verdict above is the repo's recorded evidence at the pin, not a fresh green. This stands against the family bar's independent re-check requirement and is carried as an open verification-lane item, consistent with the idol-semi precedent (gate recorded green, re-run blocked on the environment).
+## Work orders — status after the repo's own evolution
 
-## Name-overclaim judgment
+Between this census's pin 8f6a1280 and the present, the target repo
+moved far ahead on its own (see the watch deltas below), and it closed
+several of this census's work orders independently, in stronger forms
+than the census's original fix PR:
 
-The name claims: **software's history is more traceable than you think — the exact premise set of any witnessed outcome is recoverable from the fold of the witness stream, independent of platform, order, and time.**
-
-Judgment: **the theorems prove a weaker statement; the name's full claim is proven modulo an unformalized premise and partly by execution.** What is proven at the pin: for an *arbitrary* contribution assignment, the fold of a stream loses nothing on either face (fold_nodes, fold_edges), is a function of the event *set* alone (fold_ext, fold_perm, fold_append_self), ignores time entirely (foldtimed_ext, foldtimed_retime), and survives retraction exactly (retract_nodes, retract_edges, retract_eq) — all platform-free by quantification, with three controls proving each independence non-vacuous against concrete weakened variants, and two worked examples showing traceability necessary and a minimal spanning restore. What the name passes to premise: (a) the lifting premise — the theorems hold for every lift precisely because they say nothing about which lift real executions produce; the "kernel-boundary sensing" story that would connect real executions to the stream is stated, never formalized; (b) the store-level facts — the 2,509-witness snapshot, the four identical construction runs, and the 1,526-entry grain map are verified by running Python, not by the Lean; (c) the acknowledged time gap — the store carries no timestamps, "exact time" is batch-and-step-index, a weaker time than the claim's narrative suggests. So: no dishonest overclaim (the README's evidence states are accurate), but the name's force ("more traceable than you think" about *software*, meaning real systems) is cashed out as an abstract-folk theorem plus executed snapshot evidence plus an open lifting premise.
+- **Dominated point (`returns_head`), CLOSED IN-REPO:** the repo first
+  replaced the premise-carrying head theorem with recorded-edge and
+  recorded-head forms plus failure-form controls (the 85th watch
+  flagged the lost name and demanded a premise re-trace), then landed
+  the HeadedReturn development (PR #6, commit 03ed5be) with per-event
+  Headed, Closed and Grounded conditions, and restated `returns_head`
+  itself in pointwise form `(e : Ev) (he : e ∈ l) (hc : (lift e).edges d
+  = true) → present` — the dead `_witnessed` premise is gone. The
+  boundary this census's independent counterexample established
+  (witnessed head alone does not select premises) is now carried by
+  the repo's own failure-form controls; the census's counterexample
+  stands as an independent confirmation of that boundary.
+- **Gate widening, SUPERSEDED BY A STRONGER GATE:** the repo replaced
+  check.sh with proof/audit.py — fresh-build compilation of every
+  Lean file in the tree, escape-token scan, and kernel-environment
+  enumeration of ALL theorem declarations (generated and private
+  included) with per-theorem axiom audit — which covers everything
+  this census asked the gate to cover.
+- **Two items still open at the fresh master and re-landed as a
+  focused PR (branch vibe/example-controls-patchfree-3b6486 in the
+  target repo):** the range-ledger gate still depends on the `patch`
+  binary, and the invoice mutation control recorded in
+  examples/verification.txt still has no in-tree gate step. The PR
+  replaces the patch dependency with an in-script python3 patcher in
+  both example gates and lands examples/mutation.patch wired into
+  examples/check.sh as a must-fail control; both controls verified
+  firing under the pinned toolchain (Lean 4.19.0).
+- The census's superseded fix PR (#10, branch
+  vibe/traceable-hardening-3b6486) is closed as superseded: its
+  returns_head and gate items were overtaken by the repo's own
+  stronger work; its control items live on in the focused PR.
 
 ## Ledger row
 
-pin 8f6a1280 · 4 Lean files (all read, none UNREAD) · 43 theorems (0 lemmas; 20 construction + 12 controls + 5 invoice + 6 bridge-repair) · hygiene 0 sorry / 0 custom axioms / 0 escapes (1 PREMISE: returns_head's `contributed`; environment-free scan 0 hits) · gate green on committed receipts covering all 4 files warnings-as-errors, but independent re-run NOT EXECUTED (no Lean toolchain available) and the examples gate lacks the escape scan/axiom check (1 minor un-reproducible receipt line) · name: weaker statement proven — fold of an arbitrary witness stream is lossless, order/duplication/time-independent, retraction-exact, platform-free by universal quantification; store-level grain map execution-verified not proven; real-execution lifting a stated, unformalized PREMISE.
+pin 8f6a1280 · 4 Lean files (all read, none UNREAD) · 43 theorems (0 lemmas; 20 construction + 12 controls + 5 invoice + 6 bridge-repair) · hygiene 0 sorry / 0 custom axioms / 0 escapes (1 PREMISE: returns_head's `contributed`; platform audit 0 hits) · gate GREEN under independent re-run at the pin (proof gate exit 0, fresh log byte-identical to committed receipt; examples compiled warnings-as-errors; must-fail mutation control reproduced; platform audit reproduced) with caveats: escape scan/axiom-subset gate cover proof/ only, examples gate needs `patch`, 1 un-reproducible receipt line · executed lane re-verified from in-tree artifacts to full artifact integrity — all 20,480 node and 9,356 edge content addresses recomputed (0 mismatches), canonical round-trip byte-identical, 0 dangling references, class-entry partition exact (1,526 once), edge kinds match REPORT, cross-lane entry sets identical; build.py/extract.py not re-executable (snapshot inputs out-of-tree) · counterexample attempt executed in Lean: naive strengthening "witnessed head ⇒ present" kernel-refuted on a fresh model, `contributed` load-bearing; returns_head a dominated point (dead `_witnessed`), open work order · name: weaker statement proven — fold of an arbitrary witness stream is lossless, order/duplication/time-independent, retraction-exact, platform-free by universal quantification; store-level grain map execution-verified not proven; real-execution lifting a stated, unformalized PREMISE.
 
 ## Watch delta — 2026-11-21, the eighty-fifth hourly re-synthesis watch
 
