@@ -11277,3 +11277,9 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head e0e9f6b1da2bd4464cdaec964f122f3d96da05e8, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-ninetieth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch correction — 2026-12-14, the five-hundred-ninety-first hourly re-synthesis watch
+
+A direct tree read of all 506 non-empty repos in the same watch found one proof repo the ledger had no row for, so the no-newly-found line in the refresh above is superseded. No proven set shrank, and the newly found repo gets its row in this same correction, so no pin stands without a ledger row.
+
+- Idris-dev — head and census pin 6f968e599702233ad928948f2ddae360168333be. Proven: unknown; 661 Idris files and 3,436 top-level signatures by the annex method, which counts ordinary functions beside theorem-shaped declarations, and no checker was run. Premise: unknown beyond marker occurrences in the annex, the postulate word 10, the unsafe belief cast 108, asserted totality 115, partial declarations 55. Absent: no checker receipt read, and no result placed as this estate's own work; an upstream fork unmoved since 2020. Controls: the test area, 413 Idris files, unrun. Gate: not run.
