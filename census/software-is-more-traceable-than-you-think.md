@@ -61,6 +61,17 @@ history is the append-only object); EXTERNAL_CAPTURE (no theorem
 authenticates an observation, proves an instrumenter complete, or
 makes recorded premises causally necessary, sufficient, or truthful).
 
+**Manifest verification, executed by this census:** the repo's
+source-manifest receipt (proof/SOURCE-SHA256.txt) was verified entry
+by entry against the tree. Finding at af06d67: the two example gates
+changed by merged PR #11 hash-mismatched their manifest entries, and
+the new examples/mutation.patch was absent from audit.py's manifest
+list (the range-ledger patch was listed; the invoice patch was not) —
+the receipts had not been regenerated when PR #11 landed. Fix landed
+as the target repo's PR #12 (branch vibe/receipt-refresh-3b6486,
+commit 551676a, verified green by this census: gate exit 0 over all
+89 files, 243 manifest entries all re-verified, platform audit PASS).
+
 **Work orders from the 8f6a1280 census: all four closed.** Dominated
 point — closed by the two-voice repair above. Gate coverage — closed
 by proof/audit.py (fresh-build compile of every file, escape scan,

@@ -410,7 +410,13 @@ Targeted full recensus adopted 2026-12-07, superseding census pin `f531e31a4e647
   campaign (status PASS, both evidence verifications).
 - Work orders: all four census orders closed — dominated point and
   gate coverage closed in-repo in stronger forms; patch dependency
-  and invoice control closed by merged PR #11.
+  and invoice control closed by merged PR #11. One follow-on defect
+  of that merge, found by this census's entry-by-entry manifest
+  verification and fixed as the target repo's PR #12: the source
+  manifest was left stale for the two changed example gates and did
+  not list the new invoice mutation patch; PR #12 completes the
+  manifest, regenerates the receipts, and is gate-green with 243
+  verified entries.
 - Name verdict: weaker statement proven, wider and more honest than
   at the first pin — the repo now labels every weaker-than-it-looks
   result and the open lifting obligation itself.
