@@ -410,15 +410,25 @@ New rows from the sweep:
   invoice mutation control) has no corresponding in-tree gate step at
   this pin.
 - Executed lane, re-verified by this census from the in-tree
-  artifacts: hypergraph.json's sha256 matches the README's
-  content address (a847fb54…), node/edge counts 20,480/9,356,
-  node-kind histogram identical to hypergraph/REPORT.md line
-  for line; grain map recomputed from results.json — 1,526
-  checked, 1,522 exact at symbol grain, 4 at step grain, 0
-  failing, all 4 step-grain entries the one idol-prof battery
-  class GRAINMAP names. Not re-executable in tree: build.py and
+  artifacts, to full artifact integrity: hypergraph.json's sha256
+  matches the README's content address (a847fb54…), all 20,480 node
+  and 9,356 edge content addresses recompute exactly from their
+  fields (0 mismatches), the canonical round trip is byte-identical,
+  0 dangling references, the 719 class nodes carry the 1,526
+  accounting entries exactly once, edge kinds match the REPORT's
+  table (join 8467 / derivation 719 / boundary 170), the grain map
+  recomputes at 1,526 checked / 1,522 symbol / 4 step / 0 failing with
+  the one idol-prof refinement site, and the two lanes' entry
+  sets are identical. Not re-executable in tree: build.py and
   extract.py consume out-of-tree snapshot inputs, so the
   four-run byte-identity claim rests on the reports.
+- Counterexample attempt, executed in Lean at the pin: the naive
+  strengthening "witnessed head ⇒ present" (returns_head without
+  `contributed`) is kernel-refuted on a fresh model, so the PREMISE
+  audit stands and the in-tree grain control is not vacuous.
+  Dominated point, open work order: returns_head is a specialization
+  of fold_edges with a dead `_witnessed` hypothesis — reachable
+  improvement is to drop it or restate at true strength.
 - Name verdict: proves a weaker statement — lossless,
   order/duplication/time-independent, retraction-exact,
   platform-free by universal quantification fold of an

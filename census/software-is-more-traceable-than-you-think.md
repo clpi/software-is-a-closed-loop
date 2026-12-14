@@ -44,6 +44,26 @@ confirmed in the data. What could NOT be re-executed: `build.py` and
 accounting.json) are out-of-tree, so the four-run byte-identity claim and the
 grain-checking logic rest on the reports and the landed artifacts, not on
 reproducible in-tree evidence. That is the executed lane's standing gap.
+
+**Artifact integrity, recomputed over the whole file (not relayed):**
+(e) every one of the 20,480 node addresses and all 9,356 edge addresses
+recomputes exactly from its own fields under the canonical encoding the
+REPORT defines — 0 mismatches; the file is a byte-identical round trip of
+the canonical writer, and both lists are sorted by address, so the sha256
+is a function of content alone; (f) referential integrity over the whole
+file: 0 dangling premises or conclusions; (g) the 719 class nodes carry
+1,526 accounting-entry addresses, each exactly once, and the edge-kind
+histogram (join 8467, derivation 719, boundary 170) matches the REPORT's
+link table line for line; (h) cross-artifact consistency: the 1,526 entry
+addresses in returns/results.json are the identical set the class nodes
+carry, every result class label exists on a class node, and every result
+entry is carried by its own class — the two lanes agree at full grain.
+And (i): the executed lane's code implements the same fold the Lean
+proves — build.py's join is a content-addressed set union (idempotent,
+commutative by construction of the sorted serialization), time is marked
+on nodes but never in an address, and the shuffled/duplicated feed modes
+are the Python face of fold_ext/fold_append_self; extract.py path one
+reads the hypergraph alone, which is the Python face of fold_edges.
 - Proven: the witness-stream level — order independence, duplication independence, time independence, retraction exactness, and what the fold does and does not lose, quantified over arbitrary node, event, and time types and an arbitrary lifting; plus the invoice and range-ledger examples as checked worked instances. All 43 named theorems are listed below.
 
 ## Theorem census — 43 theorems, zero lemmas, four files
@@ -144,6 +164,23 @@ zero.
 - **Mechanical platform audit**: `proof/platform-audit.py` + `PLATFORM-AUDIT.log` — 52 platform words (linux, windows, posix, java, rust, compiler…) scanned against every `#check`-printed statement, receipt: `Hits: 0` / `Platform audit: PASS`.
 - PREMISE-labeled items: one, `returns_head`'s `contributed` (the hypothesis *is* fold_edges; the witnessed-head hypothesis is dead). Every other load-bearing hypothesis (`fold_ext` membership, `retract_eq` survivor-set definition, `least_support`'s `ok`, `returned_cut`'s `found`) is the theorem's intended grain, not a smuggled conclusion — recorded here as carried, not as defects.
 
+**Independent counterexample attempt, executed in Lean at the pin**
+(this census's own model, not the in-tree controls): the attempted
+strengthening "witnessed head ⇒ derivation present" — i.e. returns_head
+without its `contributed` premise — was written as a concrete
+contribution assignment and refuted by the kernel: on the model, the
+head node is present while a premise-less derivation with the same head
+is absent, so the naive strengthening is false
+(`naive_strengthening_fails`, compiles clean, propext only). Result:
+`contributed` is load-bearing, the premise audit stands, and the in-tree
+`grain_claim_fails` control is not vacuous — the same boundary was
+reached independently. **Dominated point, open work order under the
+improving bar:** `returns_head` is strictly dominated by `fold_edges`
+(its statement is a specialization, its `_witnessed` hypothesis is
+never read by the proof term, and the attempted replacement without
+`contributed` is refuted) — the reachable improvement is to drop the
+dead hypothesis or restate the theorem at its true strength.
+
 ## Gate verdict
 
 - **Cover exists**: `proof/check.sh` is the widened family gate — escape-token scan, compile with `-DwarningAsError=true`, retry loop over deferred imports, failure on any `sorryAx|error:|warning:` in the log, and an axiom-subset check. **Coverage caveat**: it runs from `proof/`, so its recursive scan and enforcement reach only the two `proof/` files. The two example files are covered by `examples/check.sh` (compiles `InvoiceTrace.lean` with warnings as errors) and `examples/range-ledger/check.sh` (compiles `BridgeRepair.lean` with warnings as errors, then applies `mutation.patch` and asserts the mutated file *fails* to compile — a must-fail control that lands in-tree). Collectively every one of the four Lean files is compiled by some warnings-as-errors gate at the pin; the escape scan and axiom-subset enforcement apply to `proof/` only (this census's own scan closes that gap for the examples, at the cost of not being in the gate).
@@ -183,4 +220,4 @@ Judgment: **the theorems prove a weaker statement; the name's full claim is prov
 
 ## Ledger row
 
-pin 8f6a1280 · 4 Lean files (all read, none UNREAD) · 43 theorems (0 lemmas; 20 construction + 12 controls + 5 invoice + 6 bridge-repair) · hygiene 0 sorry / 0 custom axioms / 0 escapes (1 PREMISE: returns_head's `contributed`; platform audit 0 hits) · gate GREEN under independent re-run at the pin (proof gate exit 0, fresh log byte-identical to committed receipt; examples compiled warnings-as-errors; must-fail mutation control reproduced; platform audit reproduced) with caveats: escape scan/axiom-subset gate cover proof/ only, examples gate needs `patch`, 1 un-reproducible receipt line · executed lane re-verified from in-tree artifacts (hypergraph sha256 and kind counts, grain-map 1522/4/0, single refinement site) but build.py/extract.py not re-executable — snapshot inputs out-of-tree · name: weaker statement proven — fold of an arbitrary witness stream is lossless, order/duplication/time-independent, retraction-exact, platform-free by universal quantification; store-level grain map execution-verified not proven; real-execution lifting a stated, unformalized PREMISE.
+pin 8f6a1280 · 4 Lean files (all read, none UNREAD) · 43 theorems (0 lemmas; 20 construction + 12 controls + 5 invoice + 6 bridge-repair) · hygiene 0 sorry / 0 custom axioms / 0 escapes (1 PREMISE: returns_head's `contributed`; platform audit 0 hits) · gate GREEN under independent re-run at the pin (proof gate exit 0, fresh log byte-identical to committed receipt; examples compiled warnings-as-errors; must-fail mutation control reproduced; platform audit reproduced) with caveats: escape scan/axiom-subset gate cover proof/ only, examples gate needs `patch`, 1 un-reproducible receipt line · executed lane re-verified from in-tree artifacts to full artifact integrity — all 20,480 node and 9,356 edge content addresses recomputed (0 mismatches), canonical round-trip byte-identical, 0 dangling references, class-entry partition exact (1,526 once), edge kinds match REPORT, cross-lane entry sets identical; build.py/extract.py not re-executable (snapshot inputs out-of-tree) · counterexample attempt executed in Lean: naive strengthening "witnessed head ⇒ present" kernel-refuted on a fresh model, `contributed` load-bearing; returns_head a dominated point (dead `_witnessed`), open work order · name: weaker statement proven — fold of an arbitrary witness stream is lossless, order/duplication/time-independent, retraction-exact, platform-free by universal quantification; store-level grain map execution-verified not proven; real-execution lifting a stated, unformalized PREMISE.
