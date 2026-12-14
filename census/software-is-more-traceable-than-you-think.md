@@ -181,6 +181,39 @@ never read by the proof term, and the attempted replacement without
 `contributed` is refuted) — the reachable improvement is to drop the
 dead hypothesis or restate the theorem at its true strength.
 
+## Work orders addressed (landed as clpi/software-is-more-traceable-than-you-think PR #10, branch vibe/traceable-hardening-3b6486, commit ddf74d1, verified by this census at that pin)
+
+Every defect this census found in the repo itself is fixed in that
+branch, and every fix was verified by running the pinned toolchain
+(Lean 4.19.0) end to end:
+
+- **Dominated point closed:** `returns_head` restated without the dead
+  `_witnessed` premise, with an in-source comment naming the load-bearing
+  premise and the standing counterexample against dropping it; proof/REPORT.md
+  updated to the same effect. The theorem is now at its strongest reachable
+  state and compiles at propext only.
+- **Gate coverage closed:** `proof/check.sh` now runs from the repo root, so
+  its escape-token scan, warnings-as-errors compilation, and axiom-subset
+  check cover ALL FOUR Lean files — the fresh `proof/CHECK.log` carries the
+  axiom print-outs of Traceability, Controls, InvoiceTrace, and
+  RangeLedger.BridgeRepair (38 print-outs, subset check passed). Oleans go
+  to a temp dir so the run leaves the tree clean.
+- **`patch` dependency removed:** both example gates apply their mutation
+  patches with an in-script python3 patcher; no gate depends on the patch
+  binary anymore.
+- **Invoice receipt made reproducible:** `examples/mutation.patch` landed
+  in tree (the override-trace signature omission), wired into
+  `examples/check.sh` as a must-fail control; the previously un-reproducible
+  receipt line now prints from a real gate run.
+- **All receipts regenerated from real runs at the branch pin:**
+  proof/CHECK.log, both verification.txt transcripts, and
+  proof/PLATFORM-AUDIT.log (Hits: 0, PASS). Gates: proof exit 0;
+  examples exit 0 with both controls firing; range-ledger exit 0.
+
+The ledger row below is at the census pin 8f6a1280 (master). Once PR #10
+merges, the next re-synthesis moves the pin and re-states the row with the
+premises and gate caveats cleared.
+
 ## Gate verdict
 
 - **Cover exists**: `proof/check.sh` is the widened family gate — escape-token scan, compile with `-DwarningAsError=true`, retry loop over deferred imports, failure on any `sorryAx|error:|warning:` in the log, and an axiom-subset check. **Coverage caveat**: it runs from `proof/`, so its recursive scan and enforcement reach only the two `proof/` files. The two example files are covered by `examples/check.sh` (compiles `InvoiceTrace.lean` with warnings as errors) and `examples/range-ledger/check.sh` (compiles `BridgeRepair.lean` with warnings as errors, then applies `mutation.patch` and asserts the mutated file *fails* to compile — a must-fail control that lands in-tree). Collectively every one of the four Lean files is compiled by some warnings-as-errors gate at the pin; the escape scan and axiom-subset enforcement apply to `proof/` only (this census's own scan closes that gap for the examples, at the cost of not being in the gate).

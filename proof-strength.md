@@ -429,6 +429,16 @@ New rows from the sweep:
   Dominated point, open work order: returns_head is a specialization
   of fold_edges with a dead `_witnessed` hypothesis — reachable
   improvement is to drop it or restate at true strength.
+- Work orders ADDRESSED, landed as the repo's own PR #10 (branch
+  vibe/traceable-hardening-3b6486, commit ddf74d1, verified by this
+  census at that pin): returns_head restated at its strongest
+  reachable state (dead premise dropped, load-bearing premise
+  named); proof/check.sh widened to cover all four Lean files with
+  escape scan, warnings-as-errors, and the axiom-subset check; both
+  example gates carry in-tree must-fail mutation controls applied
+  with python3 (no patch binary dependency); all receipts
+  regenerated from real runs. Pin moves when PR #10 merges; the
+  premises and gate caveats in the row above clear with it.
 - Name verdict: proves a weaker statement — lossless,
   order/duplication/time-independent, retraction-exact,
   platform-free by universal quantification fold of an
