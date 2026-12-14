@@ -397,18 +397,28 @@ New rows from the sweep:
   in the Controls module; the range-ledger must-fail mutation
   control in the gate; grain and residue controls at concrete
   data.
-- Gate state: green on the repo's committed receipts covering
-  every Lean file with warnings as errors (proof/check.sh is
-  the widened family gate with escape scan and axiom-subset
-  check over proof/; the two examples' gates compile
-  warnings-as-errors, range-ledger with a must-fail control).
-  Printed axioms: propext and Quot.sound only. Caveats: the
-  independent re-run was NOT EXECUTED (no Lean toolchain in
-  the census environment) — carried as a verification-lane
-  item; the examples gate lacks the escape scan and axiom
-  check; one receipt line in examples/verification.txt (the
-  invoice mutation control) has no corresponding in-tree
-  gate step at this pin.
+- Gate state: GREEN under this census's independent re-run at the pin —
+  the pinned toolchain (Lean 4.19.0) was installed and the gates executed:
+  proof/check.sh exit 0 with a fresh log byte-identical to the
+  committed receipt (axioms printed: propext and Quot.sound only);
+  both examples compiled warnings-as-errors; the range-ledger
+  must-fail mutation control reproduced (the patched decoder fails
+  with kernel errors); the platform audit reproduced at 0 hits.
+  Caveats: the escape scan and axiom-subset gate run from proof/ and
+  cover only the two proof files; the examples gate depends on `patch`,
+  unstated; one receipt line in examples/verification.txt (the
+  invoice mutation control) has no corresponding in-tree gate step at
+  this pin.
+- Executed lane, re-verified by this census from the in-tree
+  artifacts: hypergraph.json's sha256 matches the README's
+  content address (a847fb54…), node/edge counts 20,480/9,356,
+  node-kind histogram identical to hypergraph/REPORT.md line
+  for line; grain map recomputed from results.json — 1,526
+  checked, 1,522 exact at symbol grain, 4 at step grain, 0
+  failing, all 4 step-grain entries the one idol-prof battery
+  class GRAINMAP names. Not re-executable in tree: build.py and
+  extract.py consume out-of-tree snapshot inputs, so the
+  four-run byte-identity claim rests on the reports.
 - Name verdict: proves a weaker statement — lossless,
   order/duplication/time-independent, retraction-exact,
   platform-free by universal quantification fold of an

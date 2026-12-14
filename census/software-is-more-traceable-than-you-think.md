@@ -26,6 +26,24 @@ The repo's claim splits into an executed lane and a proven lane, and
 the README says plainly which is which.
 
 - Executed, not proven: the hypergraph establishment over the frozen witness store (2,509 witnesses, 8,482 recorded join edges in; 20,480 nodes, 9,356 hyperedges out; construction run four times with byte-identical output including a shuffled and a duplicated feed; 719 classes re-derived from the hypergraph alone, identical) and the grain map (1,526 accounting entries: 1,522 provable returns at symbol grain, 4 at derivation-step grain, none failing). These are verified by running Python over a snapshot; nothing in the Lean imports or touches the store. The README also concedes the store's records carry no timestamp field: exact time in this store is the batch and its step index.
+
+**This census re-verified the executed lane from the in-tree artifacts,
+independently of the README's claims:** (a) `sha256sum hypergraph/hypergraph.json`
+= `a847fb5465f743700f90b34b423444fa8441660b6854c53cd8f62aea58829ea5`, the
+exact content address the README claims, and the JSON holds 20,480 nodes and
+9,356 edges as claimed; (b) the node-kind histogram recomputed from
+hypergraph.json matches hypergraph/REPORT.md line for line (witness 2509,
+state 8555, join 8467, fact 180, class 719, procedure 16, batch 15, venue 10,
+project 9; total 20480); (c) the grain map recomputed from
+returns/results.json: `checked: 1526`, verdict histogram 1,522 `exact at symbol
+grain` and 4 `exact at step grain`, 0 failing, exactly as the README states;
+(d) the 4 step-grain entries are one class (`260b73ef…`, project idol, fact
+`execution: idol-prof battery`) — GRAINMAP.md's "one refinement site" claim
+confirmed in the data. What could NOT be re-executed: `build.py` and
+`extract.py` themselves — their inputs (witnesses.json, steps.json,
+accounting.json) are out-of-tree, so the four-run byte-identity claim and the
+grain-checking logic rest on the reports and the landed artifacts, not on
+reproducible in-tree evidence. That is the executed lane's standing gap.
 - Proven: the witness-stream level — order independence, duplication independence, time independence, retraction exactness, and what the fold does and does not lose, quantified over arbitrary node, event, and time types and an arbitrary lifting; plus the invoice and range-ledger examples as checked worked instances. All 43 named theorems are listed below.
 
 ## Theorem census — 43 theorems, zero lemmas, four files
@@ -131,7 +149,31 @@ zero.
 - **Cover exists**: `proof/check.sh` is the widened family gate — escape-token scan, compile with `-DwarningAsError=true`, retry loop over deferred imports, failure on any `sorryAx|error:|warning:` in the log, and an axiom-subset check. **Coverage caveat**: it runs from `proof/`, so its recursive scan and enforcement reach only the two `proof/` files. The two example files are covered by `examples/check.sh` (compiles `InvoiceTrace.lean` with warnings as errors) and `examples/range-ledger/check.sh` (compiles `BridgeRepair.lean` with warnings as errors, then applies `mutation.patch` and asserts the mutated file *fails* to compile — a must-fail control that lands in-tree). Collectively every one of the four Lean files is compiled by some warnings-as-errors gate at the pin; the escape scan and axiom-subset enforcement apply to `proof/` only (this census's own scan closes that gap for the examples, at the cost of not being in the gate).
 - **Result at the pin**: by the repo's committed receipts — `proof/CHECK.log`: version line `Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)`, then 16 `Traceability` axiom print-outs, then 12 `Controls` print-outs, then the two closing PASS lines; `examples/verification.txt` and `examples/range-ledger/verification.txt`: same version line, per-theorem axiom lines, and `Rejected control:` lines showing the must-fail controls fired.
 - **Receipt finding (minor)**: `examples/verification.txt` ends `Rejected control: omit the signature from an override trace (Lean exit 1).` — but the `examples/check.sh` at this head has no mutation step and no `mutation.patch` for the invoice example exists in tree (only range-ledger's does). That control line is un-reproducible from the tree as gated; either the control step or the receipt predates the current script.
-- **Independent re-run**: NOT EXECUTED. No Lean toolchain exists in the census environment and toolchain download is network-blocked, so this census could not re-run the gates itself; the verdict above is the repo's recorded evidence at the pin, not a fresh green. This stands against the family bar's independent re-check requirement and is carried as an open verification-lane item, consistent with the idol-semi precedent (gate recorded green, re-run blocked on the environment).
+- **Independent re-run: EXECUTED, GREEN.** This census installed Lean 4.19.0
+(the pinned toolchain, `leanprover/lean4:v4.19.0`, fetched from the upstream
+GitHub release) and re-ran the gates itself:
+  - `proof/check.sh`: exit 0, and the fresh log is byte-identical to the
+    committed `proof/CHECK.log` modulo the version line — the receipt is
+    honest at the pin, axiom print-outs included
+    (`Axioms printed: propext Quot.sound`).
+  - `examples/check.sh`: both example files compiled clean under
+    `-DwarningAsError=true` with their `#print axioms` lines reproduced. The
+    script exited 127 only because the census environment lacks the `patch`
+    binary for the range-ledger must-fail step — an environment gap, not a
+    repo defect; the control was then reproduced by hand (see next).
+  - Range-ledger mutation control, reproduced: applying `mutation.patch`
+    (middle bridge `bc` → `ac` in `three_suffice`) makes the file fail to
+    compile, exit 1, two `error:` lines — the wrong-middle-bridge decoder is
+    refuted by the kernel, the control fires as designed.
+  - `platform-audit.py`: re-run against the freshly checked modules,
+    `Hits: 0` / `Platform audit: PASS` reproduced.
+- **Gate-caveat findings, unchanged by the green re-run**: the widened gate's
+  escape scan and axiom-subset enforcement run from `proof/` and so cover only
+  the two proof files — the example files get compilation warnings-as-errors
+  but no token scan and no axiom-subset gate (this census's own scan covers
+  them, zero hits); the invoice receipt line in examples/verification.txt has
+  no in-tree gate step at this pin; and the examples gate depends on `patch`,
+  which is not a stated prerequisite of the script.
 
 ## Name-overclaim judgment
 
@@ -141,4 +183,4 @@ Judgment: **the theorems prove a weaker statement; the name's full claim is prov
 
 ## Ledger row
 
-pin 8f6a1280 · 4 Lean files (all read, none UNREAD) · 43 theorems (0 lemmas; 20 construction + 12 controls + 5 invoice + 6 bridge-repair) · hygiene 0 sorry / 0 custom axioms / 0 escapes (1 PREMISE: returns_head's `contributed`; environment-free scan 0 hits) · gate green on committed receipts covering all 4 files warnings-as-errors, but independent re-run NOT EXECUTED (no Lean toolchain available) and the examples gate lacks the escape scan/axiom check (1 minor un-reproducible receipt line) · name: weaker statement proven — fold of an arbitrary witness stream is lossless, order/duplication/time-independent, retraction-exact, platform-free by universal quantification; store-level grain map execution-verified not proven; real-execution lifting a stated, unformalized PREMISE.
+pin 8f6a1280 · 4 Lean files (all read, none UNREAD) · 43 theorems (0 lemmas; 20 construction + 12 controls + 5 invoice + 6 bridge-repair) · hygiene 0 sorry / 0 custom axioms / 0 escapes (1 PREMISE: returns_head's `contributed`; platform audit 0 hits) · gate GREEN under independent re-run at the pin (proof gate exit 0, fresh log byte-identical to committed receipt; examples compiled warnings-as-errors; must-fail mutation control reproduced; platform audit reproduced) with caveats: escape scan/axiom-subset gate cover proof/ only, examples gate needs `patch`, 1 un-reproducible receipt line · executed lane re-verified from in-tree artifacts (hypergraph sha256 and kind counts, grain-map 1522/4/0, single refinement site) but build.py/extract.py not re-executable — snapshot inputs out-of-tree · name: weaker statement proven — fold of an arbitrary witness stream is lossless, order/duplication/time-independent, retraction-exact, platform-free by universal quantification; store-level grain map execution-verified not proven; real-execution lifting a stated, unformalized PREMISE.
