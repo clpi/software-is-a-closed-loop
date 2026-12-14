@@ -11054,3 +11054,18 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 2bec91dc8a24cb0f01f6295014559c6cec243509, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-seventy-ninth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
+
+## Watch refresh — 2026-12-13, the five-hundred-eighty-first hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with six cancelled head reads re-read individually and answered and the eighty-one empty repos returning no head. Four repos had moved; three are proof repos and were read at their fresh heads, and the fourth carries no proof assistant source file at either head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every proof file in each moved proof repo is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: every moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head 4e7f6a998f2606157a644902769c4688f8ebde22, census pin 561cf395 standing, head moved past census pin — re-census owed. Proven: 114 declarations, unchanged — every standing proof assistant source and solver file at the same blob at both heads. Implemented and unrun by this watch: web assembly home reach and pack returns, compiler memory work, capability sweep workflows, a regenerated parser projection, and solver gate child caps, claimed-not-proven at this evidence level, speed against C unmeasured. Premise and absent sets, controls, and gate stand as recorded in its annex, widened by a firsthand run of the new work still absent.
+- software-redundant-compute-expands — fresh head 0167bdc790c4b1840c3b3b80ca9a43389d200171, census pin 1ea28648 standing, head moved past census pin — re-census owed. Proven: 785 declarations whole tree and 479 in the proof folder, unchanged — every one of the seventy-seven Lean files stands at the same blob at both heads. The two commits between them change one test file so both goal transformation cases need the conjecture and must use the definition rule; implemented and unrun by this watch. Premises stand as the earlier rows record — the yield premise, the mirror fidelity premise, and the generalization recursion premise; absent set, controls, and gate stand as recorded, and this watch ran no gate of its own.
+- software-is-a-closed-loop — fresh head 3550dd598ea838af63bc6fe87b3147d1ac534ed8, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the five-hundred-eightieth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
