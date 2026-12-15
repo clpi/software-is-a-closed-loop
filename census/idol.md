@@ -817,3 +817,232 @@ benchmarks/solver/ideal/compare/corpus/sum8_degree2_false.smt2 | logic QF_NIA | 
 benchmarks/solver/ideal/compare/corpus/transitivity.smt2 | logic QF_NIA | constants 3 | assertions 3 | check lines 1
 tools/release/octet-mul.smt | logic None | constants 2 | assertions 4 | check lines 1
 ```
+
+## Watch delta — 2026-12-14, the six-hundred-sixth hourly re-synthesis watch
+
+The watch re-read this repo's live head at 29af5839c12d836414033ea2e25d3a133c91dfca in the full enumeration, read the compare between the last recorded head 1866b9888f8ff88b942ed374ae9269013f68adb1 and the fresh head, and read the whole tree at both heads (9,224 entries and 7,591 files at the last recorded head, 9,226 entries and 7,593 files at the fresh head, neither truncated). The movement is six commits, four beside their two merges as pull requests 2720 and 2721, over twenty files, two added and eighteen changed with none removed and no proof assistant file among them. The commit records describe a rebuilt native driver with measured compiler bounds, a performance verifier run as an ordinary Idol expression, native release qualification from the tracked seed, and an outside probe with pinned draft workflow actions; the files span workflow records, a bootstrap driver, a release process record, gate scripts and sources, native backend and self hosting sources, and a release qualification source. This watch ran no code, script, binary, or gate from that movement, so that work is claimed-not-proven here and speed against C is unmeasured.
+
+This watch then did the theorem level census of the proof assistant content at the fresh head from the file contents themselves, rather than carrying a count forward. It fetched all ninety-three files found by the named check and parsed them with comments and strings blanked, namespaces and standing variable lines tracked, and each declaration split into its binder groups and its type. The result is one hundred twenty-six Lean theorem declarations outside the proof data fixtures, in thirteen files, beside twenty unnamed examples, with no lemma, no custom axiom declaration, and no unfinished proof token in any Lean file, and every theorem carrying a proof body. The three proof data fixture theorems remain test data counted in no proven count, and no declaration was lost or gained in this window. Of the one hundred twenty-six, one hundred six carry binder groups, three hundred sixty-six binder groups in all (two hundred thirty-seven explicit, one hundred twenty-one implicit, eight instance), twelve types lead with a negation, twenty-one carry an exactness equivalence, and eleven carry an existence claim. Thirty-four axiom print lines stand in the files and every one resolves to a theorem censused below; no checker was run, so the printed axiom values and the gate state remain unknown, and the declarations stand as complete Lean source at that strength, never as a run this watch performed.
+
+The parser was checked two ways. An independent raw line scan, sharing no code with the parser, found the same theorem name list in every file. Planted controls on a real file behaved as required: a theorem in a line comment, in a block comment, and in a string changed nothing, a real added theorem raised the count by one, a real unfinished proof token was flagged, and demoting a theorem lowered the count by one.
+
+The solver content is seventy-five files, each with one check line, one hundred assertions and two hundred twenty-five declared constants in all, seventy-four stating the same quantifier free nonlinear integer logic and one release file stating no logic; these are cases for a harness, not theorems, and enter no proven count. The Agda and Coq fixture files each carry the same three sample results as the Lean fixture, identity, composition, and a twenty step chain, and remain test data. The native derivations and executed evidence trees are, by this annex's founding scope, witnessed executions rather than theorems and are not counted here. On this census the census pin for the proof assistant content moves to the fresh head 29af5839c12d836414033ea2e25d3a133c91dfca.
+
+Declaration evidence, one line per theorem, with its standing variables, binder groups, and type exactly as parsed:
+
+```text
+benchmarks/solver/incidence/history.lean:12 Idol.History.column_ready | variables in scope: (none) | binders: (seen : A → Bool) (e : Edge A) | type: outstanding seen e = 0 ↔ ∀ a ∈ e.premises, seen a = true
+benchmarks/solver/incidence/history.lean:26 Idol.History.replay_exact | variables in scope: (none) | binders: {A : Type} {seeds : List A} {rules : List (Edge A)} {s : List A} (h : Replay seeds rules s) (closed : ∀ e ∈ rules, (∀ p ∈ e.premises, p ∈ s) → e.head ∈ s) (a : A) | type: a ∈ s ↔ Derived seeds rules a
+benchmarks/solver/incidence/history.lean:56 Idol.History.split | variables in scope: {S E : Type} | binders: (step : Step S E) (p q : List E) (t : Nat) (s z : S) | type: Runs step t s (p ++ q) z ↔ ∃ u, Runs step t s p u ∧ Runs step (t+p.length) u q z
+benchmarks/solver/incidence/history.lean:75 Idol.History.viable_realized | variables in scope: {S E : Type} | binders: (step : Step S E) (s z u : S) (i j : Nat) (h : Viable step s z i j u) | type: ∃ p q : List E, p.length = i ∧ q.length = j ∧ Runs step 0 s p u ∧ Runs step 0 s (p ++ q) z
+benchmarks/solver/incidence/history.lean:82 Idol.History.tight_interval | variables in scope: {S E : Type} | binders: (possible : S → Prop) (score : S → Int) (lo hi : S) (hlo : possible lo) (hhi : possible hi) (bounds : ∀ s, possible s → score lo ≤ score s ∧ score s ≤ score hi) | type: ∀ l h : Int, (∀ s, possible s → l ≤ score s ∧ score s ≤ h) ↔ l ≤ score lo ∧ score hi ≤ h
+benchmarks/solver/incidence/history.lean:93 Idol.History.ambiguous_observation | variables in scope: {S E : Type} | binders: {W O V : Type} (observe : W → O) (value : W → V) (a b : W) (same : observe a = observe b) (different : value a ≠ value b) | type: ¬ ∃ recover : O → V, ∀ w, recover (observe w) = value w
+benchmarks/solver/incidence/history.lean:103 Idol.History.independent_execution | variables in scope: {S E : Type} | binders: {A : Type} (events seen : List A) | type: Fresh seen events ↔ events.Nodup ∧ ∀ a ∈ events, a ∉ seen
+benchmarks/solver/incidence/history.lean:125 Idol.History.interchangeable_order | variables in scope: {S E : Type} | binders: {A : Type} (events order seen : List A) (p : events.Perm order) (valid : Fresh seen events) | type: Fresh seen order
+benchmarks/solver/incidence/history.lean:131 Idol.History.indistinguishable_cost_vector | variables in scope: {S E : Type} | binders: {C Axis : Type} (cost : C → Axis → Nat) (a b : C) (same : ∀ i, cost a i = cost b i) | type: ¬ ∃ i, cost a i < cost b i
+benchmarks/solver/incidence/history.lean:136 Idol.History.equal_costs_exclude_strict | variables in scope: {S E : Type} | binders: {C : Type} (cost : C → Nat) (a b : C) (same : cost a = cost b) | type: ¬ cost a < cost b
+lib/lean/chu/Chu.lean:71 ChuKernel.refines_refl | variables in scope: (none) | binders: {Q : Type} [Quantale Q] {O : Type} {a : O × Q} | type: Refines a a
+lib/lean/chu/Chu.lean:74 ChuKernel.refines_trans | variables in scope: (none) | binders: {Q : Type} [Quantale Q] {O : Type} {a b c : O × Q} | type: Refines a b → Refines b c → Refines a c
+lib/lean/chu/Chu.lean:120 ChuKernel.eta_inj | variables in scope: (none) | binders: {A : Type} {x y : A} (h : (eta (packedIface A)).fwd x = (eta (packedIface A)).fwd y) | type: x = y
+lib/lean/chu/Chu.lean:128 ChuKernel.canonical_put_get | variables in scope: (none) | binders: {A : Type} {φ : Church A} (h : Canonical φ) | type: (eta (packedIface A)).fwd ((φ id).1) = φ
+lib/lean/chu/Chu.lean:144 ChuKernel.erasure | variables in scope: (none) | binders: {A W : Type} (x : Witnessed A W) (w1 w2 : W) (k : A → A) | type: (erasedIface A W).pair ⟨x.content, w1⟩ k = (erasedIface A W).pair ⟨x.content, w2⟩ k
+lib/lean/chu/Chu.lean:155 ChuKernel.cannot_materialize | variables in scope: (none) | binders: (none) | type: ¬ ∃ m : ChuHom (erasedIface Nat Bool) (packedIface Nat), m.fwd = Witnessed.content ∧ m.bwd = id
+lib/lean/chu/Chu.lean:177 ChuKernel.pure_cannot_separate | variables in scope: (none) | binders: (k : Stream → Nat) (hk : IsPure k) | type: k (fun _ => 5) = k (fun n => if n = 0 then 5 else 6)
+lib/lean/chu/Chu.lean:182 ChuKernel.io_separates | variables in scope: (none) | binders: (none) | type: ioContext (fun _ => 5) ≠ ioContext (fun n => if n = 0 then 5 else 6)
+lib/lean/chu/Chu.lean:193 ChuKernel.obs_refl | variables in scope: (none) | binders: {Q O : Type} [Quantale Q] {X : Chu Q O} (x : X.plus) | type: ObsEq X x x
+lib/lean/chu/Chu.lean:196 ChuKernel.obs_symm | variables in scope: (none) | binders: {Q O : Type} [Quantale Q] {X : Chu Q O} {x y : X.plus} (h : ObsEq X x y) | type: ObsEq X y x
+lib/lean/chu/Chu.lean:199 ChuKernel.obs_trans | variables in scope: (none) | binders: {Q O : Type} [Quantale Q] {X : Chu Q O} {x y z : X.plus} (h : ObsEq X x y) (g : ObsEq X y z) | type: ObsEq X x z
+lib/lean/chu/Chu.lean:203 ChuKernel.obs_transport | variables in scope: (none) | binders: {Q O : Type} [Quantale Q] {X Y : Chu Q O} (f : ChuHom X Y) {x y : X.plus} (h : ObsEq X x y) | type: ObsEq Y (f.fwd x) (f.fwd y)
+lib/lean/chu/Chu.lean:209 ChuKernel.obs_comp | variables in scope: (none) | binders: {Q O : Type} [Quantale Q] {X Y Z : Chu Q O} (f : ChuHom X Y) (g : ChuHom Y Z) {x y : X.plus} (h : ObsEq X x y) | type: ObsEq Z ((chuComp f g).fwd x) ((chuComp f g).fwd y)
+lib/lean/chu/Chu.lean:227 ChuKernel.Boundary.compose_assoc | variables in scope: (none) | binders: {A B C D : Type} (f : A → B) (g : B → C) (h : C → D) | type: compose (compose f g) h = compose f (compose g h)
+lib/lean/chu/Chu.lean:230 ChuKernel.Boundary.compose_identity | variables in scope: (none) | binders: {A B : Type} (f : A → B) | type: compose id f = f ∧ compose f id = f
+lib/lean/chu/Chu.lean:233 ChuKernel.Boundary.parallel_compose | variables in scope: (none) | binders: {A B C D E F : Type} (f : A → B) (g : B → C) (h : D → E) (k : E → F) | type: compose (parallel f h) (parallel g k) = parallel (compose f g) (compose h k)
+lib/lean/chu/Chu.lean:238 ChuKernel.Boundary.compose_congr | variables in scope: (none) | binders: {A B C D : Type} (before : A → B) (after : C → D) {f g : B → C} (h : ∀ x, f x = g x) | type: ∀ x, compose (compose before f) after x = compose (compose before g) after x
+lib/lean/chu/Chu.lean:245 ChuKernel.Boundary.parallel_congr | variables in scope: (none) | binders: {A B C D : Type} {f g : A → B} {h k : C → D} (left : ∀ x, f x = g x) (right : ∀ x, h x = k x) | type: ∀ x, parallel f h x = parallel g k x
+lib/lean/chu/Chu.lean:257 ChuKernel.Boundary.fold_append | variables in scope: (none) | binders: {A S : Type} (step : A → S → S) (left right : List A) (state : S) | type: fold step (left ++ right) state = fold step right (fold step left state)
+lib/lean/chu/Chu.lean:271 ChuKernel.Boundary.split_flatten | variables in scope: (none) | binders: {A : Type} (widths : List Nat) (word : List A) | type: (split widths word).flatten = word
+lib/lean/chu/Chu.lean:278 ChuKernel.Boundary.split_zero | variables in scope: (none) | binders: {A : Type} (widths : List Nat) (word : List A) | type: split (0 :: widths) word = [] :: split widths word
+lib/lean/chu/Chu.lean:282 ChuKernel.Boundary.fold_chunks | variables in scope: (none) | binders: {A S : Type} (step : A → S → S) (chunks : List (List A)) (state : S) | type: fold (fold step) chunks state = fold step chunks.flatten state
+lib/lean/chu/Chu.lean:292 ChuKernel.Boundary.fold_split | variables in scope: (none) | binders: {A S : Type} (step : A → S → S) (widths : List Nat) (word : List A) (state : S) | type: fold (fold step) (split widths word) state = fold step word state
+lib/lean/chu/Chu.lean:313 ChuKernel.Boundary.Plan.denotation | variables in scope: (none) | binders: {A S : Type} (step : A → S → S) (plan : Plan A) (state : S) | type: plan.eval step state = fold step plan.word state
+lib/lean/chu/Chu.lean:323 ChuKernel.Boundary.Plan.order | variables in scope: (none) | binders: {A S : Type} (step : A → S → S) {left right : Plan A} (h : left.word = right.word) (state : S) | type: left.eval step state = right.eval step state
+lib/lean/chu/Chu.lean:328 ChuKernel.Boundary.Plan.reassociate | variables in scope: (none) | binders: {A S : Type} (step : A → S → S) (a b c : Plan A) (state : S) | type: (Plan.join (Plan.join a b) c).eval step state = (Plan.join a (Plan.join b c)).eval step state
+lib/lean/chu/Chu.lean:385 ChuKernel.Boundary.Summary.fold | variables in scope: (none) | binders: {A S O K : Type} {step : A → S → S} {observe : S → O} (summary : Summary step observe K) (word : List A) (state : S) | type: summary.key (Boundary.fold step word state) = Boundary.fold summary.next word (summary.key state)
+lib/lean/chu/Chu.lean:396 ChuKernel.Boundary.Summary.continuation | variables in scope: (none) | binders: {A S O K : Type} {step : A → S → S} {observe : S → O} (summary : Summary step observe K) {left right : S} (same : summary.key left = summary.key right) (word : List A) | type: observe (Boundary.fold step word left) = observe (Boundary.fold step word right)
+lib/lean/chu/Chu.lean:408 ChuKernel.Boundary.Summary.replacement | variables in scope: (none) | binders: {A S O K : Type} {step : A → S → S} {observe : S → O} (summary : Summary step observe K) (old new : S → S) (same : ∀ state, summary.key (old state) = summary.key (new state)) (before after : List A) (state : S) | type: observe (Boundary.fold step after (old (Boundary.fold step before state))) = observe (Boundary.fold step after (new (Boundary.fold step before state)))
+lib/lean/chu/Chu.lean:426 ChuKernel.Boundary.projected_continuation | variables in scope: (none) | binders: (word : List Nat) (value : Nat) | type: (Boundary.fold (fun atom (state : Nat × Bool) => (state.1 + atom, !state.2)) word (value, false)).1 = (Boundary.fold (fun atom (state : Nat × Bool) => (state.1 + atom, !state.2)) word (value, true)).1
+lib/lean/chu/Chu.lean:434 ChuKernel.Boundary.current_output_insufficient | variables in scope: (none) | binders: (none) | type: (false, false).1 = (false, true).1 ∧ (fun state : Bool × Bool => state.2) (false, false) ≠ (fun state : Bool × Bool => state.2) (false, true)
+lib/lean/chu/Chu.lean:443 ChuKernel.Boundary.order_matters | variables in scope: (none) | binders: (none) | type: compose reset toggle false ≠ compose toggle reset false
+lib/lean/chu/Chu.lean:446 ChuKernel.Boundary.empty_chunks | variables in scope: (none) | binders: (none) | type: split [0, 2, 0] ([1, 2, 3] : List Nat) = [[], [1, 2], [], [3]]
+lib/lean/chu/Chu.lean:455 ChuKernel.Boundary.support_compose | variables in scope: (none) | binders: {P : Type} {active : P → Prop} {left right : List P} (a : Supported active left) (b : Supported active right) | type: Supported active (left ++ right)
+lib/lean/chu/Chu.lean:463 ChuKernel.Boundary.support_withdrawn | variables in scope: (none) | binders: {P : Type} {active : P → Prop} {support : List P} {premise : P} (member : premise ∈ support) (gone : ¬ active premise) | type: ¬ Supported active support
+lib/lean/chu/Chu.lean:467 ChuKernel.Boundary.support_unrelated | variables in scope: (none) | binders: {P : Type} {active : P → Prop} {support : List P} {premise : P} (evidence : Supported active support) (absent : premise ∉ support) | type: Supported (fun p => active p ∧ p ≠ premise) support
+lib/lean/compilers-lose-info/Basic.lean:47 CompilersLoseInfo.le_refl | variables in scope: (none) | binders: {A : Type} (g : Hypergraph A) | type: Le g g
+lib/lean/compilers-lose-info/Basic.lean:50 CompilersLoseInfo.le_trans | variables in scope: (none) | binders: {A : Type} {g₁ g₂ g₃ : Hypergraph A} | type: Le g₁ g₂ → Le g₂ g₃ → Le g₁ g₃
+lib/lean/compilers-lose-info/Basic.lean:54 CompilersLoseInfo.le_merge_left | variables in scope: (none) | binders: {A : Type} (g₁ g₂ : Hypergraph A) | type: Le g₁ (merge g₁ g₂)
+lib/lean/compilers-lose-info/Basic.lean:57 CompilersLoseInfo.le_merge_right | variables in scope: (none) | binders: {A : Type} (g₁ g₂ : Hypergraph A) | type: Le g₂ (merge g₁ g₂)
+lib/lean/compilers-lose-info/Basic.lean:60 CompilersLoseInfo.merge_least | variables in scope: (none) | binders: {A : Type} {g₁ g₂ g : Hypergraph A} | type: Le g₁ g → Le g₂ g → Le (merge g₁ g₂) g
+lib/lean/compilers-lose-info/Completeness.lean:7 CompilersLoseInfo.carry_eq_iff_qual_eq | variables in scope: {A : Type} | binders: (g₁ g₂ : Hypergraph A) | type: carry g₁ = carry g₂ ↔ qual g₁ = qual g₂
+lib/lean/compilers-lose-info/Completeness.lean:23 CompilersLoseInfo.carry_eq_iff_agree | variables in scope: {A : Type} | binders: (g₁ g₂ : Hypergraph A) | type: carry g₁ = carry g₂ ↔ Agree g₁ g₂
+lib/lean/compilers-lose-info/Implications.lean:9 CompilersLoseInfo.no_recovery_of_factor | variables in scope: {A : Type} | binders: {S T U Q : Type} {f : S → U} {q : S → Q} {c : S → T} (hfac : ∃ g : U → T, ∀ s, c s = g (f s)) (hnr : ¬ Recoverable f q) | type: ¬ Recoverable c q
+lib/lean/compilers-lose-info/Implications.lean:19 CompilersLoseInfo.foreign_no_recovery | variables in scope: {A : Type} | binders: {c : Hypergraph Node → Artifact Node} (hfac : ∃ g : (Node → Prop) → Artifact Node, ∀ s, c s = g (forget s)) | type: ¬ Recoverable c (qual (A := Node))
+lib/lean/compilers-lose-info/Implications.lean:25 CompilersLoseInfo.certification_from_artifact | variables in scope: {A : Type} | binders: (none) | type: Recoverable (carry (A := A)) (qual (A := A))
+lib/lean/compilers-lose-info/Implications.lean:29 CompilersLoseInfo.cone_from_artifact | variables in scope: {A : Type} | binders: (g : Hypergraph A) (b : A) | type: coneOf (carry g) b = cone g b
+lib/lean/compilers-lose-info/Loss.lean:5 CompilersLoseInfo.no_recovery_of_loss | variables in scope: (none) | binders: {S T Q : Type} {c : S → T} {q : S → Q} {s₁ s₂ : S} (himg : c s₁ = c s₂) (hqual : q s₁ ≠ q s₂) | type: ¬ Recoverable c q
+lib/lean/compilers-lose-info/Loss.lean:24 CompilersLoseInfo.linked_edge | variables in scope: (none) | binders: (none) | type: linked.edges [Node.base] Node.top
+lib/lean/compilers-lose-info/Loss.lean:26 CompilersLoseInfo.derives_direct | variables in scope: (none) | binders: (a : Node) | type: Derives direct a
+lib/lean/compilers-lose-info/Loss.lean:29 CompilersLoseInfo.derives_linked_base | variables in scope: (none) | binders: (none) | type: Derives linked Node.base
+lib/lean/compilers-lose-info/Loss.lean:32 CompilersLoseInfo.derives_linked_top | variables in scope: (none) | binders: (none) | type: Derives linked Node.top
+lib/lean/compilers-lose-info/Loss.lean:37 CompilersLoseInfo.derives_linked | variables in scope: (none) | binders: (a : Node) | type: Derives linked a
+lib/lean/compilers-lose-info/Loss.lean:42 CompilersLoseInfo.forget_direct_eq_linked | variables in scope: (none) | binders: (none) | type: forget direct = forget linked
+lib/lean/compilers-lose-info/Loss.lean:49 CompilersLoseInfo.reaches_linked_base_top | variables in scope: (none) | binders: (none) | type: Reaches linked Node.base Node.top
+lib/lean/compilers-lose-info/Loss.lean:52 CompilersLoseInfo.reaches_direct_eq | variables in scope: (none) | binders: {a b : Node} (h : Reaches direct a b) | type: a = b
+lib/lean/compilers-lose-info/Loss.lean:58 CompilersLoseInfo.qual_direct_ne_linked | variables in scope: (none) | binders: (none) | type: qual direct ≠ qual linked
+lib/lean/compilers-lose-info/Loss.lean:70 CompilersLoseInfo.forget_not_injective_on_quotient | variables in scope: (none) | binders: (none) | type: ∃ g₁ g₂ : Hypergraph Node, ¬ Agree g₁ g₂ ∧ forget g₁ = forget g₂
+lib/lean/compilers-lose-info/Loss.lean:74 CompilersLoseInfo.forget_no_recovery | variables in scope: (none) | binders: (none) | type: ¬ Recoverable (forget (A := Node)) (qual (A := Node))
+lib/lean/compilers-lose-info/Preservation.lean:7 CompilersLoseInfo.carry_recovers | variables in scope: {A : Type} | binders: (g : Hypergraph A) | type: recover (carry g) = qual g
+lib/lean/compilers-lose-info/Preservation.lean:9 CompilersLoseInfo.carry_recoverable | variables in scope: {A : Type} | binders: (none) | type: Recoverable (carry (A := A)) (qual (A := A))
+lib/lean/compilers-lose-info/Preservation.lean:14 CompilersLoseInfo.cone_exact | variables in scope: {A : Type} | binders: (g : Hypergraph A) (b : A) | type: coneOf (carry g) b = cone g b
+lib/lean/compilers-lose-info/Preservation.lean:17 CompilersLoseInfo.derives_merge_left | variables in scope: {A : Type} | binders: {g₁ g₂ : Hypergraph A} {a : A} (h : Derives g₁ a) | type: Derives (merge g₁ g₂) a
+lib/lean/compilers-lose-info/Preservation.lean:23 CompilersLoseInfo.derives_merge_right | variables in scope: {A : Type} | binders: {g₁ g₂ : Hypergraph A} {a : A} (h : Derives g₂ a) | type: Derives (merge g₁ g₂) a
+lib/lean/compilers-lose-info/Preservation.lean:29 CompilersLoseInfo.reaches_merge_left | variables in scope: {A : Type} | binders: {g₁ g₂ : Hypergraph A} {a b : A} (h : Reaches g₁ a b) | type: Reaches (merge g₁ g₂) a b
+lib/lean/compilers-lose-info/Preservation.lean:36 CompilersLoseInfo.reaches_merge_right | variables in scope: {A : Type} | binders: {g₁ g₂ : Hypergraph A} {a b : A} (h : Reaches g₂ a b) | type: Reaches (merge g₁ g₂) a b
+lib/lean/compilers-lose-info/Preservation.lean:43 CompilersLoseInfo.merge_edges | variables in scope: {A : Type} | binders: {g₁ g₂ : Hypergraph A} {ps : List A} {b : A} | type: (merge g₁ g₂).edges ps b ↔ g₁.edges ps b ∨ g₂.edges ps b
+lib/lean/compilers-lose-info/Preservation.lean:51 CompilersLoseInfo.reaches_merge | variables in scope: {A : Type} | binders: {g₁ g₂ : Hypergraph A} {a b : A} | type: Reaches (merge g₁ g₂) a b ↔ RelJoin (Reaches g₁) (Reaches g₂) a b
+lib/lean/compilers-lose-info/Preservation.lean:70 CompilersLoseInfo.topology_join_commutes | variables in scope: {A : Type} | binders: (g₁ g₂ : Hypergraph A) | type: (carry (merge g₁ g₂)).topology = RelJoin (carry g₁).topology (carry g₂).topology
+lib/lean/fuzzing/Certificate.lean:17 Fuzzing.certify_exact | variables in scope: (none) | binders: (a b : FinitePlan n) | type: certify a b = true ↔ a.contract = b.contract ∧ Dominates a.summary b.summary ∧ a.cost < b.cost
+lib/lean/fuzzing/Certificate.lean:26 Fuzzing.certified_strict | variables in scope: (none) | binders: (a b : FinitePlan n) (h : certify a b = true) | type: StrictlyDominates a.summary b.summary
+lib/lean/fuzzing/Fuzzing.lean:20 Fuzzing.dominates_trans | variables in scope: (none) | binders: {a b c : Summary G} (h : Dominates a b) (k : Dominates b c) | type: Dominates a c
+lib/lean/fuzzing/Fuzzing.lean:24 Fuzzing.preserves_admissibility | variables in scope: (none) | binders: {a b : Summary G} (h : Dominates a b) (ok : Admissible budget required b) | type: Admissible budget required a
+lib/lean/fuzzing/Fuzzing.lean:28 Fuzzing.replacement | variables in scope: (none) | binders: {a b c : Summary G} (h : Dominates a b) | type: Dominates (join a c) (join b c)
+lib/lean/fuzzing/Fuzzing.lean:35 Fuzzing.strict_cost_replacement | variables in scope: (none) | binders: {a b c : Summary G} (h : Dominates a b) (hc : a.cost < b.cost) | type: StrictlyDominates (join a c) (join b c)
+lib/lean/fuzzing/Fuzzing.lean:39 Fuzzing.redundant_replay | variables in scope: (none) | binders: (a replay : Summary G) (cert : ∀ g, replay.covers g → a.covers g) (positive : 0 < replay.cost) | type: StrictlyDominates a (join a replay)
+lib/lean/fuzzing/Fuzzing.lean:50 Fuzzing.campaign_lift | variables in scope: (none) | binders: (a b : Seed → Summary G) (h : ∀ seed, Dominates (a seed) (b seed)) (seeds : List Seed) | type: Dominates (campaign a seeds) (campaign b seeds)
+lib/lean/fuzzing/Fuzzing.lean:61 Fuzzing.duplicate_seed | variables in scope: (none) | binders: (run : Seed → Summary G) (s : Seed) (positive : 0 < (run s).cost) | type: StrictlyDominates (run s) (join (run s) (run s))
+lib/lean/fuzzing/Fuzzing.lean:74 Fuzzing.comparable_iff | variables in scope: (none) | binders: (a b : Contract) | type: Comparable a b = true ↔ a = b
+lib/lean/fuzzing/Tests.lean:8 Fuzzing.Tests.saved_three | variables in scope: (none) | binders: (none) | type: StrictlyDominates one expensive
+lib/lean/fuzzing/Tests.lean:52 Fuzzing.Tests.adaptive_all_worlds | variables in scope: (none) | binders: (none) | type: ∀ world : Fin 3, adaptiveFound world = true
+lib/lean/fuzzing/Tests.lean:54 Fuzzing.Tests.fixed_two_misses | variables in scope: (none) | binders: (none) | type: ∀ a b : Fin 4, ∃ world : Fin 3, fixedFound world a b = false
+lib/lean/fuzzing/Tests.lean:68 Fuzzing.Tests.known_target_dominates | variables in scope: (none) | binders: (world : Fin 3) | type: StrictlyDominates (knownTargetSummary world) (adaptiveSummary world)
+lib/lean/fuzzing/Tests.lean:73 Fuzzing.Tests.fresh_sample_not_redundant | variables in scope: (none) | binders: (none) | type: ¬ Dominates (sample 0) (join (sample 0) (sample 1))
+src/polyglot/Frontier.lean:26 ElaborationFrontier.lift_dominance | variables in scope: {Axis Candidate : Type} | binders: (axes : List Axis) {x a b y : Axis → Nat} (hx : ∀ i ∈ axes, x i ≤ a i) (h : Dominates axes a b) (hy : ∀ i ∈ axes, b i ≤ y i) | type: Dominates axes x y
+src/polyglot/Frontier.lean:33 ElaborationFrontier.certain_exact | variables in scope: {Axis Candidate : Type} | binders: (axes : List Axis) (x y : Axis → Bound) | type: Certain axes x y ↔ ∀ a b, Realizes axes x a → Realizes axes y b → Dominates axes a b
+src/polyglot/Frontier.lean:42 ElaborationFrontier.possible_exact | variables in scope: {Axis Candidate : Type} | binders: (axes : List Axis) (x y : Axis → Bound) | type: Possible axes x y ↔ ∃ a b, Realizes axes x a ∧ Realizes axes y b ∧ Dominates axes a b
+src/polyglot/Frontier.lean:51 ElaborationFrontier.compose_axes | variables in scope: {Axis Candidate : Type} | binders: (left right : List Axis) (x y : Axis → Nat) | type: Dominates (left ++ right) x y ↔ ((∀ i ∈ left, x i ≤ y i) ∧ (∀ i ∈ right, x i ≤ y i)) ∧ ((∃ i ∈ left, x i < y i) ∨ (∃ i ∈ right, x i < y i))
+src/polyglot/Frontier.lean:57 ElaborationFrontier.certified_sound | variables in scope: {Axis Candidate : Type} | binders: (catalogue : List Candidate) (axes : List Axis) (bounds : Candidate → Axis → Bound) (cost : Candidate → Axis → Nat) (eligible : Candidate → Prop) (x : Candidate) (member : x ∈ catalogue) (qualified : eligible x) (cover : ∀ y ∈ catalogue, Realizes axes (bounds y) (cost y)) (certificate : ∀ y ∈ catalogue, y ≠ x → eligible y → ¬ Possible axes (bounds y) (bounds x)) | type: x ∈ catalogue ∧ eligible x ∧ ∀ y ∈ catalogue, eligible y → ¬ Dominates axes (cost y) (cost x)
+src/polyglot/Frontier.lean:75 ElaborationFrontier.closure_least | variables in scope: {Axis Candidate : Type} | binders: {O : Type} (requires : O → O → Prop) (demand accepted : O → Prop) (seeds : ∀ x, demand x → accepted x) (closed : ∀ x y, accepted x → requires x y → accepted y) | type: ∀ x, Needed requires demand x → accepted x
+src/polyglot/Frontier.lean:84 ElaborationFrontier.closure_union | variables in scope: {Axis Candidate : Type} | binders: {O : Type} (requires : O → O → Prop) (a b : O → Prop) (x : O) | type: Needed requires (fun y => a y ∨ b y) x ↔ Needed requires a x ∨ Needed requires b x
+tools/release/Retention.lean:15 Idol.Release.roundTrip | variables in scope: (none) | binders: (xs : List Octet) | type: serve xs.length (pack xs) = xs
+tools/release/Retention.lean:30 Idol.Release.extent | variables in scope: (none) | binders: (xs : List Octet) | type: pack xs < 256 ^ xs.length
+tools/release/Retention.lean:38 Idol.Release.servedLength | variables in scope: (none) | binders: (n k : Nat) | type: (serve n k).length = n
+tools/release/Retention.lean:43 Idol.Release.allCodes | variables in scope: (none) | binders: (n k : Nat) (bound : k < 256 ^ n) | type: pack (serve n k) = k
+tools/release/Retention.lean:55 Idol.Release.distinguish | variables in scope: (none) | binders: (xs ys : List Octet) | type: retain xs = retain ys ↔ xs = ys
+tools/release/Retention.lean:63 Idol.Release.observe | variables in scope: (none) | binders: {Answer : Type} (f : List Octet → Answer) (xs : List Octet) | type: f (serve (retain xs).1 (retain xs).2) = f xs
+tools/release/Retention.lean:67 Idol.Release.composed | variables in scope: (none) | binders: {A B C : Type} (encode : A → B) (decode : B → A) (send : B → C) (read : C → B) (first : ∀ x, decode (encode x) = x) (second : ∀ y, read (send y) = y) (x : A) | type: decode (read (send (encode x))) = x
+tools/release/Retention.lean:72 Idol.Release.collisionLosesObservation | variables in scope: (none) | binders: {A B : Type} (encode : A → B) (x y : A) (distinct : x ≠ y) (collision : encode x = encode y) | type: ¬ ∃ test : B → Prop, ∀ a, test (encode a) ↔ a = x
+tools/release/Retention.lean:80 Idol.Release.capacity | variables in scope: (none) | binders: {n m : Nat} (f : Fin n → Fin m) (inj : ∀ a b, f a = f b → a = b) | type: n ≤ m
+tools/release/Retention.lean:117 Idol.Release.minimumCodes | variables in scope: (none) | binders: (n m : Nat) (encode : List Octet → Fin m) (decode : Fin m → List Octet) (exactRead : ∀ xs, xs.length = n → decode (encode xs) = xs) | type: 256 ^ n ≤ m
+tools/release/Retention.lean:132 Idol.Release.compactRead | variables in scope: (none) | binders: (header xs trailer : List Octet) | type: unframe header.length trailer.length (header ++ xs ++ trailer) = xs
+tools/release/Retention.lean:141 Idol.Release.compactExtent | variables in scope: (none) | binders: (header xs trailer : List Octet) (h : header.length = 15) (t : trailer.length = 32) | type: (header ++ xs ++ trailer).length = xs.length + 47
+tools/release/Retention.lean:154 Idol.Release.rowBound | variables in scope: (none) | binders: (chunks : List (Nat × Nat)) | type: 2 * octets chunks ≤ explicitRows chunks
+tools/release/Retention.lean:162 Idol.Release.compactSmaller | variables in scope: (none) | binders: (chunks : List (Nat × Nat)) | type: octets chunks + 47 < 15 + explicitRows chunks + 64
+tools/release/Retention.lean:173 Idol.Release.readDigits | variables in scope: (none) | binders: (b : Octet) | type: byte (digits b) = b
+tools/release/Retention.lean:178 Idol.Release.writeDigits | variables in scope: (none) | binders: (p : Fin 16 × Fin 16) | type: digits (byte p) = p
+tools/release/Retention.lean:187 Idol.Release.highNibble | variables in scope: (none) | binders: (x y : BitVec 8) (hx : x < 16) (hy : y < 16) (eq : x * 16 = y * 16) | type: x = y
+tools/release/Retention.lean:197 Idol.Release.widerCollision | variables in scope: (none) | binders: (none) | type: (0 : BitVec 8) ≠ 16 ∧ (0 : BitVec 8) * 16 = 16 * 16
+tools/release/Retention.lean:199 Idol.Release.noTotalDecider | variables in scope: (none) | binders: {Code : Type} (halts : Code → Code → Prop) (computable : (Code → Code → Bool) → Prop) (diagonal : ∀ d, computable d → ∃ c, halts c c ↔ d c c = false) | type: ¬ ∃ d, computable d ∧ ∀ x y, halts x y ↔ d x y = true
+tools/release/Retention.lean:213 Idol.Release.leastClosure | variables in scope: (none) | binders: {A : Type} {seed : A → Prop} {rule : A → List A → Prop} (closed : A → Prop) (seeds : ∀ a, seed a → closed a) (steps : ∀ a ps, rule a ps → ps ≠ [] → (∀ p ∈ ps, closed p) → closed a) {a : A} (h : Grounded seed rule a) | type: closed a
+tools/release/qualification.lean:16 Idol.Release.Qualification.grounding | variables in scope: (none) | binders: {A : Type} (rs : List (Coloring.Rule A)) (seed : A → Bool) (nonempty : ∀ r ∈ rs, r.premises ≠ []) (a : A) | type: Grounded (fun p => seed p = true) (presented rs) a ↔ Coloring.Deriv rs seed a
+tools/release/qualification.lean:31 Idol.Release.Qualification.transport | variables in scope: (none) | binders: {A : Type} (rs : List (Coloring.Rule A)) (seed : A → Bool) (a : A) | type: Coloring.Deriv rs seed a ↔ Optimality.HornDeriv (rs.map rule) seed a
+tools/release/qualification.lean:51 Idol.Release.Qualification.dominates | variables in scope: (none) | binders: (c : List (Nat × Nat)) (extra : Nat) | type: Pareto.dominates (compact c) (framed c extra) ∧ FiniteFrontier.strictPareto [0, 1] Optimality.pointCost (compact c) (framed c extra) = true
+tools/release/qualification.lean:60 Idol.Release.Qualification.frontier | variables in scope: (none) | binders: (c : List (Nat × Nat)) (extra : Nat) (out : Optimality.Point) | type: out ∈ Optimality.paretoMaximal [framed c extra, compact c] ↔ out = compact c
+tools/release/qualification.lean:77 Idol.Release.Qualification.admission | variables in scope: (none) | binders: {Context : Type} [DecidableEq Context] (scope : Context) (prior : Pareto.PriorQualification (List Octet)) (header trailer : List Octet) (c : List (Nat × Nat)) (extra : Nat) | type: Pareto.acceptsRelease scope scope prior ⟨prior.qualified.map (fun xs => unframe header.length trailer.length (header ++ xs ++ trailer))⟩ (framed c extra) (compact c) = true
+```
+
+Fixture theorems, counted in no proven count:
+
+```text
+test/proofdata/id.lean:1 idprop | variables in scope: (none) | binders: (none) | type: ∀ A : Prop, A → A
+test/proofdata/id.lean:3 comp | variables in scope: (none) | binders: (none) | type: ∀ A B C : Prop, (A → B) → ((B → C) → (A → C))
+test/proofdata/id.lean:6 chain20 | variables in scope: (none) | binders: (none) | type: ∀ a b c d e f g h i j k l m n o p q r s t u : Prop, (a → b) → (b → c) → (c → d) → (d → e) → (e → f) → (f → g) → (g → h) → (h → i) → (i → j) → (j → k) → (k → l) → (l → m) → (m → n) → (n → o) → (o → p) → (p → q) → (q → r) → (r → s) → (s → t) → (t → u) → (a → u)
+```
+
+Solver case files, counted in no proven count:
+
+```text
+benchmarks/solver/frontier/comparator/control/missing.smt2 | logic QF_NIA | constants 1 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/add.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/associate.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/permute.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/product.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/sum.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/unit.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/factored/zero.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/chain.smt2 | logic QF_NIA | constants 2 | assertions 3 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/cube.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/difference.smt2 | logic QF_NIA | constants 2 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/factored.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/fourth.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/ring.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/scale.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/false/square.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/radical/chain.smt2 | logic QF_NIA | constants 2 | assertions 3 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/radical/cube.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/radical/difference.smt2 | logic QF_NIA | constants 2 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/radical/fourth.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/radical/scale.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/radical/square.smt2 | logic QF_NIA | constants 1 | assertions 2 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/reflexive/coefficient.smt2 | logic QF_NIA | constants 1 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/reflexive/degree.smt2 | logic QF_NIA | constants 1 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/reflexive/terms.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/frontier/comparator/corpus/ring/square.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/cases/different.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/cases/missing_premise.smt2 | logic QF_NIA | constants 2 | assertions 2 | check lines 1
+benchmarks/solver/ideal/compare/cases/square.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/cases/zero_scale.smt2 | logic QF_NIA | constants 2 | assertions 2 | check lines 1
+benchmarks/solver/ideal/compare/corpus/boundary_coefficient1000001.smt2 | logic QF_NIA | constants 1 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/boundary_degree9.smt2 | logic QF_NIA | constants 1 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/boundary_terms210.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/boundary_variables9.smt2 | logic QF_NIA | constants 9 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/cancel_scale.smt2 | logic QF_NIA | constants 2 | assertions 2 | check lines 1
+benchmarks/solver/ideal/compare/corpus/conditional_square.smt2 | logic QF_NIA | constants 2 | assertions 2 | check lines 1
+benchmarks/solver/ideal/compare/corpus/difference_of_squares.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/distributivity.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/identity.smt2 | logic QF_NIA | constants 1 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/linear_system.smt2 | logic QF_NIA | constants 2 | assertions 3 | check lines 1
+benchmarks/solver/ideal/compare/corpus/signed_coefficient.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree2.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree2_false.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree3.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree3_false.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree4.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree4_false.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree6.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree6_false.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree8.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum2_degree8_false.smt2 | logic QF_NIA | constants 2 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum3_degree2.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum3_degree2_false.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum3_degree3.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum3_degree3_false.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum3_degree4.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum3_degree4_false.smt2 | logic QF_NIA | constants 3 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum4_degree2.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum4_degree2_false.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum4_degree3.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum4_degree3_false.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum4_degree4.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum4_degree4_false.smt2 | logic QF_NIA | constants 4 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum5_degree2.smt2 | logic QF_NIA | constants 5 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum5_degree2_false.smt2 | logic QF_NIA | constants 5 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum5_degree3.smt2 | logic QF_NIA | constants 5 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum5_degree3_false.smt2 | logic QF_NIA | constants 5 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum6_degree2.smt2 | logic QF_NIA | constants 6 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum6_degree2_false.smt2 | logic QF_NIA | constants 6 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum7_degree2.smt2 | logic QF_NIA | constants 7 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum7_degree2_false.smt2 | logic QF_NIA | constants 7 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum8_degree2.smt2 | logic QF_NIA | constants 8 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/sum8_degree2_false.smt2 | logic QF_NIA | constants 8 | assertions 1 | check lines 1
+benchmarks/solver/ideal/compare/corpus/transitivity.smt2 | logic QF_NIA | constants 3 | assertions 3 | check lines 1
+tools/release/octet-mul.smt | logic None | constants 2 | assertions 4 | check lines 1
+```
