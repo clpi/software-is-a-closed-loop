@@ -11552,3 +11552,16 @@ Restated rows, at their fresh heads:
 - idol-lib — fresh head and census pin 345d181e22b430085479c2f5342a0c2a14b22767. Proven as complete Lean source, checker unrun: 128 theorems, 394 binder groups, no lemma, no custom axiom, no unfinished proof token, 114 axiom print lines. Premises are the binder groups and standing variables in its annex; absent are a checker run and printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse.
 - idol-semi — fresh head b3847e84e942439fab036a8762c0b92be5983430, census pin standing at 508d7c66386674e6161aa7d2262ae303f87d6135. All 156 Lean files are byte-identical to the census pin, so the annex proven, premise, and absent sets stand at their recorded strength; this pass parsed 2,027 named theorems and 424 axiom print lines but did not reproduce the annex 2,053 count or census the Rust verification, with 110 Verus search hits in this repo alone. Absent are that reconciled re-census, a checker run, and printed axiom values; gate state is claimed-not-proven. Head moved past census pin — re-census owed.
 - software-is-a-closed-loop — fresh head and census pin 85a03ea2ca4b66926f247a2ab9adb06e11915896. Proven as complete Lean source, checker unrun: 17 theorems, 30 binder groups, no lemma, no custom axiom, no unfinished proof token, 16 axiom print lines. Premises are the binder groups in its annex; absent are a checker run and printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse.
+
+## Watch refresh — 2026-12-15, the 05:05 re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos with every head read individually and no final error, read all 506 non-empty repos by direct tree, and ran Verus and Kani content searches. One repo moved, this repo itself, a proof repo; none was newly found proof-bearing.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank in this window: every Lean file in the moved proof repo is byte-identical between its recorded and fresh heads, and its fresh content census found the same seventeen declarations. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head and census pin 7e629ffad0d000165a46610e83b0ab89ba43f0e7. Proven as complete Lean source, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no standing variables, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, sixteen axiom print lines. Premises are the binder groups recorded per declaration in its annex; absent are a checker run and the printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse. The five commits between the heads are the 04:05 watch landing itself.
