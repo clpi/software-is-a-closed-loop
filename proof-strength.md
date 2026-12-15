@@ -11578,3 +11578,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head and census pin eeeae1a56c0b7fa5cc1268069e4dfaebe76fce0b. Proven as complete Lean source, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no standing variables, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, sixteen axiom print lines. Premises are the binder groups recorded per declaration in its annex; absent are a checker run and the printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse. The five commits between the heads are the 05:05 watch landing itself.
+
+## Watch refresh — 2026-12-15, the 07:05 re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos with every head read individually and no final error, read all 506 non-empty repos by direct tree, and ran Verus and Kani content searches. One repo moved, this repo itself, a proof repo; none was newly found proof-bearing.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank in this window: every Lean file in the moved proof repo is byte-identical between its recorded and fresh heads, and its fresh content census found the same seventeen declarations. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head and census pin 4ee6ae6a4e25023867a53d5b053b5d9fa51a2d4e. Proven as complete Lean source, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no standing variables, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, sixteen axiom print lines. Premises are the binder groups recorded per declaration in its annex; absent are a checker run and the printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse. The five commits between the heads are the 06:05 watch landing itself.
