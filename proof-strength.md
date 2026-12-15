@@ -11536,3 +11536,19 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 59ffb82d18cd3167c5fd03de1e8b78ec195d2e8e, census pin 59ffb82d18cd3167c5fd03de1e8b78ec195d2e8e. Proven as complete Lean source, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, sixteen axiom print lines. Premises are the binder groups recorded per declaration in its annex, with no standing variables in scope; absent are a checker run and the printed axiom values, so gate state is unknown. Controls: the direct content read at the fresh head beside the compare showing every Lean file byte-identical between the heads. The five commits between the heads are the six-hundred-ninth watch landing itself.
+
+## Watch refresh — 2026-12-15, the 04:05 re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos with every head read individually and no final error, read all 506 non-empty repos by direct tree, and ran Verus and Kani content searches. Five repos moved, four of them proof repos; none was newly found proof-bearing.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank in this window: every proof extension file in each moved proof repo is byte-identical between its recorded and fresh heads. The semi parse count gap named below is a counting gap over identical content, not a lost declaration. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: each moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head and census pin 52a99c67b6cc8f1326cfa8528fb3c0f5e093fda8. Proven as complete Lean source, checker unrun by this watch: 126 theorems outside three fixture theorems, 366 binder groups, no lemma, no custom axiom, no unfinished proof token, 34 axiom print lines; 74 solver cases counted in no proven count. Premises are the binder groups and standing variables in its annex; absent are a checker run and printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse.
+- idol-lib — fresh head and census pin 345d181e22b430085479c2f5342a0c2a14b22767. Proven as complete Lean source, checker unrun: 128 theorems, 394 binder groups, no lemma, no custom axiom, no unfinished proof token, 114 axiom print lines. Premises are the binder groups and standing variables in its annex; absent are a checker run and printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse.
+- idol-semi — fresh head b3847e84e942439fab036a8762c0b92be5983430, census pin standing at 508d7c66386674e6161aa7d2262ae303f87d6135. All 156 Lean files are byte-identical to the census pin, so the annex proven, premise, and absent sets stand at their recorded strength; this pass parsed 2,027 named theorems and 424 axiom print lines but did not reproduce the annex 2,053 count or census the Rust verification, with 110 Verus search hits in this repo alone. Absent are that reconciled re-census, a checker run, and printed axiom values; gate state is claimed-not-proven. Head moved past census pin — re-census owed.
+- software-is-a-closed-loop — fresh head and census pin 85a03ea2ca4b66926f247a2ab9adb06e11915896. Proven as complete Lean source, checker unrun: 17 theorems, 30 binder groups, no lemma, no custom axiom, no unfinished proof token, 16 axiom print lines. Premises are the binder groups in its annex; absent are a checker run and printed axiom values, so gate state is unknown. Controls: blob identity across heads and a raw declaration scan agreeing with the parse.
