@@ -23,6 +23,7 @@ AI census lane; the watch never fabricates them.
 | G6 | Fresh-head re-census owed after every pin movement of every proof repo (the watch deltas) | estate-wide | census lanes | the autonomous watch records movements, appends owed marks, and opens the PR; theorem-level re-census stays the human/AI lane | automated movement detection live; census queue managed per movement |
 | G7 | PR #8 (traceable declaration appendix) pending merge | software-is-a-closed-loop | maintainer | watch cannot merge (branch protection by design) | awaiting merge |
 | G8 | Store-level snapshot evidence (hypergraph, grain map) is execution-verified, not Lean-proven | software-is-more-traceable-than-you-think | proof lane | CI gate; artifact integrity verified at every census | open by design — the repo says so plainly |
+| G9 | GitHub Actions budget exhausted in the org: the gate CI runs on the target repo were not started ("an Actions budget is preventing further use"). The workflows are correct; they resume when budget lands. The estate-watch runs that did execute caught a real stale-lease push bug, now fixed | org-wide | maintainer (billing) | both workflows verified by execution in the census lane; the watch's first live runs exercised discovery, delta-append, and commit, and surfaced the push bug that is now fixed | environment-blocked — resumes on budget |
 
 ## Standing boundaries (not gaps — labeled by the repos themselves)
 
