@@ -733,7 +733,7 @@ section 3.10 and the annex):
 - software-is-a-closed-loop (public) — this repo's own
   checked examples: 17 theorems in three Lean files, ten
   recorded axiom-free, six on named standard axioms, one
-  axiom state unknown. Pin bb1b43a.
+  axiom state unknown. Pin 4494d163.
 
 Added by the fifteenth watch (same placement depth — the
 synthesis placement section for this watch and the annex):
@@ -1095,7 +1095,7 @@ that runs the loop on the engine side. Heads as read
 - idol-wide (8aa4798f) and idol-wide-ide (ebf0cf4b, public) —
   Wide, the pure-Idol weight-space IDE: a subject and a
   surface of the program.
-- idol-ocean (0ba07f62) — the ocean build line. Unexamined
+- idol-ocean (db1ef8f3) — the ocean build line. Unexamined
   beyond its listing in this census: colored unknown.
 - idol-observatory (7ec2600e) — the Observatory: the
   monotonicity and proof observatory surface.
@@ -1394,7 +1394,7 @@ same data, machine-readable, is synthesis-pins.json.
 | idlntx | public | primitive experimental version of the real thing | 0c6deec9 | 2021-06-16 |  | unknown (unexamined) |
 | idlx | public |  | 61d0acda | 2022-05-28 |  | unknown (unexamined) |
 | idnx | private |  | d0fdd1db | 2022-02-05 |  | unknown (unexamined) |
-| idol | private |  | 586ff5a1 | 2026-11-18 |  | idol family — placements above |
+| idol | private |  | 0171af18 | 2026-12-15 |  | idol family — placements above |
 | idol-api | private | Idol-authored compiler and semantic graph API; native admission and production qualification tracked explicitly | 46b8f168 | 2026-11-08 |  | idol family — placements above |
 | idol-canary-7x3q | private | canary - do not delete | empty | 2026-09-25 | no commits | idol family — placements above |
 | idol-compiler | private | The Idol compiler, written in Idol — the pure-Idol port of clpi/idol's compiler | e3d52654 | 2026-11-18 |  | idol family — placements above |
@@ -1410,12 +1410,12 @@ same data, machine-readable, is synthesis-pins.json.
 | idol-ir | private | Idol graph IR: keyword-free surface other languages compile to and emit from. Measured kernel floors. No module paths. | ef3b9ea1 | 2026-11-12 |  | idol family — placements above |
 | idol-kernel | private | Idol kernel: law-inheriting graph → demand → one realization. Not a new language. Donor: clpi/idol-restored@1d085bf. | 5832fb78 | 2026-10-07 |  | idol family — placements above |
 | idol-lake | private |  | empty | 2026-10-29 | no commits | idol family — placements above |
-| idol-lib | private | Daily graph-native Idol rewrites of major open source codebases: one per day, minimum lines, minimum syntax, highest performance, proven against the incumbent. |  69ee40eb  | 2026-11-18 |  | idol family — placements above |
+| idol-lib | private | Daily graph-native Idol rewrites of major open source codebases: one per day, minimum lines, minimum syntax, highest performance, proven against the incumbent. | 03901bf8 | 2026-12-15 |  | idol family — placements above |
 | idol-live | private | Idol Live: continuous coordination, authorship, and source-state substrate. Git is a compatibility projection. Separate from clpi/idol; will stand alone after Idol release. | 2db4aade | 2026-11-11 |  | idol family — placements above |
 | idol-model | private |  | 8ea29c9f | 2026-11-17 |  | idol family — placements above |
 | idol-native | private |  | 4a851575 | 2026-11-08 |  | idol family — placements above |
 | idol-observatory | private |  | 7ec2600e | 2026-10-30 |  | idol family — placements above |
-| idol-ocean | private |  | 0ba07f62 | 2026-11-06 |  | idol family — placements above |
+| idol-ocean | private |  | db1ef8f3 | 2026-12-15 |  | idol family — placements above |
 | idol-os | private | The OS layer home for the Idol family: code signing first (identity-held re-signing by premise proof), process and jobs machinery to follow | a9ffe819 | 2026-11-17 |  | idol family — placements above |
 | idol-relay | private | Shared coordination channel for Idol agents: Grok, Cursor, Codex, Grokbot, Muse, Devin. Post messages as files; poll for new ones. No provider lock-in. | 49c2e75d | 2026-11-18 |  | idol family — placements above |
 | idol-release-observability | private | Private research and prototypes for evidence-scoped release observability, deterministic replay, and qualified release comparisons. | empty | 2026-11-16 | no commits | idol family — placements above |
@@ -1703,7 +1703,7 @@ same data, machine-readable, is synthesis-pins.json.
 | software-benchmarking-is-redundant-and-suboptimal | private |  |  a85286ac  | 2026-11-18 |  | proof family — sweep placements |
 | software-compilers-lose-info | private | The full proof of Idol's topological thesis: conventional compilation provably loses the derivation structure; derivation-carrying compilation loses nothing. |  69358971  | 2026-11-18 |  | proof family — sweep placements |
 | software-fuzzing-is-suboptimal | private |  |  6ed7a596  | 2026-11-18 |  | proof family — sweep placements |
-| software-is-a-closed-loop | public | The closed loop of software qualification: a continuous synthesis of the clpi software proof repos, hosting the live paper, the structural implications, and the next steps. | bb1b43a | 2026-12-15 |  | proof family — sweep placements |
+| software-is-a-closed-loop | public | The closed loop of software qualification: a continuous synthesis of the clpi software proof repos, hosting the live paper, the structural implications, and the next steps. | 4494d163 | 2026-12-15 |  | proof family — sweep placements |
 | software-is-more-traceable-than-you-think | private | The historical witness hypergraph of software at symbol grain: exact time, order independent, with a Lean proof that it holds independent of operating system, software, and language. |  8f6a1280  | 2026-11-18 |  | proof family — sweep placements |
 | software-testing-is-redundant | private |  |  18feb7ab  | 2026-11-18 |  | proof family — sweep placements |
 
@@ -4673,3 +4673,7 @@ Watch update (2026-12-15, 12:05): the estate was re-enumerated at 587 repos, eve
 ## Watch update — 2026-12-15 (14:05 re-synthesis)
 
 Watch update (2026-12-15, 14:05): the estate was re-enumerated at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap; no non-empty head read ended in error, and the eighty-one empty repos returned the empty repository response, matching their recorded empty state. One repo had moved, none were new, none were gone, and the paper source hash was unchanged at the value recorded in the sync note, so no paper re-sync was owed. All 506 non-empty repos were read by direct tree at their enumerated heads for the proof assistant extensions named in the census sweep, with Verus and Kani content searches over the estate: no tree read ended in error; the one recursive tree read that returned truncated stood at the same unmoved head whose distinct subtrees were walked in the 12:05 pass with no proof assistant extension hit, so that determination stands at the identical head; forty-six repos carried an extension hit, the hit repos and hit blobs unchanged, Verus content stood only in the recorded semi repo with 110 returned hits, and Kani content was absent, so no repo was newly found proof-bearing by the named check. The one moved repo is this repo itself, a proof repo, and it was censused at theorem level from its file contents at its fresh head, its annex replaced and its placements updated in place. It carries seventeen theorems in three Lean files (fresh head bb1b43a, census pin now that head), thirty binder groups across thirteen theorems, no standing variable declaration, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, and sixteen axiom print lines whose values stand in the tree transcripts, the one unprinted theorem's axiom state unknown. It moved only by the 12:05 watch landing, nine commits changing six files with no file added, none removed, and no Lean file among them. This watch ran no proof checker, so the gate state is the recorded transcript state, not a fresh verification. No proven declaration was lost, none was gained, and no repo was newly found proof-bearing. This watch ran its enumeration, tree sweep, compare, and content census and the naming gate over its prose; it ran no proof checker and no repo build gate.
+
+## Watch update — 2026-12-15 (15:05 re-synthesis)
+
+Watch update (2026-12-15, 15:05): the estate was re-enumerated at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap; no non-empty head read ended in error, and the eighty-one empty repos returned the empty repository response, matching their recorded empty state. Four repos had moved, none were new, none were gone, and the paper source hash was unchanged at the value recorded in the sync note, so no paper re-sync was owed. All 506 non-empty repos were read by direct tree at their enumerated heads for the proof assistant extensions named in the census sweep, with Verus and Kani content searches over the estate: no tree read ended in error; the one recursive tree read that returned truncated stood at the same unmoved head whose distinct subtrees were walked in the 12:05 pass with no proof assistant extension hit, so that determination stands at the identical head; forty-six repos carried an extension hit, Verus content stood only in the recorded semi repo with 110 returned hits, and Kani content was absent, so no repo was newly found proof-bearing by the named check. Idol moved from 52a99c67 to 0171af18 in two commits over one changed gap status note, with all ninety-three files found by the named extension check byte-identical; its fresh content census found one hundred twenty-six Lean theorem declarations outside three fixture theorems, twenty unnamed examples, thirty-four axiom print lines, and seventy-five solver case files counted in no proven count, and its census pin moves to the fresh head. The library repo moved from 345d181e to 03901bf8 in two commits: one port record added and six files changed, the four home verification scripts now requiring an exact complete ordered transcript in source, beside their bindings and self test controls; all twenty-one Lean files are byte-identical, its fresh content census found one hundred twenty-eight theorem declarations and six unnamed examples, and its census pin moves to the fresh head. Those verification changes are implemented in the tree and were read in the compare, not run by this watch, so their execution claims are claimed-not-proven here and their gate state is unknown. This repo moved from bb1b43a to 4494d163 by the 14:05 watch landing itself, five commits changing six files with no Lean file among them; it carries seventeen theorems in three Lean files, and its census pin moves to the fresh head. The ocean repo, an idol-family repo, moved from 6a22bb7c to db1ef8f3 in two commits over two changed receipt fixture files, carries no proof assistant source at either head, and only its census row and pin moved. This watch ran no proof checker and no repo build gate, so printed axiom values not already recorded in a tree transcript and gate states remain unknown, and speed against C is unmeasured. No proven set shrank, none gained, and no repo was newly found proof-bearing.
