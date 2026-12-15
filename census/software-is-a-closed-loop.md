@@ -2542,3 +2542,7 @@ examples/range-ledger/Settlement.lean:64 RangeLedger.Settlement.overlap_is_essen
 examples/range-ledger/Settlement.lean:70 RangeLedger.Settlement.validate_implementation | variables in scope: (none) | binders: (p : Nat → Int) (f : IntervalBasis.Answer) (shape : IntervalBasis.additive f) (units : IntervalBasis.singletons 4096 f (Identifiable.total p)) | type: publish (leftPage p) (midPage p) (rightPage p) = some (page 0 4096 (f 0 4096))
 examples/range-ledger/Settlement.lean:80 RangeLedger.Settlement.build_amortization | variables in scope: (none) | binders: (queries : Nat) | type: 4096 + 3 + 3*queries < 4096*queries ↔ 2 ≤ queries
 ```
+
+## Watch delta — 2026-12-15, 03:47 UTC, the autonomous lane
+
+The auto watch recorded the live head of clpi/software-is-a-closed-loop moved from `0a7074084dcaf39afda47b3f7cb7965543cef4d2` to `bf853f51e9f73b1025ce6b20efbeb1908069ddf8`. Mechanical counts at the fresh head by the auto watch: 162 files in the tree, 3 of them Lean. A full theorem-level re-census at the fresh head is owed; the pin in the ledger moves with it or the run record says why not.

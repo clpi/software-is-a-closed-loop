@@ -137,6 +137,15 @@ def main():
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M")
     summary = f"auto watch {stamp}: {len(moved)} moved, {len(added)} added"
     branch = "watch/auto"
+    # Refresh the remote ref first: a fresh CI checkout has no up-to-date
+    # remote-tracking ref for watch/auto, which makes --force-with-lease fail
+    # with stale info (the failure mode of the first live CI runs).
+    subprocess.run(
+        ["git", "fetch", "origin",
+         "+refs/heads/watch/auto:refs/remotes/origin/watch/auto"],
+        cwd=ROOT,
+        check=False,
+    )
     subprocess.run(["git", "checkout", "-B", branch, "origin/master"], cwd=ROOT, check=True)
     subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)
     subprocess.run(
