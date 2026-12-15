@@ -11497,3 +11497,16 @@ Defect-rule dispositions for this refresh:
 Restated row, at its fresh head:
 
 - software-is-a-closed-loop — fresh head 0aa111f36ca520559c53ad05f41aa2576ca0557d, census pin 0aa111f36ca520559c53ad05f41aa2576ca0557d. Proven as complete Lean source, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, sixteen axiom print lines. Premises are the binder groups recorded per declaration in its annex, with no standing variables in scope; absent are a checker run and the printed axiom values, so gate state is unknown. Controls: an independent raw line scan agreeing on every name list, and planted comment, string, added theorem, unfinished proof, and demoted theorem controls all behaving as required. The five commits between the heads are the six-hundred-sixth watch landing itself.
+
+## Watch refresh — 2026-12-15, the six-hundred-eighth hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with one head read retried after a stream cancellation and then succeeding, no final head error, and the eighty-one empty repos returning no head, and read all 506 non-empty repos by direct tree with Verus and Kani content searches, no tree read failed and the forty-six hit repos, their hit lists, and their blobs matching the prior watch. One repo had moved, a proof repo, and it was censused at theorem level from its file contents at its fresh head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: the fresh content census finds the same seventeen theorem declarations, every Lean file byte-identical between the heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass, with its census pin moved to its fresh head. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head d9dc822950686d56bf337af80f0cf4e91f3584ac, census pin d9dc822950686d56bf337af80f0cf4e91f3584ac. Proven as complete Lean source, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body, sixteen axiom print lines. Premises are the binder groups recorded per declaration in its annex, with no standing variables in scope; absent are a checker run and the printed axiom values, so gate state is unknown. Controls: an independent raw line scan agreeing on every name list, and planted comment, string, added theorem, unfinished proof, and demoted theorem controls all behaving as required. The five commits between the heads are the six-hundred-seventh watch landing itself.
