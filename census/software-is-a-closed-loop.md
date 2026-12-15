@@ -2702,3 +2702,29 @@ examples/range-ledger/Settlement.lean:64 RangeLedger.Settlement.overlap_is_essen
 examples/range-ledger/Settlement.lean:70 RangeLedger.Settlement.validate_implementation | variables in scope: (none) | binders: (p : Nat → Int) (f : IntervalBasis.Answer) (shape : IntervalBasis.additive f) (units : IntervalBasis.singletons 4096 f (Identifiable.total p)) | type: publish (leftPage p) (midPage p) (rightPage p) = some (page 0 4096 (f 0 4096))
 examples/range-ledger/Settlement.lean:80 RangeLedger.Settlement.build_amortization | variables in scope: (none) | binders: (queries : Nat) | type: 4096 + 3 + 3*queries < 4096*queries ↔ 2 ≤ queries
 ```
+
+## Watch delta — 2026-12-15, the six-hundred-tenth hourly re-synthesis watch
+
+The watch re-read this repo's live head at 59ffb82d18cd3167c5fd03de1e8b78ec195d2e8e in the full enumeration, read the compare between the last recorded head 61ff22952d5953cb4e9e7670d646686c00852b55 and the fresh head, and read the whole tree at the fresh head (190 entries and 162 files, not truncated), with 162 files at the old head as well. The five commits between them are the six-hundred-ninth watch landing itself; six files changed in all, with no file added, none removed, and no Lean file among them, every Lean file byte-identical between the heads. This watch then censused its three Lean files from their contents at the fresh head: seventeen theorem declarations, thirteen carrying binder groups, thirty binder groups in all, no lemma, no custom axiom declaration, no unfinished proof token, every theorem carrying a proof body, and sixteen axiom print lines. No checker was run, so the printed axiom values and gate state remain unknown. On this census the census pin moves to the fresh head 59ffb82d18cd3167c5fd03de1e8b78ec195d2e8e.
+
+Declaration evidence, one line per theorem:
+
+```text
+examples/BatchTuning.lean:20 BatchTuning.one_step | variables in scope: (none) | binders: (limit s : Size) (ok : feasible limit s = true) | type: feasible limit (step limit s) = true ∧ calls (step limit s) ≤ calls s
+examples/BatchTuning.lean:24 BatchTuning.fixed_optimum | variables in scope: (none) | binders: (limit start : Size) (ok : feasible limit start = true) | type: let winner := loop limit start 3 feasible limit winner = true ∧ step limit winner = winner ∧ ∀ q, feasible limit q = true → calls winner ≤ calls q
+examples/BatchTuning.lean:35 BatchTuning.before_after | variables in scope: (none) | binders: (none) | type: trace = [one,two,four,four] ∧ calls one = 8 ∧ calls four = 2 ∧ calls eight = 1 ∧ feasible four eight = false ∧ feasible two four = false
+examples/loom/Loom.lean:21 Loom.agrees | variables in scope: (none) | binders: (p : Pattern O F) (o : O) | type: accepts p o (row p o)
+examples/loom/Loom.lean:26 Loom.refuses | variables in scope: (none) | binders: (p : Pattern O F) (o : O) {stated : F} (h : stated ≠ p.derive o) | type: ¬ accepts p o stated
+examples/loom/Loom.lean:31 Loom.sampled | variables in scope: (none) | binders: (p : Pattern O F) (o : O) | type: sample p o = row p o
+examples/loom/Loom.lean:45 Loom.bar | variables in scope: (none) | binders: (none) | type: row gemm 431 = 647
+examples/loom/Loom.lean:48 Loom.miss | variables in scope: (none) | binders: (none) | type: ¬ accepts gemm 431 646
+examples/loom/Loom.lean:51 Loom.half | variables in scope: (none) | binders: (none) | type: row call 73 = 37
+examples/range-ledger/Settlement.lean:19 RangeLedger.Settlement.publish_exact | variables in scope: (none) | binders: (p : Nat → Int) | type: publish (leftPage p) (midPage p) (rightPage p) = some (page 0 4096 (p 4096 - p 0))
+examples/range-ledger/Settlement.lean:27 RangeLedger.Settlement.external_publish | variables in scope: (none) | binders: (p : Nat → Int) (x y z : Int) (hx : valid p (page 0 3072 x)) (hy : valid p (page 1024 3072 y)) (hz : valid p (page 1024 4096 z)) | type: publish (page 0 3072 x) (page 1024 3072 y) (page 1024 4096 z) = some (page 0 4096 (LinearProvenance.eval p LinearProvenance.folded))
+examples/range-ledger/Settlement.lean:39 RangeLedger.Settlement.release_reuse | variables in scope: (none) | binders: (p d : Nat → Int) | type: publish (leftPage (CertificateReuse.update p d)) (midPage (CertificateReuse.update p d)) (rightPage (CertificateReuse.update p d)) = publish (leftPage p) (midPage p) (rightPage p) ↔ d 0 = d 4096
+examples/range-ledger/Settlement.lean:50 RangeLedger.Settlement.ledger_determines | variables in scope: (none) | binders: (p q : Nat → Int) (same : Identifiable.agrees catalog p q) | type: Identifiable.total p 0 4096 = Identifiable.total q 0 4096
+examples/range-ledger/Settlement.lean:59 RangeLedger.Settlement.bank_venue | variables in scope: (none) | binders: (p : Nat → Int) (s : AdaptiveReads.Plan) (ok : AdaptiveReads.correct s) | type: (AdaptiveReads.run p AdaptiveReads.four).1 = LinearProvenance.eval p LinearProvenance.folded ∧ (AdaptiveReads.run p AdaptiveReads.four).2.length ≤ (AdaptiveReads.run p s).2.length
+examples/range-ledger/Settlement.lean:64 RangeLedger.Settlement.overlap_is_essential | variables in scope: (none) | binders: (missing : OverlapPlan.Page) | type: (∀ j, j ≠ missing → OverlapPlan.read (fun _ => 0) j = OverlapPlan.read (OverlapPlan.other missing) j) ∧ OverlapPlan.other missing 4096 - OverlapPlan.other missing 0 ≠ 0
+examples/range-ledger/Settlement.lean:70 RangeLedger.Settlement.validate_implementation | variables in scope: (none) | binders: (p : Nat → Int) (f : IntervalBasis.Answer) (shape : IntervalBasis.additive f) (units : IntervalBasis.singletons 4096 f (Identifiable.total p)) | type: publish (leftPage p) (midPage p) (rightPage p) = some (page 0 4096 (f 0 4096))
+examples/range-ledger/Settlement.lean:80 RangeLedger.Settlement.build_amortization | variables in scope: (none) | binders: (queries : Nat) | type: 4096 + 3 + 3*queries < 4096*queries ↔ 2 ≤ queries
+```
