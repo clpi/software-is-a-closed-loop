@@ -11404,3 +11404,16 @@ Restated rows, at their fresh heads:
 - idol-lib — fresh head be1560043d9fe0f91ecdcacf7e7fd4ccb76cfb5a, census pin 578b8b3a standing, head moved past census pin — re-census owed. Proven: 128 declarations over 125 names, unchanged, all twenty-one Lean files byte-identical. Implemented and unrun by this watch: bounded delta, database record, and compressed frame metadata port work over thirteen files; claimed-not-proven here, with no speed claim adopted and speed against C unmeasured. Premise and absent sets, controls, and gate stand as recorded in its annex, a firsthand run of the changed batteries still absent.
 - software-is-a-closed-loop — fresh head 01c5ec4b2bf0d4b07063782d80385c6239abc329, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the eight commits between them are the five-hundred-ninety-ninth watch landing beside an autonomous lane merge adding a workflow, registers, a declaration appendix, and a watch script, none of them run by this watch. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
 - software-is-more-traceable-than-you-think — fresh head d502e940fea4b88f98db5445eccebdaa943df3b2, census pin af06d670 standing, head moved past census pin with no Lean change. Proven: unchanged, every one of the eighty-nine Lean files at the same blob at both heads, 2,567 declarations by the watch method and 561 authored declarations with a 3,347 declaration kernel inventory in the re-census at the census pin, that record read in tree and not re-run by this watch. The two commits between the heads add one gate workflow, unrun here. Premise and absent sets, controls, and gate stand as its annex records, with a firsthand run at the fresh head still absent.
+
+## Watch refresh — 2026-12-14, the six-hundred-first hourly re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos, every head read individually through the authenticated owner listing, paginated past the public cap, with no head read failed and the eighty-one empty repos returning no head, and read all 506 non-empty repos by direct tree with Verus and Kani content searches, the forty-six hit repos, their hit lists, and their blobs matching the prior watch. One repo had moved, a proof repo, and it was read at its fresh head. No repo was newly found proof-bearing, and no other proof repo moved.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank: every Lean file in the moved proof repo is byte-identical between its heads. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: the moved proof repo has its row restated below in this same pass. No synthesis defect is flagged.
+
+Restated row, at its fresh head:
+
+- software-is-a-closed-loop — fresh head dd497351718c94e09d1efd75192917e937fe54b0, census pin d558669b standing. Proven: 17 theorems, unchanged, every Lean file byte-identical between the heads; the five commits between them are the six-hundredth watch landing itself. Premise and absent sets, controls, and gate stand as the second watch row records, beside the loom record in the ninety-fourth watch row.
