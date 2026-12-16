@@ -1,13 +1,13 @@
 # Census — software-is-a-closed-loop (its own proof-bearing content)
 
-Replaced at the 2026-12-15 18:05 re-synthesis, per the procedure in resynthesis.md. Earlier census text stands in the repo history, not as current claims here.
+Replaced at the 2026-12-15 19:05 re-synthesis, per the procedure in resynthesis.md. Earlier census text stands in the repo history, not as current claims here.
 
 ## Pin and identity
 
-- Census pin and enumerated live head: 78d3b186c070f908044d3629f69d4716468cbd4a
-- Prior recorded head: 8b507c2e6bddc6ac930d7264cd79ec9942b49599
+- Census pin and enumerated live head: c52b94635463f4a6fc7d4f45a4f2089f258537e5
+- Prior recorded head: 78d3b186c070f908044d3629f69d4716468cbd4a
 - Visibility: public. Default branch: master.
-- The five commits between the heads are the 17:05 watch landing itself; seven files changed, none added, none removed, no Lean file among them. Both whole trees were read: 190 entries and 162 files at each, neither truncated, and every Lean file is byte-identical blob for blob.
+- The five commits between the heads are the 18:05 watch landing itself; seven files changed, none added, none removed, no Lean file among them. Both whole trees were read: 190 entries and 162 files at each, neither truncated, and every Lean file is byte-identical blob for blob.
 - This repo is the synthesis host. Theorem statements and verification artifacts it carries for other repos are counted at their homes, never here. This annex censuses only its own proof-bearing content.
 
 ## Theorems, premises, and axioms
