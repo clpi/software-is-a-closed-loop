@@ -559,7 +559,7 @@ Targeted full recensus adopted 2026-12-07, superseding census pin `f531e31a4e647
   annex and never in this ledger's proven column. (Live head
   moved to c8336841 after this census; re-census owed.)
 
-## software-is-a-closed-loop — census pin 8b507c2e6bddc6ac930d7264cd79ec9942b49599 (its own content)
+## software-is-a-closed-loop — census pin 78d3b186c070f908044d3629f69d4716468cbd4a (its own content)
 
 - Proven: 17 theorems in three Lean files, complete source
   with proof bodies, no custom axiom declaration and no
@@ -573,7 +573,7 @@ Targeted full recensus adopted 2026-12-07, superseding census pin `f531e31a4e647
   tuning contract's eight records and four divisors, the
   range example's named catalogs and logical counts, and
   the loom cells' standing verdicts as recorded elsewhere.
-- Absent: a fresh checker run by the 17:05 watch, the
+- Absent: a fresh checker run by the 18:05 watch, the
   unprinted axiom value, and any wall-clock or other-repo
   claim; the annex names the non-claims.
 - Controls in tree: a rejected cap control, a refused
@@ -582,7 +582,7 @@ Targeted full recensus adopted 2026-12-07, superseding census pin `f531e31a4e647
   controls in both directions.
 - Gate state: recorded transcript state at the pin, warnings
   as errors in the check runners; not freshly verified by
-  the 17:05 watch.
+  the 18:05 watch.
 
 ## Watch addendum — 2026-11-18, the hourly re-synthesis watch
 
@@ -11703,3 +11703,17 @@ Restated rows, at their fresh heads:
 
 - idol — fresh head and census pin e6c854e6a9ae0f14b18c4b02cf46a9f0b6c9fe04. Proven as complete Lean source, checker unrun by this watch: 126 theorems outside three fixture theorems, twenty unnamed examples, 366 binder groups on the identical blobs, no lemma, no custom axiom declaration, no unfinished proof token, and 34 axiom print lines; seventy-five solver case files are counted in no proven count. Premises are the binder groups and standing variables in its annex; absent are a checker run and the printed axiom values, so gate state is unknown. Controls in tree stand as its annex records, beside blob identity across heads and the fresh declaration scan. The movement changed five foreign host files with 296 added lines and 27,177 deleted lines; the commit subjects state comment deletion under ratchet rows, and semantic preservation and any ratchet or execution claim are claimed-not-proven here, unrun by this watch.
 - software-is-a-closed-loop — fresh head and census pin 8b507c2e6bddc6ac930d7264cd79ec9942b49599. Proven as complete Lean source with the runs recorded in the tree transcripts, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no standing variable declaration, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body. Ten theorems are recorded axiom-free, six rest on named standard axioms, and one axiom state is unknown for want of a printed line. Premises are the binder groups and scope premises recorded in its annex; absent are a fresh checker run and that one axiom value. Controls: blob identity across heads, the fresh declaration scan, and the controls in the tree named in its row above. Gate state is the recorded transcript state. The five commits between the heads are the 16:05 watch landing itself.
+
+## Watch refresh — 2026-12-15, the 18:05 re-synthesis watch
+
+The watch re-enumerated the estate at 587 repos with every head read individually and no non-empty final error, read all 506 non-empty repos by direct tree, carried the one truncated recursive tree determination from the subtree walk at its identical unmoved head with no proof assistant extension hit, and ran Verus and Kani content searches. Two repos moved, both proof repos; none was newly found proof-bearing by the named check.
+
+Defect-rule dispositions for this refresh:
+
+- No proven set shrank in this window: every proof assistant file in each moved proof repo is byte-identical between its recorded and fresh heads, and the fresh content censuses found the same declaration counts. No regression is flagged for a shrunken proven set.
+- No pin moved without this ledger moving: every moved proof repo has its row restated below in this same pass, and this repo's row above is restated in place as well. No synthesis defect is flagged.
+
+Restated rows, at their fresh heads:
+
+- idol — fresh head and census pin d5fad11d6ac23eb4187f9c5710e43ac213ea8a78. Proven as complete Lean source, checker unrun by this watch: 126 theorems outside three fixture theorems, twenty unnamed examples, 366 binder groups on the identical blobs, no lemma, no custom axiom declaration, no unfinished proof token, and 34 axiom print lines; seventy-five solver case files are counted in no proven count. Premises are the binder groups and standing variables in its annex; absent are a checker run and the printed axiom values, so gate state is unknown. Controls in tree stand as its annex records, beside blob identity across heads and the fresh declaration scan. The movement changed seven files and removed one dead Zig research file, with 145 added lines and 1,008 deleted lines; the commit subjects state a refreshed Linux ARM driver seed and release and qualification changes, and any seed fixed point, release, qualification, or execution claim is claimed-not-proven here, unrun by this watch.
+- software-is-a-closed-loop — fresh head and census pin 78d3b186c070f908044d3629f69d4716468cbd4a. Proven as complete Lean source with the runs recorded in the tree transcripts, checker unrun by this watch: 17 theorems in three files, thirty binder groups across thirteen theorems, no standing variable declaration, no lemma, no custom axiom declaration, no unfinished proof token, every theorem with a proof body. Ten theorems are recorded axiom-free, six rest on named standard axioms, and one axiom state is unknown for want of a printed line. Premises are the binder groups and scope premises recorded in its annex; absent are a fresh checker run and that one axiom value. Controls: blob identity across heads, the fresh declaration scan, and the controls in the tree named in its row above. Gate state is the recorded transcript state. The five commits between the heads are the 17:05 watch landing itself.
