@@ -44,7 +44,7 @@
     "first_seen": "2026-12-14T09:16:35+00:00"
   },
   "software-is-a-closed-loop": {
-    "pin": "bf853f51e9f73b1025ce6b20efbeb1908069ddf8",
+    "pin": "9b57c50fc989c6e2457fb3ced9c99b6323c3ba3c",
     "first_seen": null
   },
   "software-is-a-parametric-language-model": {
@@ -116,7 +116,7 @@
     "first_seen": null
   },
   "software-redundant-compute-expands": {
-    "pin": "0167bdc790c4b1840c3b3b80ca9a43389d200171",
+    "pin": "7186c15c0a0fe041e26d2b9938de4e57847d1767",
     "first_seen": null
   },
   "software-tensors-are-editable": {
