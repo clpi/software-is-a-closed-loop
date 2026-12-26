@@ -47,3 +47,7 @@ The tuning example uses batch width as the latency bound, exactly eight records,
 ## State
 
 Proven at the census pin as complete Lean source with the runs recorded in the tree transcripts on Lean 4.19.0, warnings as errors in the check runners, at the axiom states above. This watch did not rerun a checker or a repo build gate, so the gate state is the recorded transcript state, not a fresh verification by this watch. No declaration was lost or gained since the prior recorded head.
+
+## Watch delta — 2026-12-26, 22:13 UTC, the autonomous lane
+
+The auto watch recorded the live head of clpi/software-is-a-closed-loop moved from `bf853f51e9f73b1025ce6b20efbeb1908069ddf8` to `9b57c50fc989c6e2457fb3ced9c99b6323c3ba3c`. Mechanical counts at the fresh head by the auto watch: 162 files in the tree, 3 of them Lean. A full theorem-level re-census at the fresh head is owed; the pin in the ledger moves with it or the run record says why not.
